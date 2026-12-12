@@ -44,7 +44,7 @@ STYLE = {  # concept -> marker
     "unstated": ("s", "concept not stated"),
     "feed": ("D", "feed demand (model-simulated)"),
 }
-COLOR = {  # verification -> colour
+COLOR = {  # verification -> color
     "primary": ("#1f4e79", "value read in primary source"),
     "working-paper": ("#5b9bd5", "read in working-paper version"),
     "secondary": ("#c55a11", "secondary source only"),

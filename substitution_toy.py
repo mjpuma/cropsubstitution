@@ -149,7 +149,7 @@ def total_factor(g, m_food, prices, feed):
 
 
 def share_demand(budget, share, price, eps):
-    """Agrimate's share-based demand (other-goods price normalised to 1):
+    """Agrimate's share-based demand (other-goods price normalized to 1):
     D = B A P^-eps / [1 + A (P^(1-eps) - 1)]."""
     return budget * share * price ** (-eps) / (1.0 + share * (price ** (1.0 - eps) - 1.0))
 

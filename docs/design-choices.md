@@ -39,7 +39,7 @@ Alternatives:
 
 ## 5. The undisturbed-run reference
 
-Measuring prices against an undisturbed run makes \(M\) exactly one in that run and removes drift, at the cost of one extra run per experiment. It also imports every irregularity of the reference run into the coupled run, as the spike example shows. An alternative is a single baseline price path per crop set at initialisation. That avoids the noise but does not track each purchaser's realised index.
+Measuring prices against an undisturbed run makes \(M\) exactly one in that run and removes drift, at the cost of one extra run per experiment. It also imports every irregularity of the reference run into the coupled run, as the spike example shows. An alternative is a single baseline price path per crop set at initialization. That avoids the noise but does not track each purchaser's realized index.
 
 ## 6. Only positive substitution
 
@@ -49,7 +49,7 @@ Because every \(\rho > 0\) and \(\xi \ge 0\), the term can only produce substitu
 
 The factor applies one smooth response to everything a regional purchaser buys. Households and feed buyers behave differently, though. Households that eat a grain directly switch little and gradually, which is what the household elasticities measure. Feed buyers mix wheat and maize by least-cost rations: they hardly switch at all until the price of one relative to the other passes a break-even point, and then they switch a lot. In the United States, the share of wheat used as feed has ranged from under 1% to about 20% as the wheat-to-maize price ratio moved (Zulauf, 2016; [feed evidence](evidence-appendix.md#d-feed-demand)). How much of each grain goes to feed differs widely by region, so the strength and the shape of substitution should differ too.
 
-The published Agrimate has one purchaser and one consumer per region and crop, buying for every use, so a single factor has to stand in for both behaviours. The toy now includes an optional second channel to show what separating them would do. It is off by default, and with it off every result on this site is unchanged.
+The published Agrimate has one purchaser and one consumer per region and crop, buying for every use, so a single factor has to stand in for both behaviors. The toy now includes an optional second channel to show what separating them would do. It is off by default, and with it off every result on this site is unchanged.
 
 **Two channels.** For crop \(g\) with feed share \(\phi_g\) of its use,
 
@@ -76,7 +76,7 @@ is zero until the dearer grain's price exceeds the other's by the threshold \(\t
 
 ![Figure 8](figures/fig8_feed_threshold.png)
 
-**Figure 8.** Largest maize price rise in the toy as the wheat shock grows, at \(\xi = 0.3\) with fixed supply. The dashed line is the smooth term alone; the coloured lines add the feed channel with each region's feed shares. The grey band marks where feed switching would start and finish if the maize price did not move. Produced by `substitution_toy.py`.
+**Figure 8.** Largest maize price rise in the toy as the wheat shock grows, at \(\xi = 0.3\) with fixed supply. The dashed line is the smooth term alone; the colored lines add the feed channel with each region's feed shares. The gray band marks where feed switching would start and finish if the maize price did not move. Produced by `substitution_toy.py`.
 
 The figure shows three things:
 
@@ -99,4 +99,4 @@ The figure shows three things:
 Two further features are consequences, not choices, but should be stated alongside any results:
 
 - the **one-step lag** of consumption behind purchases ([Figure 4](results.md#the-one-step-lag-in-consumption));
-- the **absence of a shared regional budget**, which lets total grain spending rise by several per cent at \(\xi > 0\) ([Figure 1](results.md#a-50-wheat-price-rise)).
+- the **absence of a shared regional budget**, which lets total grain spending rise by several percent at \(\xi > 0\) ([Figure 1](results.md#a-50-wheat-price-rise)).

@@ -2,7 +2,7 @@
 
 This page runs the toy model in your browser. Move a slider and the model reruns: the same one region, three grains and 24 steps per year as on the [results page](results.md), with the same equations as on the [mechanism page](mechanism.md). The code is a line-by-line JavaScript port of `substitution_toy.py`. At the toy's default values it reproduces the Python results to within rounding error (about 10<sup>−15</sup>).
 
-The wheat price is imposed. It rises from the start of year 2, holds, then decays back. Rice and maize prices clear against fixed supply each step (or against supply that responds to price, if you raise the supply elasticity). Grey shading marks the rise and plateau of the shock.
+The wheat price is imposed. It rises from the start of year 2, holds, then decays back. Rice and maize prices clear against fixed supply each step (or against supply that responds to price, if you raise the supply elasticity). Gray shading marks the rise and plateau of the shock.
 
 <div id="toy-explorer" data-evidence="../data/evidence.json" data-literature="../literature/">
 <div class="cs-controls"></div>

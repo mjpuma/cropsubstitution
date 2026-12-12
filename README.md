@@ -35,7 +35,7 @@ python evidence/evidence_plot.py      # evidence figure and summary table
 
 Only `numpy` and `matplotlib` are needed. Both scripts run in a few seconds.
 
-## Licence
+## License
 
 Code is released under the [MIT License](LICENSE). Text, figures and the evidence table are released under [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0.md).
 

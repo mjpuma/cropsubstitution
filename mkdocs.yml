@@ -5,7 +5,7 @@ site_url: https://mjpuma.github.io/cropsubstitution/
 repo_url: https://github.com/mjpuma/cropsubstitution
 repo_name: mjpuma/cropsubstitution
 edit_uri: edit/main/docs/
-copyright: Text and figures CC BY 4.0; code MIT. See <a href="https://github.com/mjpuma/cropsubstitution#licence">licence</a>.
+copyright: Text and figures CC BY 4.0; code MIT. See <a href="https://github.com/mjpuma/cropsubstitution#license">license</a>.
 
 theme:
   name: material

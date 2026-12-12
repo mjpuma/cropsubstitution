@@ -4,9 +4,9 @@ This page sets out the demand functions that the substitution term modifies, the
 
 ## Demand in a crop-by-crop market model
 
-In Agrimate ([Kuhla, Kubiczek and Otto, 2025](https://doi.org/10.1016/j.ecolecon.2025.108546)) each region \(s\) has a **purchaser**, which buys grain from suppliers and holds the region's strategic stocks, and a **consumer**, which draws on those stocks. Time advances in steps \(t\) of half a month (24 steps per year). For crop \(g\), the purchaser faces a price index \(P^g_s(t)\): a weighted average of the prices offered by all suppliers to that region, normalised so that it is close to one in normal conditions.
+In Agrimate ([Kuhla, Kubiczek and Otto, 2025](https://doi.org/10.1016/j.ecolecon.2025.108546)) each region \(s\) has a **purchaser**, which buys grain from suppliers and holds the region's strategic stocks, and a **consumer**, which draws on those stocks. Time advances in steps \(t\) of half a month (24 steps per year). For crop \(g\), the purchaser faces a price index \(P^g_s(t)\): a weighted average of the prices offered by all suppliers to that region, normalized so that it is close to one in normal conditions.
 
-Purchases follow a budget-share demand function. With the price of all other goods normalised to one,
+Purchases follow a budget-share demand function. With the price of all other goods normalized to one,
 
 \[
 D^g_s(t) \;=\; \frac{B^g_s\, A^g_{d,s}(t)\, P^g_s(t)^{-\varepsilon^g_d}}{1 + A^g_{d,s}(t)\left[P^g_s(t)^{\,1-\varepsilon^g_d} - 1\right]} ,
@@ -59,7 +59,7 @@ The factor multiplies only the baseline share; the restocking correction is left
 
 ## Two properties that follow directly
 
-1. **Exact off switch.** At \(\xi = 0\) every exponent is zero and \(M = 1\) exactly, so each crop reproduces its single-crop behaviour.
+1. **Exact off switch.** At \(\xi = 0\) every exponent is zero and \(M = 1\) exactly, so each crop reproduces its single-crop behavior.
 2. **Exact identity in the reference run.** Because the reference is the undisturbed run itself, \(P^h = \bar P^h\) there and \(M = 1\) at any \(\xi\).
 
 ## What the term is not

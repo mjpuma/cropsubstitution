@@ -23,7 +23,7 @@ e_{gh} = \eta_{gh} = \xi\, \rho_{gh}\, \varepsilon^g_d .
 \tag{7}
 \]
 
-Away from \(P = 1\) it is \(\eta_{gh}/[1 + A_d(x-1)]\), which differs from \(\eta_{gh}\) by a few per cent for price changes of the size considered here.
+Away from \(P = 1\) it is \(\eta_{gh}/[1 + A_d(x-1)]\), which differs from \(\eta_{gh}\) by a few percent for price changes of the size considered here.
 
 ## Implied cross-price elasticities
 
@@ -50,7 +50,7 @@ For a wheat price rise by a factor \(r\), the wheat channel gives \(M = r^{\eta}
 
 ## Price response under fixed supply
 
-Linearising (1) around \(P = 1\) gives the effective own-price elasticity of purchases:
+Linearizing (1) around \(P = 1\) gives the effective own-price elasticity of purchases:
 
 \[
 -\frac{\partial \ln D}{\partial \ln P}\Big|_{P=1} = \varepsilon_d + A_d (1 - \varepsilon_d).

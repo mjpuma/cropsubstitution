@@ -242,7 +242,7 @@
     return out;
   }
 
-  // Peak responses of rice and maize, as summarised in toy_results.json.
+  // Peak responses of rice and maize, as summarized in toy_results.json.
   function peaks(run) {
     var p = run.params, out = {};
     function maxOf(a) { return Math.max.apply(null, a); }

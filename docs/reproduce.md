@@ -65,7 +65,7 @@ mkdocs serve
 
 A GitHub Actions workflow (`.github/workflows/pages.yml`) regenerates the figures from the code and publishes the site on every push to `main`.
 
-## Licences
+## Licenses
 
 - Code (`substitution_toy.py`, `evidence/evidence_plot.py`, workflow and configuration): [MIT License](https://github.com/mjpuma/cropsubstitution/blob/main/LICENSE).
 - Text, figures and the evidence table (`docs/`, `evidence/cereal_cross_price_elasticities.csv`): [Creative Commons Attribution 4.0 International](https://github.com/mjpuma/cropsubstitution/blob/main/LICENSE-CC-BY-4.0.md).

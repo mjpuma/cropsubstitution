@@ -189,7 +189,7 @@ terms:
     term: Multi-stage budgeting
     group: Demand systems and estimation methods
     match: [multi-stage budgeting, two-stage budgeting, three-stage budgeting, multi-stage, two-stage, three-stage]
-    definition: A modelling assumption that households first split spending across broad groups (food and non-food), then within a group (cereals), then across goods (rice, wheat, maize).
+    definition: A modeling assumption that households first split spending across broad groups (food and non-food), then within a group (cereals), then across goods (rice, wheat, maize).
 
   - key: conditional-elasticity
     term: Conditional elasticity
@@ -227,7 +227,7 @@ terms:
     term: Computable general equilibrium (CGE) model
     group: Markets and models
     match: [computable general equilibrium, general equilibrium, CGE]
-    definition: An economy-wide model in which all markets, including labour and capital, clear together, so a shock in one sector feeds through incomes and prices to every other.
+    definition: An economy-wide model in which all markets, including labor and capital, clear together, so a shock in one sector feeds through incomes and prices to every other.
 
   - key: gtap
     term: GTAP

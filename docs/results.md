@@ -19,7 +19,7 @@ In the undisturbed run (no wheat shock), the largest deviation of the substituti
 
 ![Figure 1](figures/fig1_wheat_shock_xi03.png)
 
-**Figure 1.** Response to a 50% wheat price rise at \(\xi = 0.3\). (a) Imposed wheat price and its reference. (b) Substitution factor for rice and maize; dotted lines show the undisturbed run, where \(M = 1\). (c) Change in the purchase share (solid, same step) and consumption share (dashed, one step later). (d) Change in price (solid) and consumption (dashed) relative to the undisturbed run. Grey shading marks the rise and plateau of the shock.
+**Figure 1.** Response to a 50% wheat price rise at \(\xi = 0.3\). (a) Imposed wheat price and its reference. (b) Substitution factor for rice and maize; dotted lines show the undisturbed run, where \(M = 1\). (c) Change in the purchase share (solid, same step) and consumption share (dashed, one step later). (d) Change in price (solid) and consumption (dashed) relative to the undisturbed run. Gray shading marks the rise and plateau of the shock.
 
 The substitution factor (panel b) follows the wheat price ratio, peaking at 1.018 for rice and 1.034 for maize. Maize responds about twice as strongly as rice because both its substitutability with wheat (\(\rho = 0.4\) against 0.3) and its demand elasticity (0.67 against 0.45) are larger. The purchase share moves with the factor at the same step, and the consumption share follows one step later (panel c). Rice and maize prices rise by up to 3.4% and 4.8%, and consumption by up to 1.1% and 2.3% (panel d). Consumption rises less than the share because the higher price works against it.
 
@@ -51,13 +51,13 @@ The rice purchase share rises by 3.92% at \(t_0\) itself. The consumption share 
 
 ## A spike in the reference price
 
-The reference \(\bar P\) is a recorded model run, not a smooth curve. Suppose the undisturbed run shows a spike in a partner crop's index at some step that the coupled run does not, for example because a supplier optimisation failed to converge at that step. Then the ratio \(P/\bar P\) falls far below one, and the factor reads it as a collapse in that crop's price. Ratios this extreme can occur in recorded runs; we use 0.21 as an illustrative value. With \(\xi = 0.3\), \(\rho = 0.4\) and \(\alpha = 3\), the exponent is \(0.3 \times 0.4/3 = 0.04\), and \(0.21^{0.04} = 0.939\). That is about a 6% cut in the affected crop's purchase share for that step, with the consumption share cut one step later.
+The reference \(\bar P\) is a recorded model run, not a smooth curve. Suppose the undisturbed run shows a spike in a partner crop's index at some step that the coupled run does not, for example because a supplier optimization failed to converge at that step. Then the ratio \(P/\bar P\) falls far below one, and the factor reads it as a collapse in that crop's price. Ratios this extreme can occur in recorded runs; we use 0.21 as an illustrative value. With \(\xi = 0.3\), \(\rho = 0.4\) and \(\alpha = 3\), the exponent is \(0.3 \times 0.4/3 = 0.04\), and \(0.21^{0.04} = 0.939\). That is about a 6% cut in the affected crop's purchase share for that step, with the consumption share cut one step later.
 
 ![Figure 5](figures/fig5_reference_spike.png)
 
 **Figure 5.** Effect of a one-step spike in the recorded wheat reference (\(P/\bar P = 0.21\)) with the actual wheat price unchanged, \(\xi = 0.3\). (a) Actual wheat index and recorded reference. (b) Substitution factor for rice and maize with \(\alpha = 3\) for all crops (solid) and with the toy's crop-specific \(\alpha\) values (dashed). (c) Resulting price change under fixed supply.
 
-With \(\alpha = 3\) for all crops, the maize factor falls to 0.937 and the rice factor to 0.951. The maize value is slightly below the single-channel 0.939 because rice prices also fall and feed back. With the crop-specific \(\alpha\) values, the maize factor falls to 0.878 and the rice factor to 0.933. Under fixed supply this lowers maize prices by 17% and rice prices by 12% for one step. That is a large artefact relative to the genuine spillovers above.
+With \(\alpha = 3\) for all crops, the maize factor falls to 0.937 and the rice factor to 0.951. The maize value is slightly below the single-channel 0.939 because rice prices also fall and feed back. With the crop-specific \(\alpha\) values, the maize factor falls to 0.878 and the rice factor to 0.933. Under fixed supply this lowers maize prices by 17% and rice prices by 12% for one step. That is a large artifact relative to the genuine spillovers above.
 
 ![Figure 6](figures/fig6_response_curve.png)
 

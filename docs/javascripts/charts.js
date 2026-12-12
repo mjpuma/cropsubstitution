@@ -1,7 +1,7 @@
 /*
  * Small SVG chart helpers for the interactive pages: a line chart with a
  * hover crosshair and a strip (dot) plot with per-dot tooltips. No
- * dependencies. Colours come from CSS custom properties in extra.css, so the
+ * dependencies. Colors come from CSS custom properties in extra.css, so the
  * charts follow the site's light and dark schemes.
  */
 (function () {

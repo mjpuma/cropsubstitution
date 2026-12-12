@@ -88,7 +88,7 @@ def _summary():
 def _notes(rows):
     notes = []
     text = " ".join(e["note"].lower() for e in rows)
-    if "orientation not labelled" in text or "row = demand assumed" in text:
+    if "orientation not labeled" in text or "row = demand assumed" in text:
         notes.append("table orientation assumed")
     if "not significant" in text:
         notes.append("some values not significant")

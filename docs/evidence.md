@@ -13,7 +13,7 @@ How strongly do wheat, rice and maize substitute for one another, and can the pu
     - **The toy's 0.03–0.16 is plausible but cannot be confirmed.** It lies near the middle of the compensated estimates: above the medians for rice–wheat, below them for pairs involving maize. It cannot represent complementarity, and its asymmetry follows own-price elasticities rather than budget shares.
 
 !!! warning "A research gap, stated plainly"
-    The parameters that determine how a price shock in one grain spreads to the others are among the least well identified in the food-security modelling toolkit. There is no agreed estimate, not even of sign, for rice–wheat substitution. No estimates exist for the aggregate regional demand (food, feed, processing and stocks together) that market models simulate. And the models used for policy analysis either do not publish their cross-crop parameters or set them to zero. We regard this gap as a research finding in its own right, not a detail to be hidden. It argues for treating the substitution scale \(\xi\) as a declared sensitivity range, and for new work estimating cross-crop demand responses at the market level.
+    The parameters that determine how a price shock in one grain spreads to the others are among the least well identified in the food-security modeling toolkit. There is no agreed estimate, not even of sign, for rice–wheat substitution. No estimates exist for the aggregate regional demand (food, feed, processing and stocks together) that market models simulate. And the models used for policy analysis either do not publish their cross-crop parameters or set them to zero. We regard this gap as a research finding in its own right, not a detail to be hidden. It argues for treating the substitution scale \(\xi\) as a declared sensitivity range, and for new work estimating cross-crop demand responses at the market level.
 
 ## Are these estimates relevant to Agrimate?
 
@@ -22,22 +22,22 @@ Agrimate's substitution term needs one thing from the literature: how strongly a
 | What Agrimate represents | What the published estimates measure | Match |
 |---|---|---|
 | A region's purchaser, buying for every use: food, feed, processing, biofuel and public stocks | Mostly household food demand. One study models total national use (China); one simulates feed demand (United States) | Weak for the purchaser; closer for the consumer, whose share describes food use |
-| A region, usually a country | National time series and national household surveys, but also single provinces, programme areas and small samples | Good for national studies, which are selected below |
+| A region, usually a country | National time series and national household surveys, but also single provinces, program areas and small samples | Good for national studies, which are selected below |
 | Responses within half-month steps after a shock | Annual series and one-off survey cross-sections, which reflect adjustment over a year or more | Weak: the estimates describe slower adjustment |
 | The exponent \(\eta\), a compensated response at baseline prices ([why](rationale.md#what-the-toys-eta-corresponds-to)) | Hicksian and Marshallian estimates, sometimes without saying which | Good for Hicksian estimates |
-| Behaviour during price spikes | Almost entirely normal-times data ([crisis filter](literature.md#crisis-episodes)) | Weak |
+| Behavior during price spikes | Almost entirely normal-times data ([crisis filter](literature.md#crisis-episodes)) | Weak |
 
 In practice this means:
 
 - **Use the estimates as a plausibility check, not a calibration target.** A region's implied \(\eta\) should sit within the range of that country's national Hicksian estimates. Where several national studies agree in sign and rough size, a region-specific \(\rho\) is defensible; elsewhere the substitution scale \(\xi\) should stay a declared sensitivity range.
 - **The evidence fits rice best and maize least.** Food takes about 84% of rice use, two thirds of wheat use and 12% of maize use (see [food, feed and other uses](#food-feed-and-other-uses)), so household food elasticities describe most of the rice market and little of the maize market, where feed dominates.
-- **Crises need a different channel.** In 2007/08 the wheat-to-rice link ran through export restrictions and public stocks ([market evidence](#market-evidence-from-the-200708-spike)), which in Agrimate belong to purchaser and trade behaviour, not to the demand term.
+- **Crises need a different channel.** In 2007/08 the wheat-to-rice link ran through export restrictions and public stocks ([market evidence](#market-evidence-from-the-200708-spike)), which in Agrimate belong to purchaser and trade behavior, not to the demand term.
 
 ## Estimates relevant to Agrimate
 
 We keep an estimate if it passes two tests:
 
-1. **National scale.** It describes a whole country, from a national time series or a nationally representative household survey. Estimates for urban or rural households, or for income groups, within a national survey are kept and labelled, because a regional model would combine them with population weights. Samples from one state or province, a programme area or a few hundred households are left out.
+1. **National scale.** It describes a whole country, from a national time series or a nationally representative household survey. Estimates for urban or rural households, or for income groups, within a national survey are kept and labeled, because a regional model would combine them with population weights. Samples from one state or province, a program area or a few hundred households are left out.
 2. **Verified, with no quality flag.** We read the value in the primary source or a working-paper version, and neither we nor the authors flagged a problem with its reliability or its consistency with demand theory.
 
 <!-- agrimate-counts --> The classification of every study, with the reason for each exclusion, is in [agrimate_relevance.csv](https://github.com/mjpuma/cropsubstitution/blob/main/evidence/agrimate_relevance.csv). The [literature explorer](literature.md) shows these estimates by default.
@@ -85,7 +85,7 @@ This section compares the toy with every verified estimate, including those left
 
 ![Figure 7](figures/fig7_evidence_vs_toy.png)
 
-**Figure 7.** Published cross-price elasticities among wheat, rice and maize (signed logarithmic scale) and the toy model's implied range. Marker shape gives the elasticity concept; colour gives how the value was verified. Produced by `evidence/evidence_plot.py` from the [evidence CSV](https://github.com/mjpuma/cropsubstitution/blob/main/evidence/cereal_cross_price_elasticities.csv).
+**Figure 7.** Published cross-price elasticities among wheat, rice and maize (signed logarithmic scale) and the toy model's implied range. Marker shape gives the elasticity concept; color gives how the value was verified. Produced by `evidence/evidence_plot.py` from the [evidence CSV](https://github.com/mjpuma/cropsubstitution/blob/main/evidence/cereal_cross_price_elasticities.csv).
 
 **Table 3.** Summary of verified estimates by directed pair and concept. The table counts estimates, not studies; several studies report more than one estimate, for example by income group. Secondary, not re-verified and feed-model values are excluded.
 
@@ -134,7 +134,7 @@ The following gaps are findings of this review, not omissions.
 4. **The sign depends on concept and method.** Marshallian and Hicksian estimates often disagree in sign. National time-series systems tend to give complements and household surveys substitutes. Several studies do not state which concept they report or which way their elasticity matrix reads, and some tables are internally inconsistent.
 5. **The level of aggregation does not match.** No estimates exist for aggregate regional demand that includes feed, processing and public stocks. Feed-demand evidence is almost entirely from the United States and mostly decades old. No feed elasticity involving rice was found.
 6. **Geographic gaps.** We found no verified pairwise estimates for Brazil, Peru, Colombia, Korea, Iran, Myanmar, Senegal, Morocco, Zambia or Mozambique, and no peer-reviewed estimate of the recent wheat-for-maize feed switching in China.
-7. **Crisis behaviour is unmeasured.** Almost all elasticities are estimated from normal-times variation. The best-documented crisis episode (2007/08) suggests that cross-crop transmission ran through policy and expectations, which demand elasticities do not capture.
+7. **Crisis behavior is unmeasured.** Almost all elasticities are estimated from normal-times variation. The best-documented crisis episode (2007/08) suggests that cross-crop transmission ran through policy and expectations, which demand elasticities do not capture.
 
 ## Method of this review
 
