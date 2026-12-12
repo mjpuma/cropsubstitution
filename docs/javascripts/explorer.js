@@ -33,6 +33,15 @@
       { path: "halfLife", label: "Decay half-life", min: 1, max: 24, step: 1, f: months }
     ] }
   ];
+  var pct0 = function (v) { return Math.round(v * 100) + "%"; };
+  GROUPS.push({ title: "Feed channel (off when both feed shares are 0)", feed: true, items: [
+    { path: "feed.phi.wheat", label: "Wheat used as " + T("feed-demand", "feed"), min: 0, max: 0.9, step: 0.01, f: pct0 },
+    { path: "feed.phi.maize", label: "Maize used as feed", min: 0, max: 0.95, step: 0.01, f: pct0 },
+    { path: "feed.v_wm", label: "Wheat use ÷ maize use", min: 0.05, max: 4, step: 0.01, f: function (v) { return v.toFixed(2); } },
+    { path: "feed.tau", label: "Switching " + T("feed-threshold", "threshold") + " (price premium)", min: 0, max: 0.5, step: 0.01, f: pct0 },
+    { path: "feed.width", label: "Switching band", min: 0.05, max: 1, step: 0.01, f: pct0 },
+    { path: "feed.smax", label: "Largest share of feed that switches", min: 0, max: 1, step: 0.05, f: pct0 }
+  ] });
   function months(v) { var m = v / 2; return (m === 1 ? "1 month" : fmt(m, m % 1 ? 1 : 0) + " months"); }
 
   function get(o, path) { return path.split(".").reduce(function (a, k) { return a[k]; }, o); }
@@ -42,7 +51,7 @@
   // Restore a shared configuration from the URL (?xi=0.6&rise=1 ...).
   var q = new URLSearchParams(location.search);
   GROUPS.forEach(function (g) { g.items.forEach(function (it) {
-    var key = it.path.replace(".", "_");
+    var key = it.path.replace(/\./g, "_");
     if (q.has(key) && !isNaN(parseFloat(q.get(key)))) set(params, it.path, Math.min(it.max, Math.max(it.min, parseFloat(q.get(key)))));
   }); });
 
@@ -53,7 +62,7 @@
     var fs = document.createElement("fieldset");
     fs.innerHTML = "<legend>" + g.title + "</legend>";
     g.items.forEach(function (it) {
-      var id = "cs-" + it.path.replace(".", "-");
+      var id = "cs-" + it.path.replace(/\./g, "-");
       var row = document.createElement("div"); row.className = "cs-slider";
       row.innerHTML = '<label for="' + id + '">' + it.label + '</label><output for="' + id + '"></output>' +
         '<input type="range" id="' + id + '" min="' + it.min + '" max="' + it.max + '" step="' + it.step + '">';
@@ -63,6 +72,20 @@
       inputs[it.path] = { inp: inp, out: out, it: it };
       fs.appendChild(row);
     });
+    if (g.feed) {
+      var pre = document.createElement("div"); pre.className = "cs-presets";
+      pre.innerHTML = '<span class="cs-muted">Feed shares from USDA PSD (2025):</span> ' +
+        ["Off", "India", "China", "European Union", "United States"].map(function (n) {
+          return '<button type="button" class="md-button" data-region="' + n + '">' + n + "</button>";
+        }).join("");
+      pre.addEventListener("click", function (e) {
+        var n = e.target.getAttribute("data-region"); if (!n) return;
+        var src = n === "Off" ? { phi: { wheat: 0, rice: 0, maize: 0 }, v_wm: 1 } : TM.FEED_REGIONS[n];
+        params.feed.phi.wheat = src.phi.wheat; params.feed.phi.maize = src.phi.maize; params.feed.v_wm = src.v_wm;
+        syncControls(); schedule();
+      });
+      fs.insertBefore(pre, fs.children[1]);
+    }
     ctl.appendChild(fs);
   });
   var bar = document.createElement("div"); bar.className = "cs-buttons";
@@ -75,9 +98,13 @@
     if (act === "reset") params = JSON.parse(JSON.stringify(TM.DEFAULTS));
     if (act === "off") params.xi = 0;
     if (act === "csv") return downloadCsv();
-    Object.keys(inputs).forEach(function (p) { var x = inputs[p]; x.inp.value = get(params, p); x.out.textContent = x.it.f(+x.inp.value); });
+    syncControls();
     schedule();
   });
+
+  function syncControls() {
+    Object.keys(inputs).forEach(function (p) { var x = inputs[p]; x.inp.value = get(params, p); x.out.textContent = x.it.f(+x.inp.value); });
+  }
 
   // ---- literature summary for the elasticity table ----
   var lit = null;
@@ -141,9 +168,12 @@
     var spend = extreme(run.t.map(function (t) {
       var s = 0, s0 = 0; [1, 2].forEach(function (g) { s += run.P[g][t] * run.D[g][t]; s0 += run.pbar[g][t] * run.q_ref[g][t]; }); return s / s0 - 1;
     }));
+    var tPeak = run.ratio_w.reduce(function (b, v, i) { return Math.abs(v - 1) > Math.abs(run.ratio_w[b] - 1) ? i : b; }, 0);
+    var ratioWM = run.P[0][tPeak] / run.P[2][tPeak];
     var html = "<thead><tr><th>Largest response</th><th>Rice</th><th>Maize</th></tr></thead><tbody>" +
       rows.map(function (r) { return "<tr><td>" + r[0] + "</td><td>" + pct(r[1](1)) + "</td><td>" + pct(r[1](2)) + "</td></tr>"; }).join("") +
-      '<tr><td>Rice + maize purchasers’ spending</td><td colspan="2">' + pct(spend) + "</td></tr></tbody>";
+      '<tr><td>Rice + maize purchasers’ spending</td><td colspan="2">' + pct(spend) + "</td></tr>" +
+      '<tr><td>Wheat-to-maize price ratio at the wheat peak</td><td colspan="2">' + ratioWM.toFixed(2) + "</td></tr></tbody>";
     root.querySelector(".cs-peaks").innerHTML = html;
 
     // Implied elasticities against the literature.
@@ -163,7 +193,7 @@
 
     // Keep the configuration in the URL so it can be shared.
     var qs = new URLSearchParams();
-    Object.keys(inputs).forEach(function (p) { if (get(params, p) !== get(TM.DEFAULTS, p)) qs.set(p.replace(".", "_"), get(params, p)); });
+    Object.keys(inputs).forEach(function (p) { if (get(params, p) !== get(TM.DEFAULTS, p)) qs.set(p.replace(/\./g, "_"), get(params, p)); });
     var s = qs.toString();
     history.replaceState(null, "", location.pathname + (s ? "?" + s : "") + location.hash);
   }

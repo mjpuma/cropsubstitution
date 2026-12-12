@@ -69,6 +69,28 @@ RAMP, HOLD, HALF_LIFE = 6, 6, 6
 
 COLORS = {"wheat": "#b8860b", "rice": "#2e7d32", "maize": "#c62828"}
 
+# Optional feed channel (off by default, so every result above is unchanged).
+# Feed buyers mix wheat and maize by least-cost rations: they switch only once
+# the price of one relative to the other passes a threshold, and then switch a
+# lot. The channel acts on each crop's feed share; the smooth term acts on the
+# rest. Rice is treated as a food grain (USDA PSD records no rice feed use).
+#   phi    feed share of each crop's use
+#   v_wm   wheat use divided by maize use in the region
+#   tau    relative price premium at which switching starts (0.15 = 15%)
+#   width  further premium over which switching completes
+#   smax   largest share of the dearer grain's feed use that can move
+FEED_OFF = {"phi": {"wheat": 0.0, "rice": 0.0, "maize": 0.0}, "v_wm": 1.0,
+            "tau": 0.15, "width": 0.25, "smax": 0.5}
+FEED_PAIRS = {(2, 0), (0, 2)}  # (gaining crop, losing crop): maize and wheat only
+
+# Feed shares and wheat-to-maize use ratios from USDA PSD, 2025 market year.
+FEED_REGIONS = {
+    "India": {"phi": {"wheat": 0.06, "rice": 0.0, "maize": 0.58}, "v_wm": 2.25},
+    "China": {"phi": {"wheat": 0.22, "rice": 0.0, "maize": 0.74}, "v_wm": 0.47},
+    "European Union": {"phi": {"wheat": 0.44, "rice": 0.0, "maize": 0.73}, "v_wm": 1.55},
+    "United States": {"phi": {"wheat": 0.10, "rice": 0.0, "maize": 0.48}, "v_wm": 0.09},
+}
+
 
 # ---------------------------------------------------------------------------
 # Building blocks
@@ -85,6 +107,38 @@ def substitution_factor(g, ratios, xi, alpha):
     for h in range(3):
         if h != g:
             m *= ratios[h] ** eta(g, h, xi, alpha)
+    return m
+
+
+def feed_switch(q, feed):
+    """Share of the dearer grain's feed use that moves to the other grain.
+
+    q is the dearer grain's price relative to the other's, with the normal
+    ratio set to 1. Zero until q passes 1 + tau, then a smooth step (zero
+    slope at both ends) that reaches smax once q passes (1 + tau)(1 + width).
+    """
+    if feed["smax"] <= 0 or q <= 1.0 + feed["tau"]:
+        return 0.0
+    z = min((np.log(q) - np.log(1.0 + feed["tau"])) / np.log(1.0 + feed["width"]), 1.0)
+    return feed["smax"] * z * z * (3.0 - 2.0 * z)
+
+
+def total_factor(g, m_food, prices, feed):
+    """Blend of the two channels for crop g.
+
+    The smooth factor m_food applies to the food share (1 - phi_g). The feed
+    share gains the feed use that switches in from the other feed grain
+    (scaled by their use ratio) and loses what switches out. With every phi
+    zero this returns m_food exactly.
+    """
+    phi = feed["phi"]
+    pg = phi[CROPS[g]]
+    m = (1.0 - pg) * m_food + pg
+    for h in range(3):
+        if (g, h) in FEED_PAIRS:
+            vol = feed["v_wm"] if h == W else 1.0 / feed["v_wm"]  # use of h / use of g
+            m += phi[CROPS[h]] * vol * feed_switch(prices[h] / prices[g], feed)
+            m -= pg * feed_switch(prices[g] / prices[h], feed)
     return m
 
 
@@ -138,7 +192,7 @@ def wheat_shock_shape():
 # Simulation
 # ---------------------------------------------------------------------------
 
-def simulate(xi, alpha=ALPHA, wheat_rise=0.5, wheat_path=None, pbar_seen=None):
+def simulate(xi, alpha=ALPHA, wheat_rise=0.5, wheat_path=None, pbar_seen=None, feed=None):
     """Run the toy region.
 
     wheat_rise : peak proportional wheat price rise above its reference.
@@ -146,7 +200,9 @@ def simulate(xi, alpha=ALPHA, wheat_rise=0.5, wheat_path=None, pbar_seen=None):
     pbar_seen  : optional reference paths used inside M (default: the true
                  undisturbed run). Used to show what a spike in the recorded
                  reference does.
+    feed       : optional feed-channel settings (default FEED_OFF: no feed channel).
     """
+    feed = FEED_OFF if feed is None else feed
     pbar = reference_prices()
     seen = pbar if pbar_seen is None else pbar_seen
     eps_d = np.array([1.0 / alpha[c] for c in CROPS])
@@ -172,20 +228,60 @@ def simulate(xi, alpha=ALPHA, wheat_rise=0.5, wheat_path=None, pbar_seen=None):
         p_r, p_m = pbar[R, t], pbar[M_, t]
         # Rice and maize respond to each other as well as to wheat, so solve
         # the two markets jointly by fixed-point iteration.
-        for _ in range(200):
+        def factors(p_r, p_m):
             ratios = np.array([P[W, t] / seen[W, t], p_r / seen[R, t], p_m / seen[M_, t]])
-            m_r = substitution_factor(R, ratios, xi, alpha)
-            m_m = substitution_factor(M_, ratios, xi, alpha)
+            now = (P[W, t], p_r, p_m)
+            return (total_factor(R, substitution_factor(R, ratios, xi, alpha), now, feed),
+                    total_factor(M_, substitution_factor(M_, ratios, xi, alpha), now, feed))
+
+        def clear_rice(p_r, p_m):
+            return solve_price(q_ref[R, t], pbar[R, t], np.clip(A_D_STAR * factors(p_r, p_m)[0], 0, 1), eps_d[R], p_r)
+
+        converged = False
+        for _ in range(200):
+            m_r, m_m = factors(p_r, p_m)
             new_r = solve_price(q_ref[R, t], pbar[R, t], np.clip(A_D_STAR * m_r, 0, 1), eps_d[R], p_r)
             new_m = solve_price(q_ref[M_, t], pbar[M_, t], np.clip(A_D_STAR * m_m, 0, 1), eps_d[M_], p_m)
             done = abs(new_r - p_r) < 1e-14 and abs(new_m - p_m) < 1e-14
             p_r, p_m = new_r, new_m
             if done:
+                converged = True
                 break
+        if not converged:
+            # A sharp feed threshold can make the simple iteration flip between
+            # "switching off" and "fully on". Maize excess demand falls as the
+            # maize price rises, so bisect on the log maize price, re-clearing
+            # rice at each trial price.
+            def rice_at(p_m):
+                p_r = pbar[R, t]
+                for _ in range(200):
+                    new_r = clear_rice(p_r, p_m)
+                    if abs(new_r - p_r) < 1e-14:
+                        return new_r
+                    p_r = new_r
+                return p_r
+
+            def gap(log_pm):
+                p_m = np.exp(log_pm)
+                p_r = rice_at(p_m)
+                m_m = factors(p_r, p_m)[1]
+                p_star = solve_price(q_ref[M_, t], pbar[M_, t], np.clip(A_D_STAR * m_m, 0, 1), eps_d[M_], p_m)
+                return np.log(p_star) - log_pm
+
+            lo, hi = np.log(pbar[M_, t]) - 3.0, np.log(pbar[M_, t]) + 3.0
+            for _ in range(80):
+                mid = 0.5 * (lo + hi)
+                if gap(mid) > 0:
+                    lo = mid
+                else:
+                    hi = mid
+            p_m = np.exp(0.5 * (lo + hi))
+            p_r = rice_at(p_m)
         P[R, t], P[M_, t] = p_r, p_m
         ratios = np.array([P[W, t] / seen[W, t], P[R, t] / seen[R, t], P[M_, t] / seen[M_, t]])
+        now = (P[W, t], P[R, t], P[M_, t])
         for g in (R, M_):
-            M[g, t] = substitution_factor(g, ratios, xi, alpha)
+            M[g, t] = total_factor(g, substitution_factor(g, ratios, xi, alpha), now, feed)
             A_d[g, t] = np.clip(A_D_STAR * M[g, t], 0, 1)
             m_prev = M[g, t - 1] if t > 0 else 1.0
             A_c[g, t] = A_C_STAR * m_prev
@@ -445,6 +541,49 @@ def fig_response_curve(path):
     plt.close(fig)
 
 
+def fig_feed(path, xi=0.3):
+    """Peak maize price response against the size of the wheat shock, with and
+    without the feed channel, for four regions' feed shares (USDA PSD)."""
+    rises = np.linspace(0.0, 1.5, 31)
+    styles = {"food channel only": ("0.45", "--")}
+    colors = ["#1f6fd0", "#d9601a", "#008f73", "#a2399f"]  # regions, not crops
+    curves = {"food channel only": [st_peak(simulate(xi, wheat_rise=r), M_) for r in rises]}
+    for (name, reg), c in zip(FEED_REGIONS.items(), colors):
+        feed = {**FEED_OFF, **reg}
+        curves[name] = [st_peak(simulate(xi, wheat_rise=r, feed=feed), M_) for r in rises]
+        styles[name] = (c, "-")
+    fig, ax = plt.subplots(figsize=(7.5, 4.4))
+    for name, ys in curves.items():
+        c, ls = styles[name]
+        ax.plot(100 * rises, 100 * np.array(ys), color=c, ls=ls, lw=2, label=name)
+    # End labels, spaced so that close lines do not overprint.
+    ends = sorted((100 * ys[-1], name) for name, ys in curves.items())
+    placed = []
+    for y, name in ends:
+        y_lab = max(y, placed[-1] + 2.6) if placed else y
+        placed.append(y_lab)
+        ax.annotate(name if name != "food channel only" else "food only", (150, y), xytext=(153, y_lab),
+                    textcoords="data", va="center", fontsize=8, color="0.2")
+    lo = 100 * FEED_OFF["tau"]
+    ax.axvspan(lo, 100 * ((1 + FEED_OFF["tau"]) * (1 + FEED_OFF["width"]) - 1), color="0.93", zorder=0)
+    ax.text(lo + 1, ax.get_ylim()[1] * 0.95, "feed switching band\n(if maize price unchanged)", fontsize=8, va="top", color="0.35")
+    ax.set_xlim(0, 188)
+    ax.set_xlabel("peak wheat price rise (%)")
+    ax.set_ylabel("peak maize price change (%)")
+    ax.set_title(f"Maize response with a threshold feed channel ($\\xi$ = {xi}, fixed supply)")
+    ax.legend(fontsize=8, title="feed shares from", title_fontsize=8)
+    fig.tight_layout()
+    fig.savefig(path, dpi=150)
+    plt.close(fig)
+    return {name: {f"{int(round(100 * r))}%": float(y) for r, y in zip(rises, ys) if int(round(100 * r)) in (10, 20, 30, 50, 100, 150)}
+            for name, ys in curves.items()}
+
+
+def st_peak(run, g):
+    """Largest proportional price rise of crop g against the undisturbed run."""
+    return float((run["P"][g] / run["pbar"][g]).max() - 1)
+
+
 # ---------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------
@@ -497,6 +636,7 @@ def main():
         for g in (R, M_)} for label, run in spike_runs.items()}
     fig_response_curve(os.path.join(FIG_DIR, "fig6_response_curve.png"))
 
+    results["feed_channel"] = fig_feed(os.path.join(FIG_DIR, "fig8_feed_threshold.png"))
     results["bote"] = bote()
     with open(os.path.join(outdir, "toy_results.json"), "w") as f:
         json.dump(results, f, indent=1)

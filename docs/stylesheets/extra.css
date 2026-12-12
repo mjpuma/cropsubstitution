@@ -40,6 +40,8 @@
 .cs-slider { display: grid; grid-template-columns: 1fr auto; align-items: baseline; margin: 0.35rem 0; font-size: 0.68rem; }
 .cs-slider output { font-variant-numeric: tabular-nums; font-weight: 600; }
 .cs-slider input[type="range"] { grid-column: 1 / -1; width: 100%; margin: 0.15rem 0 0; accent-color: var(--md-accent-fg-color); min-height: 1.4rem; }
+.cs-presets { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; margin: 0.2rem 0 0.5rem; font-size: 0.62rem; }
+.md-typeset .cs-presets .md-button { font-size: 0.6rem; padding: 0.2em 0.7em; margin: 0; }
 .cs-buttons { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .md-typeset .cs-buttons .md-button, .md-typeset .cs-filters .md-button { font-size: 0.64rem; padding: 0.3em 1em; margin: 0; }
 .cs-grid4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.4rem 1.2rem; }

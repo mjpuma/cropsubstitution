@@ -45,6 +45,55 @@ Measuring prices against an undisturbed run makes \(M\) exactly one in that run 
 
 Because every \(\rho > 0\) and \(\xi \ge 0\), the term can only produce substitutes. Many estimates, especially Marshallian ones and those from national time series, find cereals to be complements. If the term is read as a compensated (Hicksian) effect, positive values are the natural choice. But the model then carries no income effect from staple price rises, which in poor regions is the main channel by which a rice price spike reduces wheat or maize consumption.
 
+## 7. Food and feed: one smooth term or two channels?
+
+The factor applies one smooth response to everything a regional purchaser buys. Households and feed buyers behave differently, though. Households that eat a grain directly switch little and gradually, which is what the household elasticities measure. Feed buyers mix wheat and maize by least-cost rations: they hardly switch at all until the price of one relative to the other passes a break-even point, and then they switch a lot. In the United States, the share of wheat used as feed has ranged from under 1% to about 20% as the wheat-to-maize price ratio moved (Zulauf, 2016; [feed evidence](evidence-appendix.md#d-feed-demand)). How much of each grain goes to feed differs widely by region, so the strength and the shape of substitution should differ too.
+
+The published Agrimate has one purchaser and one consumer per region and crop, buying for every use, so a single factor has to stand in for both behaviours. The toy now includes an optional second channel to show what separating them would do. It is off by default, and with it off every result on this site is unchanged.
+
+**Two channels.** For crop \(g\) with feed share \(\phi_g\) of its use,
+
+\[
+M^g \;=\; (1-\phi_g)\, M^g_{\text{food}} \;+\; \phi_g\Big[1 - \sum_h F\!\big(P^g/P^h\big)\Big] \;+\; \sum_h \phi_h\,\frac{V_h}{V_g}\, F\!\big(P^h/P^g\big),
+\]
+
+where \(M^g_{\text{food}}\) is the smooth factor of equation (3), \(V\) is each crop's total use, and the sums run over the other feed grain (only wheat and maize; rice is treated as food). The switching function
+
+\[
+F(q) \;=\; s_{\max}\, S(z), \qquad z = \min\!\left\{\max\!\left[\frac{\ln q - \ln(1+\tau)}{\ln(1+w)},\,0\right],1\right\}, \qquad S(z) = 3z^2 - 2z^3,
+\]
+
+is zero until the dearer grain's price exceeds the other's by the threshold \(\tau\), rises smoothly over a further band \(w\), and moves at most a share \(s_{\max}\) of the dearer grain's feed use. The toy uses \(\tau = 0.15\), \(w = 0.25\) and \(s_{\max} = 0.5\); these are illustrative, not estimated. Prices are compared with their normal ratio (here 1), not with an undisturbed run.
+
+**Regional dependence comes from data.** The feed shares and use ratios are observed, so no region needs a hand-set \(\rho\):
+
+| Region (USDA PSD, 2025) | Wheat used as feed | Maize used as feed | Wheat use / maize use |
+|---|---|---|---|
+| India | 6% | 58% | 2.25 |
+| China | 22% | 74% | 0.47 |
+| European Union | 44% | 73% | 1.55 |
+| United States | 10% | 48% | 0.09 |
+
+![Figure 8](figures/fig8_feed_threshold.png)
+
+**Figure 8.** Largest maize price rise in the toy as the wheat shock grows, at \(\xi = 0.3\) with fixed supply. The dashed line is the smooth term alone; the coloured lines add the feed channel with each region's feed shares. The grey band marks where feed switching would start and finish if the maize price did not move. Produced by `substitution_toy.py`.
+
+The figure shows three things:
+
+- **Below the threshold, feed-heavy regions substitute less.** At a 10% wheat rise, maize prices rise by 0.3–0.6% with the feed channel, against 1.1% with the smooth term alone, because the smooth response now covers only the food share. This is why substitution is hard to see in normal-times data.
+- **Past the threshold, the response depends on how much wheat is fed.** At a 50% wheat rise, maize prices rise by 22% with the European Union's shares, 11% with India's, 8.5% with China's and 3% with those of the United States, against 5% with the smooth term. The European Union feeds a lot of wheat relative to its maize use; the United States feeds very little. India moves despite feeding little wheat, because it uses twice as much wheat as maize.
+- **Arbitrage pins the price ratio.** Once switching starts, maize prices rise until the wheat-to-maize ratio is back inside the switching band, so maize follows wheat. The response then levels off as switching reaches \(s_{\max}\). All toy numbers are upper bounds, because supply is fixed.
+
+**What separating the channels would need in a full model:**
+
+- feed shares by region and crop (USDA PSD has them for wheat and maize, not for rice), and a decision on whether processing and biofuel use, which PSD reports together, belong with food or with neither;
+- a normal price ratio for each grain pair and region, instead of the undisturbed run. This avoids the reference-spike problem of [choice 5](#5-the-undisturbed-run-reference) but has to be set at calibration;
+- values for \(\tau\), \(w\) and \(s_{\max}\). The US feed-share evidence and least-cost feed formulation could constrain them; no cross-country estimates exist;
+- a market-clearing step that copes with a sharp threshold. In the toy the simple fixed-point iteration flips between "no switching" and "full switching", so the toy falls back to bisection on the maize price;
+- ideally, a separate feed buyer in each region, so that the threshold sits with the agent that makes the decision rather than inside an averaged factor.
+
+*Evidence:* the feed-demand studies are the only evidence of large cross-grain responses, and they come almost entirely from the United States. Household studies cannot speak to this channel at all.
+
 ## Consequences to report alongside results
 
 Two further features are consequences, not choices, but should be stated alongside any results:

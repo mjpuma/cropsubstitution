@@ -36,6 +36,7 @@ The wheat price is imposed. It rises from the start of year 2, holds, then decay
 - **Double the wheat price.** A rise of +100% is the larger of the two cases on the [calculations page](calculations.md). The responses grow with the logarithm of the price ratio, not with the ratio itself.
 - **Let supply respond.** Raising the supply elasticity lets quantities absorb part of the demand shift, so prices rise less.
 - **Lower \(\alpha\) for maize.** A smaller \(\alpha\) means more elastic demand, so a larger implied elasticity and a larger response.
+- **Turn on the feed channel.** Pick a region under "Feed channel" and compare a 10% wheat shock with a 50% one. Below the switching threshold the feed-heavy regions respond less than the smooth term alone; past it, regions that feed a lot of wheat (the European Union) see maize prices follow wheat closely. See [design choice 7](design-choices.md#7-food-and-feed-one-smooth-term-or-two-channels).
 - **Make the shock negative.** A wheat price fall makes the factor drop below one, and rice and maize prices fall with it.
 
 Each setting is kept in the page address, so you can bookmark a configuration or send it to someone. The download button saves the full run as a CSV file.

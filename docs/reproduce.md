@@ -20,7 +20,7 @@ python substitution_toy.py
 
 This prints the identity checks, the implied elasticities (Table 1), the response to wheat price rises (Table 2), the reference-spike and lag results, and writes:
 
-- `figures/fig1_wheat_shock_xi03.png` to `figures/fig6_response_curve.png`;
+- `figures/fig1_wheat_shock_xi03.png` to `figures/fig6_response_curve.png`, and `figures/fig8_feed_threshold.png` for the optional feed channel ([design choice 7](design-choices.md#7-food-and-feed-one-smooth-term-or-two-channels));
 - `toy_results.json`, with every number quoted on the [results](results.md) and [calculations](calculations.md) pages.
 
 Use `--outdir DIR` to write them elsewhere. The website uses `--outdir docs`.

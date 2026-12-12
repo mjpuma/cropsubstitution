@@ -263,6 +263,19 @@ terms:
     definition: Grain bought to feed livestock rather than eaten directly. Feed buyers switch between grains on price more readily than households do.
     see: evidence-appendix.md#d-feed-demand
 
+  - key: feed-threshold
+    term: Feed switching threshold
+    group: Markets and models
+    match: [switching threshold, feed switching, feed channel]
+    definition: The relative price at which feed buyers start replacing one grain with another. Below it they barely switch; past it, least-cost rations shift quickly, so substitution looks absent in normal times and large in a price spike.
+    see: design-choices.md#7-food-and-feed-one-smooth-term-or-two-channels
+
+  - key: least-cost-ration
+    term: Least-cost ration
+    group: Markets and models
+    match: [least-cost rations, least-cost ration, least-cost feed formulation]
+    definition: The cheapest mix of feed ingredients that meets an animal's nutritional requirements, usually found by linear programming. Because the solution jumps between ingredients as prices change, feed demand switches abruptly rather than smoothly.
+
   - key: derived-demand
     term: Derived demand
     group: Markets and models

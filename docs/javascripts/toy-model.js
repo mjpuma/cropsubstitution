@@ -27,15 +27,29 @@
     rho: { wheat_rice: 0.3, wheat_maize: 0.4, rice_maize: 0.2 },
     supplyElasticity: 0.0,
     ramp: 6, hold: 6, halfLife: 6,   // steps (24 per year)
-    aD: 0.15, aC: 0.15, epsC: 0.1
+    aD: 0.15, aC: 0.15, epsC: 0.1,
+    // Optional feed channel (off: every feed share zero). See substitution_toy.py.
+    feed: { phi: { wheat: 0, rice: 0, maize: 0 }, v_wm: 1.0, tau: 0.15, width: 0.25, smax: 0.5 }
   };
+  // Feed shares and wheat-to-maize use ratios from USDA PSD, 2025 market year.
+  var FEED_REGIONS = {
+    "India": { phi: { wheat: 0.06, rice: 0, maize: 0.58 }, v_wm: 2.25 },
+    "China": { phi: { wheat: 0.22, rice: 0, maize: 0.74 }, v_wm: 0.47 },
+    "European Union": { phi: { wheat: 0.44, rice: 0, maize: 0.73 }, v_wm: 1.55 },
+    "United States": { phi: { wheat: 0.10, rice: 0, maize: 0.48 }, v_wm: 0.09 }
+  };
+  var FEED_PAIRS = { "2,0": true, "0,2": true };  // (gaining, losing): maize and wheat only
 
   function withDefaults(p) {
     var o = JSON.parse(JSON.stringify(DEFAULTS));
     p = p || {};
     Object.keys(p).forEach(function (k) {
       if (p[k] && typeof p[k] === "object" && !Array.isArray(p[k]) && o[k] && typeof o[k] === "object") {
-        Object.keys(p[k]).forEach(function (j) { o[k][j] = p[k][j]; });
+        Object.keys(p[k]).forEach(function (j) {
+          if (p[k][j] && typeof p[k][j] === "object" && o[k][j] && typeof o[k][j] === "object") {
+            Object.keys(p[k][j]).forEach(function (i) { o[k][j][i] = p[k][j][i]; });
+          } else o[k][j] = p[k][j];
+        });
       } else if (p[k] !== undefined) {
         o[k] = p[k];
       }
@@ -58,6 +72,27 @@
   function substitutionFactor(g, ratios, xi, rho, alpha) {
     var m = 1.0;
     for (var h = 0; h < 3; h++) if (h !== g) m *= Math.pow(ratios[h], eta(g, h, xi, rho, alpha));
+    return m;
+  }
+
+  // Share of the dearer grain's feed use that moves to the other grain.
+  function feedSwitch(q, feed) {
+    if (feed.smax <= 0 || q <= 1.0 + feed.tau) return 0.0;
+    var z = Math.min((Math.log(q) - Math.log(1.0 + feed.tau)) / Math.log(1.0 + feed.width), 1.0);
+    return feed.smax * z * z * (3.0 - 2.0 * z);
+  }
+
+  // Food channel (smooth factor) on the food share, feed channel on the feed share.
+  function totalFactor(g, mFood, prices, feed) {
+    var phi = feed.phi, pg = phi[CROPS[g]];
+    var m = (1.0 - pg) * mFood + pg;
+    for (var h = 0; h < 3; h++) {
+      if (FEED_PAIRS[g + "," + h]) {
+        var vol = h === W ? feed.v_wm : 1.0 / feed.v_wm;
+        m += phi[CROPS[h]] * vol * feedSwitch(prices[h] / prices[g], feed);
+        m -= pg * feedSwitch(prices[g] / prices[h], feed);
+      }
+    }
     return m;
   }
 
@@ -135,22 +170,54 @@
     var D = qRef.map(function (a) { return a.slice(); });
     var C = cRef.map(function (a) { return a.slice(); });
 
+    var feed = p.feed;
     for (var t = 0; t < T; t++) {
       var pr = pbar[R][t], pm = pbar[MZ][t];
-      for (var it = 0; it < 200; it++) {
+      var factors = function (pr, pm) {
         var ratios = [P[W][t] / seen[W][t], pr / seen[R][t], pm / seen[MZ][t]];
-        var mr = substitutionFactor(R, ratios, xi, rho, alpha);
-        var mm = substitutionFactor(MZ, ratios, xi, rho, alpha);
-        var nr = solvePrice(qRef[R][t], pbar[R][t], clip01(p.aD * mr), epsD[R], pr, se);
-        var nm = solvePrice(qRef[MZ][t], pbar[MZ][t], clip01(p.aD * mm), epsD[MZ], pm, se);
+        var now = [P[W][t], pr, pm];
+        return [totalFactor(R, substitutionFactor(R, ratios, xi, rho, alpha), now, feed),
+                totalFactor(MZ, substitutionFactor(MZ, ratios, xi, rho, alpha), now, feed)];
+      };
+      var converged = false;
+      for (var it = 0; it < 200; it++) {
+        var f = factors(pr, pm);
+        var nr = solvePrice(qRef[R][t], pbar[R][t], clip01(p.aD * f[0]), epsD[R], pr, se);
+        var nm = solvePrice(qRef[MZ][t], pbar[MZ][t], clip01(p.aD * f[1]), epsD[MZ], pm, se);
         var done = Math.abs(nr - pr) < 1e-14 && Math.abs(nm - pm) < 1e-14;
         pr = nr; pm = nm;
-        if (done) break;
+        if (done) { converged = true; break; }
+      }
+      if (!converged) {
+        // Sharp feed threshold: bisect on the log maize price, re-clearing rice each time.
+        var riceAt = function (pmTrial) {
+          var r = pbar[R][t];
+          for (var k = 0; k < 200; k++) {
+            var nr2 = solvePrice(qRef[R][t], pbar[R][t], clip01(p.aD * factors(r, pmTrial)[0]), epsD[R], r, se);
+            if (Math.abs(nr2 - r) < 1e-14) return nr2;
+            r = nr2;
+          }
+          return r;
+        };
+        var gap = function (logPm) {
+          var pmTrial = Math.exp(logPm), r = riceAt(pmTrial);
+          var mm = factors(r, pmTrial)[1];
+          var pStar = solvePrice(qRef[MZ][t], pbar[MZ][t], clip01(p.aD * mm), epsD[MZ], pmTrial, se);
+          return Math.log(pStar) - logPm;
+        };
+        var lo = Math.log(pbar[MZ][t]) - 3.0, hi = Math.log(pbar[MZ][t]) + 3.0;
+        for (var b = 0; b < 80; b++) {
+          var mid = 0.5 * (lo + hi);
+          if (gap(mid) > 0) lo = mid; else hi = mid;
+        }
+        pm = Math.exp(0.5 * (lo + hi));
+        pr = riceAt(pm);
       }
       P[R][t] = pr; P[MZ][t] = pm;
       var rt = [P[W][t] / seen[W][t], P[R][t] / seen[R][t], P[MZ][t] / seen[MZ][t]];
+      var nowT = [P[W][t], P[R][t], P[MZ][t]];
       [R, MZ].forEach(function (g) {
-        M[g][t] = substitutionFactor(g, rt, xi, rho, alpha);
+        M[g][t] = totalFactor(g, substitutionFactor(g, rt, xi, rho, alpha), nowT, feed);
         Ad[g][t] = clip01(p.aD * M[g][t]);
         var mPrev = t > 0 ? M[g][t - 1] : 1.0;
         Ac[g][t] = p.aC * mPrev;
@@ -197,7 +264,7 @@
   }
 
   return {
-    CROPS: CROPS, N_YEAR: N_YEAR, T: T, SHOCK_START: SHOCK_START, DEFAULTS: DEFAULTS,
+    CROPS: CROPS, N_YEAR: N_YEAR, T: T, SHOCK_START: SHOCK_START, DEFAULTS: DEFAULTS, FEED_REGIONS: FEED_REGIONS,
     simulate: simulate, impliedElasticities: impliedElasticities, peaks: peaks,
     referencePrices: referencePrices, shareDemand: shareDemand, solvePrice: solvePrice
   };
