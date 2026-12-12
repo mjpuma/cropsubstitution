@@ -9,21 +9,22 @@
   var TM = window.ToyModel, CC = window.CSCharts, fmt = CC.fmt;
   var NY = TM.N_YEAR;
 
+  function T(key, text) { return '<abbr class="cs-term" data-term="' + key + '" tabindex="0">' + text + "</abbr>"; }
   var COLOR = { wheat: "var(--cs-wheat)", rice: "var(--cs-rice)", maize: "var(--cs-maize)" };
 
   // Slider definitions. "path" addresses the ToyModel parameter object.
   var GROUPS = [
     { title: "Substitution", items: [
-      { path: "xi", label: "Substitution scale ξ", min: 0, max: 1, step: 0.05, f: function (v) { return v.toFixed(2); } },
-      { path: "rho.wheat_rice", label: "ρ wheat–rice", min: 0, max: 1, step: 0.05, f: function (v) { return v.toFixed(2); } },
-      { path: "rho.wheat_maize", label: "ρ wheat–maize", min: 0, max: 1, step: 0.05, f: function (v) { return v.toFixed(2); } },
-      { path: "rho.rice_maize", label: "ρ rice–maize", min: 0, max: 1, step: 0.05, f: function (v) { return v.toFixed(2); } }
+      { path: "xi", label: T("substitution-scale", "Substitution scale") + " ξ", min: 0, max: 1, step: 0.05, f: function (v) { return v.toFixed(2); } },
+      { path: "rho.wheat_rice", label: T("substitutability", "ρ") + " wheat–rice", min: 0, max: 1, step: 0.05, f: function (v) { return v.toFixed(2); } },
+      { path: "rho.wheat_maize", label: T("substitutability", "ρ") + " wheat–maize", min: 0, max: 1, step: 0.05, f: function (v) { return v.toFixed(2); } },
+      { path: "rho.rice_maize", label: T("substitutability", "ρ") + " rice–maize", min: 0, max: 1, step: 0.05, f: function (v) { return v.toFixed(2); } }
     ] },
     { title: "Demand and supply", items: [
-      { path: "alpha.rice", label: "α rice", min: 1, max: 6, step: 0.1, f: function (v) { return v.toFixed(1); } },
-      { path: "alpha.maize", label: "α maize", min: 1, max: 6, step: 0.1, f: function (v) { return v.toFixed(1); } },
-      { path: "alpha.wheat", label: "α wheat (elasticities only)", min: 1, max: 6, step: 0.1, f: function (v) { return v.toFixed(1); } },
-      { path: "supplyElasticity", label: "Supply elasticity", min: 0, max: 1, step: 0.05, f: function (v) { return v.toFixed(2); } }
+      { path: "alpha.rice", label: T("inverse-demand-elasticity", "α") + " rice", min: 1, max: 6, step: 0.1, f: function (v) { return v.toFixed(1); } },
+      { path: "alpha.maize", label: T("inverse-demand-elasticity", "α") + " maize", min: 1, max: 6, step: 0.1, f: function (v) { return v.toFixed(1); } },
+      { path: "alpha.wheat", label: T("inverse-demand-elasticity", "α") + " wheat (elasticities only)", min: 1, max: 6, step: 0.1, f: function (v) { return v.toFixed(1); } },
+      { path: "supplyElasticity", label: T("supply-elasticity", "Supply elasticity"), min: 0, max: 1, step: 0.05, f: function (v) { return v.toFixed(2); } }
     ] },
     { title: "Wheat price shock", items: [
       { path: "rise", label: "Peak wheat price change", min: -0.5, max: 2, step: 0.05, f: function (v) { return (v >= 0 ? "+" : "−") + Math.round(Math.abs(v) * 100) + "%"; } },
@@ -133,7 +134,7 @@
 
     // Largest response over the run (signed), rice and maize.
     var rows = [
-      ["Demand shift at unchanged price (M − 1)", function (g) { return extreme(run.M[g].map(function (v) { return v - 1; })); }],
+      ["Demand shift at unchanged price (" + T("substitution-factor", "M") + " − 1)", function (g) { return extreme(run.M[g].map(function (v) { return v - 1; })); }],
       ["Price change", function (g) { return extreme(run.P[g].map(function (v, t) { return v / run.pbar[g][t] - 1; })); }],
       ["Consumption change", function (g) { return extreme(run.C[g].map(function (v, t) { return v / run.c_ref[g][t] - 1; })); }]
     ];

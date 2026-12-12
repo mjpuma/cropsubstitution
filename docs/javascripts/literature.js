@@ -33,6 +33,7 @@
     history.replaceState(null, "", location.pathname + location.search + (s ? "#" + s : ""));
   }
 
+  function T(key, text) { return '<abbr class="cs-term" data-term="' + key + '" tabindex="0">' + text + "</abbr>"; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
   function episodeName(id) { var e = data.episodes.find(function (x) { return x.id === id; }); return e ? e.id.replace("-", "/") : id; }
@@ -117,7 +118,7 @@
     var sum = root.querySelector(".cs-summary");
     if (!rows.length) sum.innerHTML = "<b>No estimates match these filters.</b>";
     else sum.innerHTML = "<b>" + rows.length + "</b> estimate" + (rows.length > 1 ? "s" : "") + " from <b>" + studies.size + "</b> stud" + (studies.size > 1 ? "ies" : "y") +
-      ". Median " + fmt(median(vals), 2) + "; " + Math.round(100 * vals.filter(function (v) { return v > 0; }).length / vals.length) + "% positive (substitutes)." +
+      ". Median " + fmt(median(vals), 2) + "; " + Math.round(100 * vals.filter(function (v) { return v > 0; }).length / vals.length) + "% positive (" + T("substitutes", "substitutes") + ")." +
       (state.pair === "all" && studies.size > 1 ? ' <span class="cs-muted">The median pools all six directions; pick one for a meaningful figure.</span>' : "");
 
     var bands = {};
@@ -154,7 +155,7 @@
     var visible = showAll ? rows : rows.slice(0, PAGE);
     root.querySelector(".cs-lit-table tbody").innerHTML = visible.map(function (e) {
       return "<tr><td>" + esc(e.study) + "</td><td>" + esc(e.country) + "</td><td>" + e.demand_for + " | " + e.price_of +
-        '</td><td class="cs-num">' + fmt(e.value, 3) + "</td><td>" + e.concept + "</td><td>" + esc(e.data_type) + "<br><span class=\"cs-muted\">" + esc(e.method) + "</span></td><td>" + esc(e.period) +
+        '</td><td class="cs-num">' + fmt(e.value, 3) + "</td><td>" + (e.concept === "M" ? T("marshallian", "M") : e.concept === "H" ? T("hicksian", "H") : e.concept) + "</td><td>" + esc(e.data_type) + "<br><span class=\"cs-muted\">" + esc(e.method) + "</span></td><td>" + esc(e.period) +
         '</td><td><span class="cs-tag cs-tag-' + e.crisis_overlap + '">' + OVERLAP[e.crisis_overlap] + "</span>" +
         (e.crisis_episodes.length ? "<br>" + e.crisis_episodes.map(episodeName).join(", ") : "") +
         '</td><td title="' + VERIF_LONG[e.verification] + '">' + VERIF[e.verification] + '</td><td><a href="' + esc(e.source) + '" target="_blank" rel="noopener">source</a></td></tr>';

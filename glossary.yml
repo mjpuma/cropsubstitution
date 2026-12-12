@@ -1,0 +1,337 @@
+# Glossary for the website. hooks/glossary.py reads this file at build time:
+# it marks the first use of each term in every section of every page with a
+# definition bubble, builds the Glossary page, and writes data/glossary.json
+# for the interactive pages.
+#
+#   key:        short identifier (used in links: glossary/#g-<key>)
+#   term:       name shown in the bubble and on the Glossary page
+#   group:      section of the Glossary page
+#   match:      phrases to mark in the text, longest first wins. Matching
+#               ignores case, except for variants with two or more capitals
+#               (acronyms such as AIDS or GTAP), which must match exactly.
+#   definition: plain text, one or two sentences
+#   see:        optional page#anchor for more detail
+
+groups:
+  - Elasticities
+  - Consumer demand theory
+  - Demand systems and estimation methods
+  - Markets and models
+  - Terms used in this model
+
+terms:
+  - key: elasticity
+    term: Elasticity
+    group: Elasticities
+    match: [elasticity, elasticities]
+    definition: The percentage change in one quantity when another changes by 1%. An elasticity of 0.5 means that a 10% rise in price moves the quantity by about 5%.
+
+  - key: cross-price-elasticity
+    term: Cross-price elasticity
+    group: Elasticities
+    match: [cross-price elasticity, cross-price elasticities, cross-price]
+    definition: How much demand for one good changes, in percent, when the price of another good rises by 1%. A positive value means the goods are substitutes; a negative value means complements.
+    see: rationale.md#cross-price-elasticities-concepts-that-matter-for-interpretation
+
+  - key: own-price-elasticity
+    term: Own-price elasticity
+    group: Elasticities
+    match: [own-price elasticity, own-price elasticities, own price elasticity, own-price]
+    definition: How much demand for a good changes, in percent, when its own price rises by 1%. It is normally negative; its size says how sensitive buyers are to price.
+
+  - key: demand-elasticity
+    term: Price elasticity of demand (εd)
+    group: Elasticities
+    match: [price elasticity of demand, demand elasticity, demand elasticities]
+    definition: The own-price elasticity of demand. In the toy, the purchaser's demand elasticity is εd = 1/α, so a smaller α means buyers respond more strongly to price.
+    see: mechanism.md#demand-in-a-crop-by-crop-market-model
+
+  - key: inverse-demand-elasticity
+    term: Inverse demand elasticity (α)
+    group: Elasticities
+    match: [inverse demand elasticity, inverse demand]
+    definition: The parameter α in Agrimate, the reciprocal of the demand elasticity (εd = 1/α). A large α means demand that responds little to price, so a given shift in demand moves the price more.
+    see: mechanism.md#demand-in-a-crop-by-crop-market-model
+
+  - key: income-elasticity
+    term: Income elasticity
+    group: Elasticities
+    match: [income elasticity, income elasticities, expenditure elasticity, expenditure elasticities]
+    definition: How much demand for a good changes, in percent, when income (or total spending) rises by 1%. Staples often have low or even negative income elasticities.
+
+  - key: supply-elasticity
+    term: Supply elasticity (εs)
+    group: Elasticities
+    match: [supply elasticity, supply elasticities, price elasticity of supply]
+    definition: How much the quantity offered for sale changes, in percent, when the price rises by 1%. Zero means supply is fixed in the short run, so any change in demand shows up entirely in the price.
+    see: calculations.md#price-response-under-fixed-supply
+
+  - key: consumption-elasticity
+    term: Consumption elasticity (εc)
+    group: Elasticities
+    match: [price elasticity of consumption, consumption elasticity, elasticity of consumption]
+    definition: In Agrimate, how strongly households' consumption responds to the consumer price (default 0.1, so consumption barely responds to price).
+
+  - key: marshallian
+    term: Marshallian (uncompensated) elasticity
+    group: Consumer demand theory
+    match: [Marshallian, uncompensated, gross elasticity, gross elasticities]
+    definition: The response of demand to a price change with money income held fixed. It mixes the substitution effect with the income effect, so for staples that take a large share of the budget it is often negative even when the goods are substitutes.
+    see: rationale.md#cross-price-elasticities-concepts-that-matter-for-interpretation
+
+  - key: hicksian
+    term: Hicksian (compensated) elasticity
+    group: Consumer demand theory
+    match: [Hicksian, compensated]
+    definition: The response of demand to a price change when income is adjusted to keep the household equally well off. It removes the income effect and isolates the substitution effect, so it is the cleaner measure of how far two goods substitute.
+    see: rationale.md#cross-price-elasticities-concepts-that-matter-for-interpretation
+
+  - key: substitutes
+    term: Substitutes
+    group: Consumer demand theory
+    match: [substitutes]
+    definition: Two goods are substitutes if a rise in the price of one raises demand for the other, giving a positive cross-price elasticity. Buyers switch from the dearer good to the cheaper one.
+
+  - key: complements
+    term: Complements
+    group: Consumer demand theory
+    match: [complements, complementarity]
+    definition: Two goods are complements if a rise in the price of one lowers demand for the other, giving a negative cross-price elasticity. Between staples this usually reflects an income effect, not goods that are used together.
+
+  - key: income-effect
+    term: Income effect
+    group: Consumer demand theory
+    match: [income effect, income effects]
+    definition: The part of a price change's effect on demand that comes from lost purchasing power. When a staple becomes dearer, a poor household has less money left for everything else, including other staples.
+
+  - key: substitution-effect
+    term: Substitution effect
+    group: Consumer demand theory
+    match: [substitution effect, substitution effects]
+    definition: The part of a price change's effect on demand that comes from the change in relative prices alone, holding the household equally well off.
+
+  - key: budget-share
+    term: Budget share
+    group: Consumer demand theory
+    match: [budget share, budget shares]
+    definition: The fraction of total spending that goes to one good. In Agrimate-style demand, purchases are proportional to a budget share at normal prices, which is why the substitution factor scales the share.
+    see: rationale.md#why-scale-the-budget-share
+
+  - key: slutsky
+    term: Slutsky symmetry
+    group: Consumer demand theory
+    match: [Slutsky symmetry, Slutsky]
+    definition: A result of consumer theory. Compensated cross-price effects are symmetric once weighted by budget shares, so the minor staple's demand responds more to the major staple's price than the reverse. Estimated demand systems often impose it.
+    see: rationale.md#asymmetry-in-the-toy-versus-in-demand-theory
+
+  - key: slutsky-equation
+    term: Slutsky equation
+    group: Consumer demand theory
+    match: [Slutsky equation, Slutsky decomposition]
+    definition: The identity linking the two kinds of elasticity. The Marshallian elasticity equals the Hicksian one minus the other good's budget share times the income elasticity, so a staple with a large budget share can look like a complement in Marshallian terms.
+    see: rationale.md#cross-price-elasticities-concepts-that-matter-for-interpretation
+
+  - key: demand-system
+    term: Demand system
+    group: Demand systems and estimation methods
+    match: [demand system, demand systems]
+    definition: A set of demand equations for several goods estimated together, usually with restrictions from consumer theory (spending adds up, demand does not change if all prices and income rise together, and Slutsky symmetry).
+
+  - key: aids
+    term: AIDS (Almost Ideal Demand System)
+    group: Demand systems and estimation methods
+    match: [AIDS-type, AIDS]
+    definition: A standard demand system (Deaton and Muellbauer, 1980) in which each good's budget share depends on the logarithms of prices and of real total spending.
+
+  - key: la-aids
+    term: LA/AIDS
+    group: Demand systems and estimation methods
+    match: [LA/AIDS, LA-AIDS]
+    definition: The linear approximate AIDS. It replaces the exact price index in AIDS with a simpler one (usually Stone's index), which makes estimation easier.
+
+  - key: quaids
+    term: QUAIDS
+    group: Demand systems and estimation methods
+    match: [QUAIDS]
+    definition: The quadratic AIDS (Banks, Blundell and Lewbel, 1997). It adds a squared spending term, so a good can behave as a luxury at low incomes and a necessity at higher ones.
+
+  - key: easi
+    term: EASI
+    group: Demand systems and estimation methods
+    match: [EASI]
+    definition: The Exact Affine Stone Index demand system (Lewbel and Pendakur, 2009), a flexible demand system that allows complex patterns of income effects.
+
+  - key: les
+    term: Linear expenditure system (LES)
+    group: Demand systems and estimation methods
+    match: [linear expenditure system, LES]
+    definition: An early, restrictive demand system (Stone, 1954). Spending on each good is a fixed subsistence quantity plus a fixed share of the remaining budget.
+
+  - key: translog
+    term: Translog
+    group: Demand systems and estimation methods
+    match: [translog]
+    definition: The transcendental logarithmic function, a flexible form for cost or utility functions used to estimate how readily goods or inputs substitute for one another.
+
+  - key: unit-value
+    term: Unit value
+    group: Demand systems and estimation methods
+    match: [unit-value, unit values, unit value]
+    definition: Spending divided by quantity, used as a stand-in for price in household surveys. Deaton's method uses how unit values vary across places and corrects for the fact that they also reflect quality choices.
+
+  - key: engel
+    term: Engel equation
+    group: Demand systems and estimation methods
+    match: [Engel equations, Engel equation, Engel curves, Engel curve]
+    definition: A relationship between a household's income or total spending and what it spends on one good.
+
+  - key: multi-stage-budgeting
+    term: Multi-stage budgeting
+    group: Demand systems and estimation methods
+    match: [multi-stage budgeting, two-stage budgeting, three-stage budgeting, multi-stage, two-stage, three-stage]
+    definition: A modelling assumption that households first split spending across broad groups (food and non-food), then within a group (cereals), then across goods (rice, wheat, maize).
+
+  - key: conditional-elasticity
+    term: Conditional elasticity
+    group: Demand systems and estimation methods
+    match: [conditional on cereal spending, conditional on food, conditional on cereals]
+    definition: An elasticity that holds total spending on a group of foods fixed. It describes how spending is reallocated within the group, not how much the group as a whole changes.
+
+  - key: error-correction
+    term: Error-correction model
+    group: Demand systems and estimation methods
+    match: [error-correction, error correction]
+    definition: A time-series model that separates short-run responses from movement back toward a long-run relationship.
+
+  - key: meta-analysis
+    term: Meta-analysis
+    group: Demand systems and estimation methods
+    match: [meta-analysis, meta-analyses, meta-regression]
+    definition: A study that pools results from many published studies. A meta-regression goes further and explains differences between the estimates by study characteristics such as country, data or method.
+    see: evidence.md#c-meta-analyses-and-systematic-reviews
+
+  - key: market-clearing
+    term: Market clearing
+    group: Markets and models
+    match: [market clearing, market-clearing, market clears, clears, clear against]
+    definition: A market clears when the price has adjusted until the quantity buyers want equals the quantity on offer. In the toy, rice and maize prices are solved at every step so that purchases equal supply.
+    see: results.md#the-toy-setting
+
+  - key: partial-equilibrium
+    term: Partial-equilibrium model
+    group: Markets and models
+    match: [partial equilibrium, partial-equilibrium]
+    definition: A model of one market or a group of related markets, such as world grain markets, that holds the rest of the economy fixed.
+
+  - key: general-equilibrium
+    term: Computable general equilibrium (CGE) model
+    group: Markets and models
+    match: [computable general equilibrium, general equilibrium, CGE]
+    definition: An economy-wide model in which all markets, including labour and capital, clear together, so a shock in one sector feeds through incomes and prices to every other.
+
+  - key: gtap
+    term: GTAP
+    group: Markets and models
+    match: [GTAP]
+    definition: The Global Trade Analysis Project, a widely used global CGE model and database maintained at Purdue University.
+    see: evidence.md#e-global-and-multi-market-models
+
+  - key: impact
+    term: IMPACT
+    group: Markets and models
+    match: [IMPACT]
+    definition: IFPRI's partial-equilibrium model of global agricultural markets, used for long-term projections of food supply, demand and prices.
+    see: evidence.md#e-global-and-multi-market-models
+
+  - key: aglink-cosimo
+    term: AGLINK-COSIMO
+    group: Markets and models
+    match: [AGLINK-COSIMO, AGLINK]
+    definition: The OECD–FAO partial-equilibrium model of world agricultural markets behind the annual OECD-FAO Agricultural Outlook.
+    see: evidence.md#e-global-and-multi-market-models
+
+  - key: agent-based
+    term: Agent-based model
+    group: Markets and models
+    match: [agent-based model, agent-based models, agent-based]
+    definition: A simulation in which individual actors (in Agrimate, purchasers, suppliers and consumers in each region) follow decision rules, and market outcomes emerge from their interactions.
+
+  - key: feed-demand
+    term: Feed demand
+    group: Markets and models
+    match: [feed demand, feed-demand, feed use]
+    definition: Grain bought to feed livestock rather than eaten directly. Feed buyers switch between grains on price more readily than households do.
+    see: evidence.md#d-feed-demand
+
+  - key: derived-demand
+    term: Derived demand
+    group: Markets and models
+    match: [derived demand]
+    definition: Demand for a good that comes from its use in making something else, such as feed grain bought to produce meat.
+
+  - key: export-restriction
+    term: Export restriction
+    group: Markets and models
+    match: [export restrictions, export restriction, export bans, export ban]
+    definition: A government ban, quota or tax on exports, usually imposed to hold down domestic food prices. It raises world prices further and can spread a price spike to other countries.
+    see: evidence.md#market-evidence-from-the-200708-spike
+
+  - key: price-transmission
+    term: Price transmission
+    group: Markets and models
+    match: [price transmission]
+    definition: How far a price change in one market, such as the world market or another crop, passes through to another market.
+
+  - key: thin-market
+    term: Thin market
+    group: Markets and models
+    match: [thin market, thin markets]
+    definition: A market in which only a small share of production is traded, so small changes in trade move prices a lot. The world rice market is the standard example.
+
+  - key: price-index
+    term: Price index
+    group: Markets and models
+    match: [price index, price indices]
+    definition: A price expressed relative to a base value. In Agrimate the purchaser's price index is near 1 in normal times, so 1.5 means 50% above normal.
+
+  - key: substitution-factor
+    term: Substitution factor (M)
+    group: Terms used in this model
+    match: [substitution factor, substitution factors]
+    definition: The proposed multiplier on a crop's budget shares. It rises above 1 when the other crops' prices sit above their undisturbed paths, and equals 1 exactly when they do not.
+    see: mechanism.md#the-substitution-factor
+
+  - key: substitution-scale
+    term: Substitution scale (ξ)
+    group: Terms used in this model
+    match: [substitution scale]
+    definition: A single number that scales every substitution effect in the model. At ξ = 0 the term is switched off exactly; the site reports 0.3 and 0.6 as a sensitivity range.
+    see: mechanism.md#the-substitution-factor
+
+  - key: substitutability
+    term: Pairwise substitutability (ρ)
+    group: Terms used in this model
+    match: [pairwise substitutability, substitutability]
+    definition: A fixed weight for each pair of crops saying how readily one stands in for the other (wheat–maize 0.4, wheat–rice 0.3, rice–maize 0.2). It is set in advance, not estimated.
+    see: mechanism.md#the-substitution-factor
+
+  - key: undisturbed-run
+    term: Undisturbed (reference) run
+    group: Terms used in this model
+    match: [undisturbed reference run, undisturbed run, undisturbed runs, reference run]
+    definition: The same model run with the shock switched off. Its prices are the reference against which the substitution factor measures how far each crop's price has moved.
+    see: rationale.md#why-measure-against-an-undisturbed-run
+
+  - key: purchaser
+    term: Purchaser
+    group: Terms used in this model
+    match: [purchaser, purchasers]
+    definition: In Agrimate, the agent that buys grain for a region from suppliers and holds the region's stocks. Households (the consumer agent) draw on those stocks.
+    see: mechanism.md#demand-in-a-crop-by-crop-market-model
+
+  - key: purchase-share
+    term: Purchase and consumption shares
+    group: Terms used in this model
+    match: [purchase share, purchase shares, consumption share, consumption shares]
+    definition: The budget shares that set how much the purchaser buys (Ad) and how much households consume (Ac). The substitution factor scales both, with consumption one step later.
+    see: mechanism.md#timing

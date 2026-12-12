@@ -40,8 +40,12 @@ nav:
   - Empirical evidence: evidence.md
   - Interactive model: explorer.md
   - Literature explorer: literature.md
+  - Glossary: glossary.md
   - References: references.md
   - Reproducing the results: reproduce.md
+
+hooks:
+  - hooks/glossary.py
 
 markdown_extensions:
   - admonition
@@ -61,6 +65,7 @@ extra_javascript:
   - javascripts/charts.js
   - javascripts/explorer.js
   - javascripts/literature.js
+  - javascripts/glossary.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 
 validation:

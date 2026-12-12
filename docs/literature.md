@@ -6,8 +6,8 @@ This page lets you filter the 131 published cross-price elasticities among wheat
 <div class="cs-filters"></div>
 <p class="cs-summary" aria-live="polite">Loading the evidence table…</p>
 <div class="cs-legend">
-<span><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="4.5" class="cs-pt cs-none"/></svg> Marshallian</span>
-<span><svg width="12" height="12" aria-hidden="true"><path d="M6,0.5L11,9.5L1,9.5Z" class="cs-pt cs-none"/></svg> Hicksian</span>
+<span><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="4.5" class="cs-pt cs-none"/></svg> <abbr class="cs-term" data-term="marshallian" tabindex="0">Marshallian</abbr></span>
+<span><svg width="12" height="12" aria-hidden="true"><path d="M6,0.5L11,9.5L1,9.5Z" class="cs-pt cs-none"/></svg> <abbr class="cs-term" data-term="hicksian" tabindex="0">Hicksian</abbr></span>
 <span><svg width="12" height="12" aria-hidden="true"><rect x="2" y="2" width="8" height="8" class="cs-pt cs-none"/></svg> other or not stated</span>
 <span class="cs-legend-gap"></span>
 <span><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="4.5" class="cs-pt cs-during"/></svg> data collected during a crisis window</span>
@@ -15,7 +15,7 @@ This page lets you filter the 131 published cross-price elasticities among wheat
 <span><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="4.5" class="cs-pt cs-none"/></svg> no overlap</span>
 <span><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="4" class="cs-pt cs-unknown"/></svg> period not stated</span>
 <span class="cs-legend-gap"></span>
-<span><svg width="16" height="12" aria-hidden="true"><rect x="0" y="1" width="16" height="10" rx="2" class="cs-band"/></svg> toy model, η = ξρ/α</span>
+<span><svg width="16" height="12" aria-hidden="true"><rect x="0" y="1" width="16" height="10" rx="2" class="cs-band"/></svg> toy model, <abbr class="cs-term" data-term="cross-price-elasticity" tabindex="0">η</abbr> = ξρ/α</span>
 </div>
 <div data-chart="strip"></div>
 

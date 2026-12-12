@@ -9,23 +9,23 @@ The wheat price is imposed. It rises from the start of year 2, holds, then decay
 
 <div class="cs-grid4">
 <figure class="cs-fig"><figcaption><b>(a)</b> Wheat price index (imposed)</figcaption><div data-chart="wheat"></div></figure>
-<figure class="cs-fig"><figcaption><b>(b)</b> Substitution factor <i>M</i></figcaption><div data-chart="M"></div></figure>
-<figure class="cs-fig"><figcaption><b>(c)</b> Price change against the undisturbed run (%)</figcaption><div data-chart="price"></div></figure>
+<figure class="cs-fig"><figcaption><b>(b)</b> <abbr class="cs-term" data-term="substitution-factor" tabindex="0">Substitution factor</abbr> <i>M</i></figcaption><div data-chart="M"></div></figure>
+<figure class="cs-fig"><figcaption><b>(c)</b> Price change against the <abbr class="cs-term" data-term="undisturbed-run" tabindex="0">undisturbed run</abbr> (%)</figcaption><div data-chart="price"></div></figure>
 <figure class="cs-fig"><figcaption><b>(d)</b> Consumption change against the undisturbed run (%)</figcaption><div data-chart="cons"></div></figure>
 </div>
 
 <h2 id="largest-responses">Largest responses</h2>
 
-<p>The largest change over the three years, keeping its sign. With fixed supply, the price change is an upper bound for a given demand shift.</p>
+<p>The largest change over the three years, keeping its sign. With fixed <abbr class="cs-term" data-term="supply-elasticity" tabindex="0">supply</abbr>, the price change is an upper bound for a given demand shift.</p>
 
 <div class="cs-table-wrap"><table class="cs-peaks"></table></div>
 
 <h2 id="implied-elasticities">Implied cross-price elasticities against the literature</h2>
 
-<p>The toy implies a cross-price elasticity <i>η</i> = <i>ξ ρ</i> / <i>α</i> for each direction (demand for the first crop with respect to the price of the second). The literature columns give the median of the published estimates in the <a href="../evidence/">evidence review</a>, counting only values we read in a primary or working-paper source and leaving out feed models. Hicksian (compensated) estimates are the closer comparison. Wheat's own <i>α</i> enters only the two rows for wheat demand, because the toy imposes the wheat price.</p>
+<p>The toy implies a <abbr class="cs-term" data-term="cross-price-elasticity" tabindex="0">cross-price elasticity</abbr> <i>η</i> = <i>ξ ρ</i> / <i>α</i> for each direction (demand for the first crop with respect to the price of the second). The literature columns give the median of the published estimates in the <a href="../evidence/">evidence review</a>, counting only values we read in a primary or working-paper source and leaving out feed models. <abbr class="cs-term" data-term="hicksian" tabindex="0">Hicksian</abbr> (compensated) estimates are the closer comparison. Wheat's own <i>α</i> enters only the two rows for wheat demand, because the toy imposes the wheat price.</p>
 
 <div class="cs-table-wrap"><table class="cs-eta">
-<thead><tr><th>Direction</th><th>ρ</th><th>α</th><th>Toy η</th><th>Literature, Hicksian median</th><th>Literature, Marshallian median</th><th></th></tr></thead>
+<thead><tr><th>Direction</th><th><abbr class="cs-term" data-term="substitutability" tabindex="0">ρ</abbr></th><th><abbr class="cs-term" data-term="inverse-demand-elasticity" tabindex="0">α</abbr></th><th>Toy η</th><th>Literature, <abbr class="cs-term" data-term="hicksian" tabindex="0">Hicksian</abbr> median</th><th>Literature, <abbr class="cs-term" data-term="marshallian" tabindex="0">Marshallian</abbr> median</th><th></th></tr></thead>
 <tbody></tbody>
 </table></div>
 </div>

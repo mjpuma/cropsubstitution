@@ -20,6 +20,8 @@ The toy model has one region and three grains. It imposes a wheat price shock an
 | `evidence/evidence_plot.py` | Plots the evidence against the toy's implied range, writes `data/evidence.json` for the literature explorer and prints a summary table |
 | `docs/javascripts/toy-model.js` | JavaScript port of the toy model for the interactive page; matches the Python results to rounding error |
 | `docs/` | Website source (MkDocs Material, MathJax) |
+| `glossary.yml` | Plain-language definitions of economics and model terms; shown as tap-or-hover bubbles across the site and on the Glossary page |
+| `hooks/glossary.py` | MkDocs build hook that marks glossary terms in the pages and builds the Glossary page |
 | `.github/workflows/pages.yml` | Rebuilds figures and publishes the website on every push to `main` |
 
 ## Running
