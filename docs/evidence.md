@@ -1,9 +1,10 @@
-# Empirical evidence on substitution among wheat, rice and maize
+# Empirical evidence
 
-How strongly do wheat, rice and maize substitute for one another? This page collects the economics evidence that bears on that question. It covers household and national food demand systems, meta-analyses, feed-demand studies, global market models, elasticity databases and market evidence from the 2007/08 price spike. It then compares that evidence with the cross-price elasticities implied by the toy model, about 0.03 to 0.16.
+How strongly do wheat, rice and maize substitute for one another, and can the published estimates inform the substitution term in Agrimate? This page first sets out what the evidence can and cannot say about a regional market model, then pulls out the estimates that are relevant to Agrimate and compares them with the toy. The full set of studies, including meta-analyses, feed-demand studies, global models and elasticity databases, is in the [evidence appendix](evidence-appendix.md).
 
 !!! abstract "Summary"
     - **The evidence is thin, scattered and inconsistent in sign.** We found 29 studies with numerical pairwise cross-price elasticities among wheat, rice and maize (131 estimates; [CSV](https://github.com/mjpuma/cropsubstitution/blob/main/evidence/cereal_cross_price_elasticities.csv)). For 25 of them we read the values in the primary source or a working-paper version. Almost all describe household food demand in a single country, often decades ago.
+    - **Only part of the evidence speaks to Agrimate.** 79 of the 131 estimates, from 19 studies, are national in scale and verified without quality flags. Even these describe household food demand, adjusting over a year or more, not a regional purchaser buying for every use within weeks of a shock. They can check whether a region's implied elasticity is plausible; they cannot calibrate it.
     - **For rice and wheat, the sign is close to a coin toss.** Only 50–60% of estimates are positive, and the medians are about +0.01 to +0.02. Compensated (Hicksian) estimates involving maize are more consistently positive, with medians of +0.05 to +0.22.
     - **Direction matters more than the pair.** The minor staple responds far more to the dominant staple's price than the reverse, as Slutsky symmetry predicts.
     - **No synthesis exists.** No global meta-analysis pools cereal-pair cross-price elasticities. Standard elasticity databases aggregate cereals. The two global models with explicit cereal cross-price matrices (IMPACT and AGLINK-COSIMO) do not publish the values, and the standard GTAP model sets intermediate-input (including feed) substitution to zero by default.
@@ -14,111 +15,48 @@ How strongly do wheat, rice and maize substitute for one another? This page coll
 !!! warning "A research gap, stated plainly"
     The parameters that determine how a price shock in one grain spreads to the others are among the least well identified in the food-security modelling toolkit. There is no agreed estimate, not even of sign, for rice–wheat substitution. No estimates exist for the aggregate regional demand (food, feed, processing and stocks together) that market models simulate. And the models used for policy analysis either do not publish their cross-crop parameters or set them to zero. We regard this gap as a research finding in its own right, not a detail to be hidden. It argues for treating the substitution scale \(\xi\) as a declared sensitivity range, and for new work estimating cross-crop demand responses at the market level.
 
-## How to read the tables
+## Are these estimates relevant to Agrimate?
 
-- **Direction.** "rice | wheat" means the elasticity of demand for rice with respect to the price of wheat. The two directions of a pair are different numbers.
-- **Concept.** **M** is Marshallian (uncompensated, gross); **H** is Hicksian (compensated, net). For staples with large budget shares, M can be negative while H is positive (see [economic rationale](rationale.md#cross-price-elasticities-concepts-that-matter-for-interpretation)). The toy's \(\eta\) is closest in spirit to a compensated elasticity.
-- **Sign.** "+" means substitutes; "−" means complements.
-- **Verification.** We cite only sources whose existence we confirmed through a resolving DOI or an official URL with matching title, authors and year. For each value:
-    - **P**: we read the value in the primary source (table or page given in the [CSV](https://github.com/mjpuma/cropsubstitution/blob/main/evidence/cereal_cross_price_elasticities.csv));
-    - **WP**: we read it in a working-paper or conference version, so the published version may differ;
-    - **S**: we saw it only in a secondary source, which is named;
-    - **U**: the source exists but we could not re-verify the value.
-- "n.s." means not statistically significant, as reported by the authors.
+Agrimate's substitution term needs one thing from the literature: how strongly a region's demand for one grain responds to another grain's price. The published estimates answer a related but narrower question. The table sets out where the two match.
 
-## A. Food demand systems: Asia
+| What Agrimate represents | What the published estimates measure | Match |
+|---|---|---|
+| A region's purchaser, buying for every use: food, feed, processing, biofuel and public stocks | Mostly household food demand. One study models total national use (China); one simulates feed demand (United States) | Weak for the purchaser; closer for the consumer, whose share describes food use |
+| A region, usually a country | National time series and national household surveys, but also single provinces, programme areas and small samples | Good for national studies, which are selected below |
+| Responses within half-month steps after a shock | Annual series and one-off survey cross-sections, which reflect adjustment over a year or more | Weak: the estimates describe slower adjustment |
+| The exponent \(\eta\), a compensated response at baseline prices ([why](rationale.md#what-the-toys-eta-corresponds-to)) | Hicksian and Marshallian estimates, sometimes without saying which | Good for Hicksian estimates |
+| Behaviour during price spikes | Almost entirely normal-times data ([crisis filter](literature.md#crisis-episodes)) | Weak |
 
-| Study | Country / region | Crop pair | Method | Data, period | Elasticity value or range | Type | Sign | Source | Verif. |
-|---|---|---|---|---|---|---|---|---|---|
-| Deaton & Grimard (1992) | Pakistan, rural and urban | wheat, rice | Unit-value (spatial prices), symmetry-constrained | HIES household survey, 1984–85 | Rural: wheat\|rice 0.07; rice\|wheat 0.30. Urban: wheat\|rice 0.22; rice\|wheat 0.97 (1.44 unconstrained) | M | + | [World Bank LSMS WP 85](https://documents.worldbank.org/curated/en/174701468774945732/Demand-analysis-and-tax-reform-in-Pakistan) | P |
-| Deaton (1997) | Pakistan, rural | wheat, rice | Unit-value, re-estimated | HIES 1984–85 | Constrained: wheat\|rice 0.11; rice\|wheat 0.49. Unconstrained rice\|wheat −0.06 (very imprecise) | M | + | [doi:10.1596/0-8018-5254-4](https://doi.org/10.1596/0-8018-5254-4) | P |
-| Deaton (1997), reporting Deaton, Parikh & Subramanian (1994) | India, rural Maharashtra | rice, wheat, jowar (sorghum), other coarse cereals | Unit-value, symmetry-constrained | NSS 38th round, 1983 | rice\|wheat 0.28; wheat\|rice 0.63; rice\|jowar 0.37; jowar\|rice 0.27; rice\|other coarse −0.46; other coarse\|rice −1.15 | M | Mostly + | [doi:10.1596/0-8018-5254-4](https://doi.org/10.1596/0-8018-5254-4) | P |
-| Akram (2020) | Pakistan | wheat, rice | QUAIDS, 18 food groups | HIICS 2015–16, 24,153 households | wheat\|rice 0.023; rice\|wheat 0.096 (table orientation not labelled) | M | + | [doi:10.4067/s0718-52862020000100127](https://doi.org/10.4067/s0718-52862020000100127) | P |
-| Hameed, Padda & Salam (2021) | Pakistan | wheat, rice | Almost Ideal Demand System (AIDS) | Household survey | rice\|wheat 0.095 (M), 0.138 (H); wheat\|rice 0.051 (M), 0.062 (H) | M, H | + | [doi:10.17582/journal.sja/2021/37.1.92.103](https://doi.org/10.17582/journal.sja/2021/37.1.92.103) | U |
-| Shahzad & Sarwar (2018) | Pakistan, rural Sindh | rice, wheat | Linear expenditure system (LES) | HIES 2010–11 | rice\|wheat ≈ 0.028 | M | + | [PJAE 28(1)](https://www.aerc.edu.pk/wp-content/uploads/2018/04/Paper-673-KHURRAM-IX-1.pdf) | P |
-| Haq, Nazli & Meilke (2008) | Pakistan | wheat, rice | QUAIDS | PSLM/HIES | "Limited substitution between wheat and rice" (no value seen) | — | weak + | [doi:10.1111/j.1574-0862.2008.00353.x](https://doi.org/10.1111/j.1574-0862.2008.00353.x) | S (Nazli et al. 2012) |
-| Talukder (1990) | Bangladesh | wheat, rice | Double-log single equations | Household Expenditure Survey 1981–82 | wheat\|rice 3.22 (rural 3.58, urban 1.48); rice\|wheat 0.01 (n.s.) | M | + | [doi:10.22004/ag.econ.207871](https://doi.org/10.22004/ag.econ.207871) | P |
-| Dorosh & Haggblade (1997) | Bangladesh, urban | wheat, rice | Not stated in secondary source | — | wheat\|rice 3.67 (poor), 1.19 (non-poor) | — | + | [doi:10.1016/S0305-750X(97)00093-4](https://doi.org/10.1016/S0305-750X(97)00093-4) | S ([WFP guide](https://docs.wfp.org/stellent/groups/public/documents/manual_guide_proced/wfp187903.pdf)) |
-| Islam, Hossain & Jaim (2007) | Bangladesh | coarse, fine and aromatic rice; wheat | LA/AIDS, three-stage budgeting | Survey of 300 households, 2000 | coarse rice\|wheat −1.35 (M); wheat\|coarse rice 0.01 (M), 0.11 (H); fine rice\|wheat −0.59 (M), −0.26 (H). Wheat own-price elasticity is positive, so the system is not theory-consistent | M, H | Mostly − | [doi:10.22004/ag.econ.200310](https://doi.org/10.22004/ag.econ.200310) | P |
-| Rahman, Shanoyan & Hovhannisyan (2021; journal 2023) | Bangladesh | rice, wheat | EASI demand system | HIES 2000, 2005, 2010, 2016 | M: about 0 (−0.0003, −0.007). H: rice\|wheat 0.010; wheat\|rice 0.389 (orientation not labelled) | M, H | M ≈ 0; H + | [doi:10.22004/ag.econ.314076](https://doi.org/10.22004/ag.econ.314076); [journal](https://doi.org/10.1111/1477-9552.12544) | WP |
-| Prasad, Pullabhotla & Ganesh-Kumar (2011) | Nepal | rice, wheat, maize | LA/AIDS, 14 food groups | NLSS II 2003/04, 3,912 households | rice\|wheat 0.04; wheat\|rice 0.31; wheat\|maize −0.48; maize\|wheat −0.43; rice\|maize −0.02; maize\|rice −0.02 | M | Mixed | [IFPRI DP 01120](https://hdl.handle.net/10568/154949) | P |
-| Rathnayake, Priyadharshanie & Weerahewa (2004) | Sri Lanka, national | rice, wheat | AIDS with structural break | Food balance sheets and prices, 1970–2000 | Before 1977: −0.16 and −0.76 (significant). After: −0.11 and −0.31 (n.s.) | not stated | − | [Trop. Agric. Res. 16](https://www.pgia.ac.lk/files/Annual_congress/journel/v16/StructuralChange.pdf) | P |
-| Fan, Cramer & Wailes (1994) | China, rural | rice, wheat, coarse grain | Dynamic AIDS, provincial panel | Rural Household Survey 1982–90 | rice\|wheat 0.135; wheat\|rice 0.155; rice\|coarse 0.545; coarse\|rice 0.334; wheat\|coarse 0.443; coarse\|wheat 0.221 | M | + | [doi:10.1111/j.1574-0862.1994.tb00319.x](https://doi.org/10.1111/j.1574-0862.1994.tb00319.x) | P |
-| Han, Cramer & Wahl (1997) | China, rural | wheat, rice, coarse grain | LES then LA/AIDS | Rural Household Survey 1993 | wheat\|rice −0.06; rice\|wheat 0.02; rice\|coarse 0.20; coarse\|rice 0.37 | M (conditional) | Mixed | [doi:10.22004/ag.econ.35797](https://doi.org/10.22004/ag.econ.35797) | WP |
-| Zhuang & Abbott (2007) | China, national | wheat, rice, maize | LA/AIDS in a supply-utilisation model | Annual series 1978–2001 | All six between −0.010 and −0.185 (e.g. wheat\|rice −0.185; rice\|wheat −0.144; maize\|wheat −0.147) | M | − | [doi:10.1016/j.chieco.2006.02.006](https://doi.org/10.1016/j.chieco.2006.02.006) | WP |
-| Huang & David (1993) | 9 Asian countries | rice, wheat, coarse grains | Two-stage LA/AIDS | National series 1960–88 | No cross-price elasticities printed. The rice–wheat AIDS price coefficient is negative in all nine countries | (coefficients) | − | [doi:10.1111/j.1574-0862.1993.tb00236.x](https://doi.org/10.1111/j.1574-0862.1993.tb00236.x) | P |
-| Chern, Ishibashi, Taniguchi & Tokoyama (2002) | Japan | rice, bread, noodles | AIDS with selectivity correction | FIES 1997, 95,223 observations | rice\|bread −0.050 (M), 0.009 (H); bread\|rice −0.106 (M), −0.066 (H) | M, H | ≈ 0 / − | [doi:10.22004/ag.econ.289108](https://doi.org/10.22004/ag.econ.289108) | P |
-| Sombilla, Lantican & Quilloy (2011) | Philippines | rice, maize | LA/AIDS, 15 commodities | Household data 2008–09 | rice\|maize 0.395 (M), 0.544 (H); maize\|rice 0.003 (M), 0.006 (H) | M, H | + | [doi:10.22004/ag.econ.290407](https://doi.org/10.22004/ag.econ.290407) | P |
-| Timmer & Alderman (1979) | Indonesia | rice, cassava (staple pair, not cereal–cereal) | Engel equations with cross-price term, by income class | SUSENAS 1976 | cassava\|rice 0.69 to 1.00 (highest for the poorest class); rice\|cassava n.s. | M | + | [doi:10.2307/3180361](https://doi.org/10.2307/3180361) | WP |
+In practice this means:
 
-## B. Food demand systems: Africa, Middle East, Latin America and the Caribbean
+- **Use the estimates as a plausibility check, not a calibration target.** A region's implied \(\eta\) should sit within the range of that country's national Hicksian estimates. Where several national studies agree in sign and rough size, a region-specific \(\rho\) is defensible; elsewhere the substitution scale \(\xi\) should stay a declared sensitivity range.
+- **The evidence fits rice best and maize least.** Food takes about 84% of rice use, two thirds of wheat use and 12% of maize use (see [food, feed and other uses](#food-feed-and-other-uses)), so household food elasticities describe most of the rice market and little of the maize market, where feed dominates.
+- **Crises need a different channel.** In 2007/08 the wheat-to-rice link ran through export restrictions and public stocks ([market evidence](#market-evidence-from-the-200708-spike)), which in Agrimate belong to purchaser and trade behaviour, not to the demand term.
 
-| Study | Country / region | Crop pair | Method | Data, period | Elasticity value or range | Type | Sign | Source | Verif. |
-|---|---|---|---|---|---|---|---|---|---|
-| Nzuma & Sarker (2010) | Kenya, national | maize, wheat, rice, sorghum | AIDS in error-correction form | Annual series 1963–2005 | Short run: maize\|wheat −0.43; maize\|rice −0.23; wheat\|maize −0.29; wheat\|rice −0.05; rice\|maize −0.08; rice\|wheat −0.10; maize\|sorghum +0.10; sorghum\|wheat +0.16. The Hicksian table is internally inconsistent | M (H) | − (sorghum +) | [doi:10.1111/j.1574-0862.2009.00424.x](https://doi.org/10.1111/j.1574-0862.2009.00424.x) | WP |
-| Onyango, Gitau, Kiprop & Musyoka (2025) | Kenya | rice, maize, wheat | Zero-adjusted QUAIDS | KIHBS 2015/16, 24,778 households | M: rice\|wheat −0.61; wheat\|rice −0.20; maize pairs 0.00 to 0.03. H: rice\|wheat −0.59; wheat\|rice −0.14; maize pairs 0.05 to 0.12. Text and table signs disagree | M, H | rice–wheat −; maize + | [doi:10.5897/JDAE2022.1371](https://doi.org/10.5897/JDAE2022.1371) | P (low reliability) |
-| Tafere, Taffesse, Tamru, Tefera & Paulos (2010) | Ethiopia | teff, wheat, barley, maize, sorghum | Censored QUAIDS | HICES 2004/05, 21,595 households | wheat\|maize 0.04; maize\|wheat 0.05; teff\|wheat 0.10; teff\|maize 0.05; maize\|sorghum −0.05. All cross effects within ±0.10 | H | Mostly + | [IFPRI ESSP WP 11](https://essp.ifpri.info/2010/04/30/food-demand-elasticities-in-ethiopia-estimates-using-household-income-consumption-expenditure-hice-survey-data/) | P |
-| Ecker & Qaim (2011) | Malawi | maize, rice, other cereals | Multi-stage budgeting, AIDS-type | IHS-2 2004/05, 11,280 households | maize\|rice 0.15; rice\|maize 0.98; other cereals\|maize 0.53 | M | + | [doi:10.1016/j.worlddev.2010.08.002](https://doi.org/10.1016/j.worlddev.2010.08.002) | WP |
-| Weliwita, Nyange & Tsujii (2003) | Tanzania | maize, rice, other cereals | Censored LA/AIDS | Household Budget Survey 1991/92 | M: maize\|rice 0.006; rice\|maize 0.019 (n.s.). H: maize\|rice 0.10; rice\|maize 0.20 | M, H | M ≈ 0; H + | [doi:10.4038/sjae.v5i0.3474](https://doi.org/10.4038/sjae.v5i0.3474) | P |
-| Me-Nsope & Staatz (2016) | Mali, urban and rural, by income tercile | rice, millet, maize, sorghum | QUAIDS | ELIM 2006 | maize\|rice 0.57 to 1.30 (urban), 0.33 to 0.45 (rural); rice\|maize −0.10 to 0.12; sorghum\|rice 0.17 to 0.50; millet\|rice 0.19 to 0.67 | H | + | [doi:10.22004/ag.econ.246397](https://doi.org/10.22004/ag.econ.246397) | P |
-| Traoré & Fields (2017) | Burkina Faso | maize, millet, sorghum, rice | AIDS with demographics | EICVM 2009–10 | M: maize\|rice −0.01; rice\|maize −0.07; millet\|maize 1.63; rice\|millet −0.57. Hicksian values inconsistent with Slutsky | M, H | Mixed; rice − | [doi:10.22004/ag.econ.266473](https://doi.org/10.22004/ag.econ.266473) | P |
-| Savadogo & Brandt (1988) | Burkina Faso, Ouagadougou | domestic coarse grains vs imported wheat and rice | AIDS | Urban household survey | Cross-price coefficients negative but not significant; no elasticity reported | — | − (n.s.) | [doi:10.1111/j.1574-0862.1988.tb00064.x](https://doi.org/10.1111/j.1574-0862.1988.tb00064.x) | P |
-| Onyeneke et al. (2020) | Nigeria | imported rice, local rice, maize, other cereals | QUAIDS, conditional on cereal spending | GHS-Panel 2012/13 | H: maize\|imported rice 0.35; maize\|local rice 0.11; imported rice\|maize 0.06. M: all cereal cross effects negative (e.g. maize\|imported rice −0.09) | M, H | H +; M − | [doi:10.18488/journal.1005/2020.10.1/1005.1.364.378](https://doi.org/10.18488/journal.1005/2020.10.1/1005.1.364.378) | P |
-| Ewis, Fisher & Ghazal (1984) | Egypt | wheat, maize, rice | Translog cost function (cereal aggregate held constant) | Annual 1964–79 | wheat\|maize 0.18 to 0.20; maize\|wheat 0.28; wheat\|rice 0.10 to 0.11; rice\|wheat 0.33 to 0.35; maize–rice ≈ 0 (n.s.) | conditional (H-type) | + | [doi:10.21608/esju.1984.316602](https://doi.org/10.21608/esju.1984.316602) | WP |
-| Ismail & Lotfi (2007) | Egypt | wheat, rice, maize | AIDS | Not stated | wheat\|rice 0.49; rice\|wheat 0.43; maize\|rice 0.49; rice\|maize 0.40; maize\|wheat 0.34; wheat\|maize −0.38 | not stated | Mostly + | primary not located | S ([Soliman et al. 2010](https://doi.org/10.22004/ag.econ.59510)) |
-| Soliman & Mouselhi (1989); Soliman & Eid (1992) | Egypt | wheat, rice, maize | Elasticity matrix for subsidy analysis | Not stated | All six pairs +0.14 to +0.34 (e.g. rice\|wheat 0.34; wheat\|rice 0.27) | not stated | + | primary not located | S ([Soliman et al. 2010](https://doi.org/10.22004/ag.econ.59510)) |
-| Attanasio, Di Maro, Lechene & Phillips (2013) | Mexico, rural | maize (incl. tortilla), rice, wheat | QUAIDS | Programme evaluation surveys 1998–2003, about 112,000 observations | H: wheat\|maize 0.31; maize\|wheat 0.05; rice\|maize 0.16; rice\|wheat −0.15; wheat\|rice −0.08. M: mostly negative (wheat\|maize −0.27; rice\|wheat −0.20) | M, H | maize pairs H +; rice–wheat − | [doi:10.1016/j.jdeveco.2013.03.009](https://doi.org/10.1016/j.jdeveco.2013.03.009) | P |
-| Daméus, Tilley & Brorsen (2010) | Caribbean, aggregate imports | wheat, rice, maize by source | Source-differentiated AIDS (import demand) | Annual imports 1982–96 | Values from −8.3 to +4.4; implausible as consumer elasticities | M, H | Mixed | [doi:10.17533/udea.le.n55a4888](https://doi.org/10.17533/udea.le.n55a4888) | WP |
+## Estimates relevant to Agrimate
 
-## C. Meta-analyses and systematic reviews
+We keep an estimate if it passes two tests:
 
-| Study | Coverage | What it reports for cereals | Cross-price among cereals? | Source | Verif. |
-|---|---|---|---|---|---|
-| Green et al. (2013), *BMJ* | 136 studies, 162 countries, 3,495 own-price elasticities | Own-price for cereals as one group: −0.61 (low-income countries), −0.55 (middle), −0.43 (high) | No; calls for future work on cross-price elasticities | [doi:10.1136/bmj.f3703](https://doi.org/10.1136/bmj.f3703) | P |
-| Cornelsen et al. (2015), *Health Economics* | 78 studies, 38 countries, 4,162 cross-price elasticities between food groups | Cross effects of the cereal price on other food groups (for example dairy, fish) | **No, by design**: excludes "cross-price elasticities that, due to aggregation, were within one food group" | [doi:10.1002/hec.3107](https://doi.org/10.1002/hec.3107) | P |
-| Femenia (2019), *German J. Agric. Econ.* | 3,334 own-price and income elasticities | Cereals own-price −0.52 on average (aggregate −0.33; individual products −0.72) | No | [doi:10.52825/gjae.v68i2.2127](https://doi.org/10.52825/gjae.v68i2.2127) | P |
-| Andreyeva, Long & Brownell (2010), *Am. J. Public Health* | 160 US studies, 1938–2007 | Cereals mean absolute own-price elasticity 0.60 | No; found no studies of within-category substitution | [doi:10.2105/AJPH.2008.151415](https://doi.org/10.2105/AJPH.2008.151415) | P |
-| Chen, Abler, Zhou, Yu & Thompson (2016), *AEPP* | China, 85 studies, 917 cross-price elasticities | Predicted wheat\|rice 1.33 (urban), 1.52 (rural); all grain cross elasticities positive | **Yes**, the only one found, but its abstract warns that reliable cross-price estimates are difficult to derive | [doi:10.1093/aepp/ppv006](https://doi.org/10.1093/aepp/ppv006) | WP (dissertation) |
-| Clements & Si (2016), *Health Economics* | Re-analysis of Green et al. and Cornelsen et al. | Compensated own-price elasticities | Not from the abstract | [doi:10.1002/hec.3226](https://doi.org/10.1002/hec.3226) | abstract only |
-| Colen et al. (2018), *Food Policy* | Africa, 66 studies | Income elasticities only | No | [doi:10.1016/j.foodpol.2018.04.002](https://doi.org/10.1016/j.foodpol.2018.04.002) | abstract only |
+1. **National scale.** It describes a whole country, from a national time series or a nationally representative household survey. Estimates for urban or rural households, or for income groups, within a national survey are kept and labelled, because a regional model would combine them with population weights. Samples from one state or province, a programme area or a few hundred households are left out.
+2. **Verified, with no quality flag.** We read the value in the primary source or a working-paper version, and neither we nor the authors flagged a problem with its reliability or its consistency with demand theory.
 
-## D. Feed demand
+<!-- agrimate-counts --> The classification of every study, with the reason for each exclusion, is in [agrimate_relevance.csv](https://github.com/mjpuma/cropsubstitution/blob/main/evidence/agrimate_relevance.csv). The [literature explorer](literature.md) shows these estimates by default.
 
-| Study | Country / region | Crop pair | Method | Data, period | Elasticity value or range | Sign | Source | Verif. |
-|---|---|---|---|---|---|---|---|---|
-| Meilke (1974) | USA, formula-feed manufacturers | each grain vs the average price of other feed grains | Log-linear derived demand, state cross-section | 1969 | Cross-price: wheat 3.27; maize 1.47; sorghum 6.77; barley 3.88 (an upper bound for total feed use) | + | [doi:10.22004/ag.econ.147226](https://doi.org/10.22004/ag.econ.147226) | P |
-| FAPRI / Meyers et al. (1993) | USA, FAPRI crops model | maize, sorghum, barley, wheat feed use | Model-simulated elasticities | 1985–89 base | wheat feed\|maize 0.34 (year 1) to 0.68 (years 2–10); maize feed\|wheat 0.003 to 0.004; sorghum feed\|maize 0.68; barley feed\|maize 0.28 to 0.84 | + | [CARD 93-TR 25](https://www.card.iastate.edu/publications/93-tr-25) | P |
-| Johnson & Varghese (1993) | USA (North Dakota, Minnesota; national) | feed barley vs maize | Least-cost ration LP; regression | 1992–93 | barley\|maize 0.8 (short term), 1.8 (long term) nationally; 1.4 to 14.7 in the LP | + | [doi:10.22004/ag.econ.23127](https://doi.org/10.22004/ag.econ.23127) | P |
-| Peeters & Surry (1993) | Belgium, compound feed | cereals (aggregate) vs cereal substitutes (cassava, corn gluten feed) | Generalised McFadden cost function | 1962–88 | cereals\|substitutes 0.40; substitutes\|cereals 0.45 | + | [doi:10.1111/j.1574-0862.1993.tb00261.x](https://doi.org/10.1111/j.1574-0862.1993.tb00261.x) | P |
-| Richardson & Ray (1978) | USA, by livestock category | aggregate feed grains vs maize price | Feed-conversion regressions | 1961–74 | Aggregate own-price −0.14 (hogs) to −0.95 (cattle); not an inter-grain elasticity | − | [doi:10.22004/ag.econ.32407](https://doi.org/10.22004/ag.econ.32407) | P |
-| Westcott & Hoffman (1999) | USA | wheat price vs maize price | Price-determination regression | 1975–96 | Wheat price elasticity w.r.t. summer maize price 0.22 (a price linkage, not a demand elasticity); wheat feed use 18–20% of disappearance in low-price years vs about 6% in high-price years | + | [doi:10.22004/ag.econ.33581](https://doi.org/10.22004/ag.econ.33581) | P |
-| Zulauf (2016) | USA | share of wheat fed vs wheat/maize price ratio | Descriptive regression | 1974/75–2015/16 | Wheat feed share 0.7% to 19.9% (mean 9.1%), falling as wheat becomes dear relative to maize | + | [doi:10.22004/ag.econ.283329](https://doi.org/10.22004/ag.econ.283329) | P |
-| Taheripour, Hertel & Tyner (2010) | Global CGE (GTAP-BIO) | feed nest: coarse grains vs other grains | Calibrated elasticity of substitution | 2001 database | Top feed-nest σ = 0.9, which governs wheat–maize feed substitution (calibrated, not estimated) | + | [doi:10.21642/GTAP.WP58](https://doi.org/10.21642/GTAP.WP58) | P |
+**Table 1.** Estimates relevant to Agrimate, by direction and concept, against all verified estimates (as in Table 3 below) and the toy. "rice\|wheat" is rice demand with respect to the wheat price. Feed-model values are left out. Counts are estimates, with studies in brackets.
 
-We found **no** verified feed-demand cross-price elasticity involving rice, and none for individual grains in China, the post-1993 EU or Australia.
+<!-- agrimate-summary -->
 
-## E. Global and multi-market models
+Three things stand out. First, the compensated evidence relevant to Agrimate is thin: two or three national studies per direction for the wheat pairs, and five for rice and maize, where one Malian study supplies six of the eleven values in each direction. Second, every gross (Marshallian) maize–wheat estimate in the set is negative. All come from Kenya, China and Nepal, while the compensated estimates for the same pair, from Egypt and Ethiopia, are all positive. Third, against the compensated medians the toy is higher for rice demand with respect to the wheat price (0.04–0.08 against 0.01) and lower in the other five directions, most of all for maize demand with respect to the rice price (0.04–0.08 against 0.34). In every direction the toy's band lies inside the range of the relevant compensated estimates. With so few studies behind each median, these comparisons say more about where the evidence is missing than about where the toy should sit.
 
-| Model | How cross-crop substitution enters | Parameter values among wheat, rice and maize | Documentation | Verif. |
-|---|---|---|---|---|
-| IFPRI IMPACT v3 | Food demand is a product of own- and cross-price power terms with an explicit elasticity matrix; feed and "other" demand and crop area also have cross-price terms | **Not published.** Based on the USDA elasticity database, adjusted by expert opinion | [Robinson et al. (2015), doi:10.2139/ssrn.2741234](https://doi.org/10.2139/ssrn.2741234) | structure P; values unavailable |
-| GTAP standard model v7 | Household demand is CDE, so cross-price effects are implied by own-price and income parameters; intermediate inputs (including feed) are CES with a default elasticity of **0**; land is allocated by a CET function | No grain-pair values. Grains appear as paddy rice, wheat, other cereal grains and processed rice; wheat flour sits in "food products n.e.c." | [Corong et al. (2017), doi:10.21642/JGEA.020101AF](https://doi.org/10.21642/JGEA.020101AF) | P |
-| GTAP-BIO; MAGNET | Feed nests added to GTAP | GTAP-BIO top feed nest σ = 0.9; MAGNET feed nests σ = 2.0 and 5.0 (all calibrated) | [Taheripour et al. (2010)](https://doi.org/10.21642/GTAP.WP58); [Woltjer & Kuiper (2014)](https://edepot.wur.nl/310764) | P |
-| OECD-FAO AGLINK-COSIMO | Food demand log-linear in own and other food prices, with cross-price elasticities imposed for symmetry and homogeneity; feed demand has own- and cross-price elasticities across about 16 feed types; area allocation has symmetric cross-price elasticities | **Not published.** Sourced from the FAO World Food Model, the FAPRI elasticity database and USDA food elasticities | [OECD (2007)](https://one.oecd.org/document/AGR/CA/APM(2006)16/FINAL/en/pdf); [OECD/FAO (2022)](https://openknowledge.fao.org/server/api/core/bitstreams/568dd85a-c6dc-4a92-8728-c2b0e3233e29/content); [JRC (2015), doi:10.2791/675854](https://doi.org/10.2791/675854) | structure P; values unavailable |
-| IIASA GLOBIOM | Food demand has own-price elasticities only: it "does not represent cross-price effect for its usual food products". Feed rations can substitute among grains within bounds | None | [Havlík et al. (2018)](https://iiasa.github.io/GLOBIOM_FABLE/GLOBIOM_Documentation_20180604.pdf) | P |
-| CAPRI | Feed and processing demand from a normalised-quadratic function; human consumption from a generalised Leontief system | Parameters "derived from elasticities borrowed from other studies"; no table | [CAPRI documentation (2022)](https://www.capri-model.org/assets/media/docs/caprijan2022.pdf) | structure P |
-| MIRAGE | One CES across all intermediate goods; land by multi-level CET; final demand calibrated to USDA own-price elasticities | No grain-pair parameters | [Al-Riffai, Dimaranan & Laborde (2010)](https://cgspace.cgiar.org/items/ff095a0e-682e-4e6a-8243-e41b41f7a2b0) | P |
-| AgMIP comparison of ten global models | Among the ten models, only IMPACT has an explicit cross-price food-demand matrix; GCAM and GLOBIOM have none; CDE models use GTAP parameters | — | [Valin et al. (2014), doi:10.1111/agec.12089](https://doi.org/10.1111/agec.12089) | P |
+**Table 2.** The relevant studies. "rice\|wheat" is the elasticity of rice demand with respect to the wheat price. M is Marshallian, H Hicksian. In the notes, P means the value was read in the primary source and WP in a working-paper version.
 
-## F. Elasticity databases
+<!-- agrimate-studies -->
 
-| Database | Coverage | Cereals disaggregated? Cross-price? | Source | Verif. |
-|---|---|---|---|---|
-| USDA ERS, Commodity and Food Elasticities | 14,173 literature estimates, 116 countries; no longer updated | Partly. By our count, 106 grain-to-grain cross-price entries from 11 studies, all for China, the USA or Indonesia, with mixed signs; no feed entries. The stated source of IMPACT's demand elasticities | [ers.usda.gov](https://www.ers.usda.gov/data-products/commodity-and-food-elasticities) | P (counts) |
-| USDA ERS, International Food Consumption Patterns (Seale, Regmi & Bernstein 2003; Muhammad et al. 2011) | 114 and 144 countries | No: "bread and cereals" is one category; own-price only | [doi:10.22004/ag.econ.33580](https://doi.org/10.22004/ag.econ.33580); [ers.usda.gov](https://www.ers.usda.gov/data-products/international-food-consumption-patterns) | P |
-| FAPRI elasticities (Meyers et al. 1993) | US crops model | Yes for feed (maize, sorghum, barley, oats, wheat); see table D | [CARD 93-TR 25](https://www.card.iastate.edu/publications/93-tr-25) | P |
-| GTAP behavioural parameters | Global, by region and sector | Sector level only; cross-price effects implied by CDE; default intermediate-input substitution zero | [Corong et al. (2017)](https://doi.org/10.21642/JGEA.020101AF) | P |
-| FAO World Food Model elasticities; IMPACT and AGLINK-COSIMO parameter files | Named as model sources | No public dataset located | — | not verified |
+### Studies left out
+
+<!-- agrimate-excluded -->
+
+All 131 estimates, with full study details, are in the [evidence appendix](evidence-appendix.md).
 
 ## Market evidence from the 2007/08 spike
 
@@ -143,7 +81,7 @@ USDA PSD data give similar feed shares: about 20% of world wheat and 60–68% of
 
 ## Synthesis: the evidence against the toy
 
-The figure plots every tabulated estimate for the six directed wheat–rice–maize pairs. The yellow bars show the toy's implied elasticities at \(\xi = 0.3\) to 0.6.
+This section compares the toy with every verified estimate, including those left out of the Agrimate set; Table 1 above gives the Agrimate-relevant counterpart. The figure plots every tabulated estimate for the six directed wheat–rice–maize pairs. The yellow bars show the toy's implied elasticities at \(\xi = 0.3\) to 0.6.
 
 ![Figure 7](figures/fig7_evidence_vs_toy.png)
 
@@ -197,25 +135,6 @@ The following gaps are findings of this review, not omissions.
 5. **The level of aggregation does not match.** No estimates exist for aggregate regional demand that includes feed, processing and public stocks. Feed-demand evidence is almost entirely from the United States and mostly decades old. No feed elasticity involving rice was found.
 6. **Geographic gaps.** We found no verified pairwise estimates for Brazil, Peru, Colombia, Korea, Iran, Myanmar, Senegal, Morocco, Zambia or Mozambique, and no peer-reviewed estimate of the recent wheat-for-maize feed switching in China.
 7. **Crisis behaviour is unmeasured.** Almost all elasticities are estimated from normal-times variation. The best-documented crisis episode (2007/08) suggests that cross-crop transmission ran through policy and expectations, which demand elasticities do not capture.
-
-## Sources we could not verify
-
-These candidates were identified but are **not** used for values above. In most cases the source exists, but we could not read the relevant numbers.
-
-- Pitt (1983), Bangladesh ([doi:10.2307/1924414](https://doi.org/10.2307/1924414)): exists; rice–wheat cross elasticities not read (paywalled).
-- Ahmed and Shams (1996), rural Bangladesh AIDS ([doi:10.57138/wbbq6071](https://doi.org/10.57138/wbbq6071)): exists; cross terms not read.
-- Gao, Wailes and Cramer (1996), urban China ([doi:10.1006/jcec.1996.0003](https://doi.org/10.1006/jcec.1996.0003)): exists; paywalled.
-- Jiang and Davis (2007), rural China ([doi:10.1080/00036840500428013](https://doi.org/10.1080/00036840500428013)): exists; open copies blocked.
-- Kozicka, Weber and Kalkuhl (2016), India public distribution vs market wheat and rice ([doi:10.22004/ag.econ.285276](https://doi.org/10.22004/ag.econ.285276)): exists; download failed.
-- Mittal (2006, 2008), India (ICRIER working papers): download blocked.
-- Hameed, Padda and Salam (2021): exists; publisher site blocked re-verification, so values are marked U above.
-- Gonzalez (2016), Mexico "tortilla crisis", and Arabi (2010), Mexico: download blocked.
-- Rahaman and Mohammed (2014), Ghana cereal demand: page timed out.
-- Primary sources for the Egyptian matrices of Ismail and Lotfi (2007), Soliman and Mouselhi (1989) and Soliman and Eid (1992): not located; values above are secondary.
-- Feger (2002), German compound-feed industry ([doi:10.53846/goediss-3001](https://doi.org/10.53846/goediss-3001)), and Austin (1977), Australian feed grain demand ([doi:10.22004/ag.econ.146592](https://doi.org/10.22004/ag.econ.146592)): exist; not read.
-- Rosegrant et al. (2008), IMPACT biofuel simulation implying +26% wheat and +25% rice prices through substitution: seen only as quoted in Headey and Fan (2008) and Mitchell (2008).
-- FAPRI (1990) US crops model documentation, feed cross-price values: seen only in a search snippet.
-- Dawe (2008), FAO ESA Working Paper 08-03: not resolved; the related Dawe (2009) article is used instead.
 
 ## Method of this review
 

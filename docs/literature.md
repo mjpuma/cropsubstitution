@@ -1,6 +1,6 @@
 # Literature explorer
 
-This page lets you filter the 131 published cross-price elasticities among wheat, rice and maize that the [evidence review](evidence.md) tabulates, and compare them with the range the toy model implies. Each dot is one estimate. Hover over or tap a dot for its study, and use the table below the chart for the full record and a link to the source. The data are the review's [CSV file](https://github.com/mjpuma/cropsubstitution/blob/main/evidence/cereal_cross_price_elasticities.csv), unchanged except for the crisis tags described below.
+This page lets you filter the 131 published cross-price elasticities among wheat, rice and maize that the [evidence review](evidence.md) tabulates, and compare them with the range the toy model implies. It opens on the 79 estimates that are [relevant to Agrimate](evidence.md#estimates-relevant-to-agrimate): national in scale and verified without quality flags. Untick "Relevant to Agrimate only" to see all 131. Each dot is one estimate. Hover over or tap a dot for its study, and use the table below the chart for the full record and a link to the source. The data are the review's [CSV file](https://github.com/mjpuma/cropsubstitution/blob/main/evidence/cereal_cross_price_elasticities.csv), unchanged except for the crisis tags described below and the relevance tags in [agrimate_relevance.csv](https://github.com/mjpuma/cropsubstitution/blob/main/evidence/agrimate_relevance.csv).
 
 <div id="lit-explorer" data-evidence="../data/evidence.json">
 <div class="cs-filters"></div>
@@ -22,14 +22,14 @@ This page lets you filter the 131 published cross-price elasticities among wheat
 <h2 id="estimates">Estimates</h2>
 <p class="cs-muted">Click a column heading to sort. Verification: P read in the primary source; WP read in a working-paper version; S secondary source only; U not re-verified.</p>
 <div class="cs-table-wrap"><table class="cs-lit-table">
-<thead><tr><th data-sort="study">Study</th><th>Country</th><th data-sort="pair">Direction</th><th data-sort="value">Value</th><th>Concept</th><th>Data and method</th><th data-sort="period">Period</th><th data-sort="crisis">Crisis window</th><th>Verif.</th><th>Source</th></tr></thead>
+<thead><tr><th data-sort="study">Study</th><th>Country</th><th data-sort="pair">Direction</th><th data-sort="value">Value</th><th>Concept</th><th>Data and method</th><th data-sort="period">Period</th><th data-sort="crisis">Crisis window</th><th>Verif.</th><th>Relevant to Agrimate</th><th>Source</th></tr></thead>
 <tbody></tbody>
 </table></div>
 <p><button type="button" class="md-button cs-more"></button></p>
 
 <h2 id="crisis-episodes">Crisis episodes</h2>
 
-<p>We tag each estimate by whether its data period overlaps one of four global grain price crises. The counts link to the matching estimates.</p>
+<p>We tag each estimate by whether its data period overlaps one of four global grain price crises. The counts cover all 131 estimates, and link to the matching ones.</p>
 
 <div class="cs-table-wrap"><table class="cs-episodes">
 <thead><tr><th>Episode</th><th>Years</th><th>What happened</th><th>Estimates with data collected during it</th><th>Estimates from series that include it</th></tr></thead>

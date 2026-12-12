@@ -3,8 +3,8 @@ Compare the toy model's implied cross-price elasticities with published
 estimates for wheat, rice and maize.
 
 Reads cereal_cross_price_elasticities.csv (one row per published estimate),
-writes a figure, writes the table with crisis-episode tags to DIR/data/evidence.json
-for the literature explorer, and prints a summary table in Markdown.
+writes a figure, writes the table with crisis-episode and Agrimate-relevance tags
+to DIR/data/evidence.json for the literature explorer and the evidence page, and prints a summary table in Markdown.
 
 Run:  python evidence/evidence_plot.py [--outdir DIR]
 """
@@ -25,6 +25,7 @@ import numpy as np  # noqa: E402
 HERE = os.path.dirname(os.path.abspath(__file__))
 CSV = os.path.join(HERE, "cereal_cross_price_elasticities.csv")
 EPISODES = os.path.join(HERE, "crisis_episodes.csv")
+RELEVANCE = os.path.join(HERE, "agrimate_relevance.csv")
 
 # Toy model parameters (see substitution_toy.py).
 RHO = {frozenset(("wheat", "rice")): 0.30,
@@ -161,16 +162,48 @@ def crisis_tags(y0, y1, episodes):
     return ("during" if y1 - y0 + 1 <= 3 else "spans"), hits
 
 
+def agrimate_tags(rows):
+    """Relevance to Agrimate, from agrimate_relevance.csv.
+
+    An estimate is relevant when it describes a whole country, or a population
+    group within national data, and was verified with no quality flag. Rules
+    are matched on study id, country and concept ('*' matches anything); the
+    most specific rule wins. Every estimate must be covered by a rule.
+    """
+    with open(RELEVANCE, newline="", encoding="utf-8") as f:
+        rules = list(csv.DictReader(f))
+    out = []
+    for r in rows:
+        best, score = None, -1
+        for rule in rules:
+            if rule["id"] != r["id"]:
+                continue
+            if rule["country"] not in ("*", r["country"]) or rule["concept"] not in ("*", r["concept"]):
+                continue
+            sc = (rule["country"] != "*") + (rule["concept"] != "*")
+            if sc > score:
+                best, score = rule, sc
+        if best is None:
+            raise ValueError(f"agrimate_relevance.csv has no rule for {r['id']} ({r['country']}, {r['concept']})")
+        pop = best["population"]
+        if pop == "(from country)":
+            m = re.search(r"\((.*)\)", r["country"])
+            pop = m.group(1) if m else "whole country"
+        out.append({"scale": best["scale"], "population": pop, "data_source": best["data"],
+                    "agrimate": best["agrimate"] == "yes", "agrimate_reason": best["reason"]})
+    return out
+
+
 def export_json(rows, path):
     """Write the evidence table, with crisis tags, for the literature explorer."""
     with open(EPISODES, newline="", encoding="utf-8") as f:
         episodes = list(csv.DictReader(f))
     est = []
-    for r in rows:
+    for r, tag in zip(rows, agrimate_tags(rows)):
         y0, y1 = parse_period(r["period"])
         overlap, hits = crisis_tags(y0, y1, episodes)
         est.append({**r, "value": float(r["value"]), "year_start": y0, "year_end": y1,
-                    "crisis_overlap": overlap, "crisis_episodes": hits})
+                    "crisis_overlap": overlap, "crisis_episodes": hits, **tag})
     toy = {"rho": {f"{g}|{h}": RHO[frozenset((g, h))] for g, h in PAIRS}, "alpha": ALPHA,
            "xi_band": list(XI_BAND)}
     with open(path, "w", encoding="utf-8") as f:

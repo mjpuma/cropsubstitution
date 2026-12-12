@@ -16,6 +16,7 @@ The toy model has one region and three grains. It imposes a wheat price shock an
 |---|---|
 | `substitution_toy.py` | The toy model; writes `figures/` and `toy_results.json` and prints the tables |
 | `evidence/cereal_cross_price_elasticities.csv` | 131 published cross-price elasticity estimates from 29 studies, each with its source and verification status |
+| `evidence/agrimate_relevance.csv` | Which estimates are relevant to Agrimate (national scale, verified, no quality flag), with the reason for each exclusion |
 | `evidence/crisis_episodes.csv` | Global grain price crises (1972–74, 2007/08, 2010/11, 2022) used to tag estimates in the literature explorer |
 | `evidence/evidence_plot.py` | Plots the evidence against the toy's implied range, writes `data/evidence.json` for the literature explorer and prints a summary table |
 | `docs/javascripts/toy-model.js` | JavaScript port of the toy model for the interactive page; matches the Python results to rounding error |

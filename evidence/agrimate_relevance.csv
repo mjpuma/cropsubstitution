@@ -1,0 +1,31 @@
+id,country,concept,scale,population,data,agrimate,reason
+nzuma2010,*,*,national,whole country,"Annual national series, 1963–2005",yes,
+onyango2025,*,*,national,whole country,"KIHBS 2015/16",no,"Quality flag: low reliability (signs in the text and tables disagree)"
+tafere2010,*,*,national,whole country,"HICES 2004/05",yes,
+ecker2011,*,*,national,whole country,"IHS-2 2004/05",yes,
+weliwita2003,*,*,national,whole country,"Household Budget Survey 1991/92",yes,
+mensope2016,*,*,national subgroup,(from country),"ELIM 2006",yes,
+traore2017,*,M,national,whole country,"EICVM 2009–10",yes,
+traore2017,*,H,national,whole country,"EICVM 2009–10",no,"Quality flag: the authors' Hicksian values are inconsistent with Slutsky symmetry"
+onyeneke2020,*,*,national,whole country,"GHS-Panel 2012/13",yes,
+ewis1984,*,*,national,whole country,"Annual national series, 1964–79",yes,
+ismail2007,*,*,national,whole country,not stated,no,"Not verified: values seen only in a secondary source"
+soliman1989,*,*,national,whole country,not stated,no,"Not verified: values seen only in a secondary source"
+attanasio2013,*,*,sub-national,rural programme areas,"Programme evaluation surveys, 1998–2003",no,"Sub-national: rural households in a programme evaluation"
+deaton1992,*,*,national subgroup,(from country),"HIES 1984–85",yes,
+deaton1997,*,*,sub-national,rural Maharashtra,"NSS 38th round, 1983",no,"Sub-national: rural households of one state"
+akram2020,*,*,national,whole country,"HIICS 2015–16",yes,
+hameed2021,*,*,not recorded,not recorded,household survey,no,"Not verified: values could not be re-checked (publisher site blocked)"
+shahzad2018,*,*,sub-national,rural Sindh,"HIES 2010–11",no,"Sub-national: rural households of one province"
+talukder1990,*,*,national,whole country,"Household Expenditure Survey 1981–82",yes,
+dorosh1997,*,*,national subgroup,(from country),not stated,no,"Not verified: values seen only in a secondary source"
+islam2007,*,*,sub-national,300 households,"Survey of 300 households, 2000",no,"Sub-national sample of 300 households; quality flag: positive wheat own-price elasticity"
+rahman2021,*,*,national,whole country,"HIES 2000, 2005, 2010 and 2016",yes,
+prasad2011,*,*,national,whole country,"NLSS II 2003/04",yes,
+fan1994,*,*,national subgroup,rural,"Rural Household Survey 1982–90 (provincial panel)",yes,
+han1997,*,*,national subgroup,rural,"National Rural Household Survey 1993",yes,
+zhuang2007,*,*,national,"whole country, all uses","Annual supply–utilisation series, 1978–2001",yes,
+chen2016,*,*,national subgroup,(from country),"Meta-regression of 85 studies, 1987–2012",no,"Quality flag: the authors caution that the cross-price predictions are unreliable"
+chern2002,*,*,national,whole country (bread as wheat),"FIES 1997",yes,
+sombilla2011,*,*,national,whole country,"BAS Survey of Food Demand, 2008–09",yes,
+fapri1993,*,*,national,national feed use,"FAPRI model, 1985–89 base",yes,

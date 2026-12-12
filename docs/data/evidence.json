@@ -19,7 +19,12 @@
    "crisis_overlap": "spans",
    "crisis_episodes": [
     "1972-74"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Annual national series, 1963–2005",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "nzuma2010",
@@ -40,7 +45,12 @@
    "crisis_overlap": "spans",
    "crisis_episodes": [
     "1972-74"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Annual national series, 1963–2005",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "nzuma2010",
@@ -61,7 +71,12 @@
    "crisis_overlap": "spans",
    "crisis_episodes": [
     "1972-74"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Annual national series, 1963–2005",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "nzuma2010",
@@ -82,7 +97,12 @@
    "crisis_overlap": "spans",
    "crisis_episodes": [
     "1972-74"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Annual national series, 1963–2005",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "nzuma2010",
@@ -103,7 +123,12 @@
    "crisis_overlap": "spans",
    "crisis_episodes": [
     "1972-74"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Annual national series, 1963–2005",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "nzuma2010",
@@ -124,7 +149,12 @@
    "crisis_overlap": "spans",
    "crisis_episodes": [
     "1972-74"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Annual national series, 1963–2005",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "onyango2025",
@@ -143,7 +173,12 @@
    "year_start": 2015,
    "year_end": 2016,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "KIHBS 2015/16",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: low reliability (signs in the text and tables disagree)"
   },
   {
    "id": "onyango2025",
@@ -162,7 +197,12 @@
    "year_start": 2015,
    "year_end": 2016,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "KIHBS 2015/16",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: low reliability (signs in the text and tables disagree)"
   },
   {
    "id": "onyango2025",
@@ -181,7 +221,12 @@
    "year_start": 2015,
    "year_end": 2016,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "KIHBS 2015/16",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: low reliability (signs in the text and tables disagree)"
   },
   {
    "id": "onyango2025",
@@ -200,7 +245,12 @@
    "year_start": 2015,
    "year_end": 2016,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "KIHBS 2015/16",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: low reliability (signs in the text and tables disagree)"
   },
   {
    "id": "onyango2025",
@@ -219,7 +269,12 @@
    "year_start": 2015,
    "year_end": 2016,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "KIHBS 2015/16",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: low reliability (signs in the text and tables disagree)"
   },
   {
    "id": "onyango2025",
@@ -238,7 +293,12 @@
    "year_start": 2015,
    "year_end": 2016,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "KIHBS 2015/16",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: low reliability (signs in the text and tables disagree)"
   },
   {
    "id": "onyango2025",
@@ -257,7 +317,12 @@
    "year_start": 2015,
    "year_end": 2016,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "KIHBS 2015/16",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: low reliability (signs in the text and tables disagree)"
   },
   {
    "id": "onyango2025",
@@ -276,7 +341,12 @@
    "year_start": 2015,
    "year_end": 2016,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "KIHBS 2015/16",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: low reliability (signs in the text and tables disagree)"
   },
   {
    "id": "onyango2025",
@@ -295,7 +365,12 @@
    "year_start": 2015,
    "year_end": 2016,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "KIHBS 2015/16",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: low reliability (signs in the text and tables disagree)"
   },
   {
    "id": "onyango2025",
@@ -314,7 +389,12 @@
    "year_start": 2015,
    "year_end": 2016,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "KIHBS 2015/16",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: low reliability (signs in the text and tables disagree)"
   },
   {
    "id": "onyango2025",
@@ -333,7 +413,12 @@
    "year_start": 2015,
    "year_end": 2016,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "KIHBS 2015/16",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: low reliability (signs in the text and tables disagree)"
   },
   {
    "id": "onyango2025",
@@ -352,7 +437,12 @@
    "year_start": 2015,
    "year_end": 2016,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "KIHBS 2015/16",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: low reliability (signs in the text and tables disagree)"
   },
   {
    "id": "tafere2010",
@@ -371,7 +461,12 @@
    "year_start": 2004,
    "year_end": 2005,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "HICES 2004/05",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "tafere2010",
@@ -390,7 +485,12 @@
    "year_start": 2004,
    "year_end": 2005,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "HICES 2004/05",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "ecker2011",
@@ -409,7 +509,12 @@
    "year_start": 2004,
    "year_end": 2005,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "IHS-2 2004/05",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "ecker2011",
@@ -428,7 +533,12 @@
    "year_start": 2004,
    "year_end": 2005,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "IHS-2 2004/05",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "weliwita2003",
@@ -447,7 +557,12 @@
    "year_start": 1991,
    "year_end": 1992,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Household Budget Survey 1991/92",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "weliwita2003",
@@ -466,7 +581,12 @@
    "year_start": 1991,
    "year_end": 1992,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Household Budget Survey 1991/92",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "weliwita2003",
@@ -485,7 +605,12 @@
    "year_start": 1991,
    "year_end": 1992,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Household Budget Survey 1991/92",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "weliwita2003",
@@ -504,7 +629,12 @@
    "year_start": 1991,
    "year_end": 1992,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Household Budget Survey 1991/92",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "mensope2016",
@@ -523,7 +653,12 @@
    "year_start": 2006,
    "year_end": 2006,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "urban low income",
+   "data_source": "ELIM 2006",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "mensope2016",
@@ -542,7 +677,12 @@
    "year_start": 2006,
    "year_end": 2006,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "urban middle income",
+   "data_source": "ELIM 2006",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "mensope2016",
@@ -561,7 +701,12 @@
    "year_start": 2006,
    "year_end": 2006,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "urban high income",
+   "data_source": "ELIM 2006",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "mensope2016",
@@ -580,7 +725,12 @@
    "year_start": 2006,
    "year_end": 2006,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "rural low income",
+   "data_source": "ELIM 2006",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "mensope2016",
@@ -599,7 +749,12 @@
    "year_start": 2006,
    "year_end": 2006,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "rural middle income",
+   "data_source": "ELIM 2006",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "mensope2016",
@@ -618,7 +773,12 @@
    "year_start": 2006,
    "year_end": 2006,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "rural high income",
+   "data_source": "ELIM 2006",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "mensope2016",
@@ -637,7 +797,12 @@
    "year_start": 2006,
    "year_end": 2006,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "urban low income",
+   "data_source": "ELIM 2006",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "mensope2016",
@@ -656,7 +821,12 @@
    "year_start": 2006,
    "year_end": 2006,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "urban middle income",
+   "data_source": "ELIM 2006",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "mensope2016",
@@ -675,7 +845,12 @@
    "year_start": 2006,
    "year_end": 2006,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "urban high income",
+   "data_source": "ELIM 2006",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "mensope2016",
@@ -694,7 +869,12 @@
    "year_start": 2006,
    "year_end": 2006,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "rural low income",
+   "data_source": "ELIM 2006",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "mensope2016",
@@ -713,7 +893,12 @@
    "year_start": 2006,
    "year_end": 2006,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "rural middle income",
+   "data_source": "ELIM 2006",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "mensope2016",
@@ -732,7 +917,12 @@
    "year_start": 2006,
    "year_end": 2006,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "rural high income",
+   "data_source": "ELIM 2006",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "traore2017",
@@ -753,7 +943,12 @@
    "crisis_overlap": "during",
    "crisis_episodes": [
     "2010-11"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "EICVM 2009–10",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "traore2017",
@@ -774,7 +969,12 @@
    "crisis_overlap": "during",
    "crisis_episodes": [
     "2010-11"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "EICVM 2009–10",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "traore2017",
@@ -795,7 +995,12 @@
    "crisis_overlap": "during",
    "crisis_episodes": [
     "2010-11"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "EICVM 2009–10",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: the authors' Hicksian values are inconsistent with Slutsky symmetry"
   },
   {
    "id": "traore2017",
@@ -816,7 +1021,12 @@
    "crisis_overlap": "during",
    "crisis_episodes": [
     "2010-11"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "EICVM 2009–10",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: the authors' Hicksian values are inconsistent with Slutsky symmetry"
   },
   {
    "id": "onyeneke2020",
@@ -835,7 +1045,12 @@
    "year_start": 2012,
    "year_end": 2013,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "GHS-Panel 2012/13",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "onyeneke2020",
@@ -854,7 +1069,12 @@
    "year_start": 2012,
    "year_end": 2013,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "GHS-Panel 2012/13",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "onyeneke2020",
@@ -873,7 +1093,12 @@
    "year_start": 2012,
    "year_end": 2013,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "GHS-Panel 2012/13",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "onyeneke2020",
@@ -892,7 +1117,12 @@
    "year_start": 2012,
    "year_end": 2013,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "GHS-Panel 2012/13",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "onyeneke2020",
@@ -911,7 +1141,12 @@
    "year_start": 2012,
    "year_end": 2013,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "GHS-Panel 2012/13",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "onyeneke2020",
@@ -930,7 +1165,12 @@
    "year_start": 2012,
    "year_end": 2013,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "GHS-Panel 2012/13",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "ewis1984",
@@ -951,7 +1191,12 @@
    "crisis_overlap": "spans",
    "crisis_episodes": [
     "1972-74"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Annual national series, 1964–79",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "ewis1984",
@@ -972,7 +1217,12 @@
    "crisis_overlap": "spans",
    "crisis_episodes": [
     "1972-74"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Annual national series, 1964–79",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "ewis1984",
@@ -993,7 +1243,12 @@
    "crisis_overlap": "spans",
    "crisis_episodes": [
     "1972-74"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Annual national series, 1964–79",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "ewis1984",
@@ -1014,7 +1269,12 @@
    "crisis_overlap": "spans",
    "crisis_episodes": [
     "1972-74"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Annual national series, 1964–79",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "ewis1984",
@@ -1035,7 +1295,12 @@
    "crisis_overlap": "spans",
    "crisis_episodes": [
     "1972-74"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Annual national series, 1964–79",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "ewis1984",
@@ -1056,7 +1321,12 @@
    "crisis_overlap": "spans",
    "crisis_episodes": [
     "1972-74"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Annual national series, 1964–79",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "ismail2007",
@@ -1075,7 +1345,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "not stated",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values seen only in a secondary source"
   },
   {
    "id": "ismail2007",
@@ -1094,7 +1369,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "not stated",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values seen only in a secondary source"
   },
   {
    "id": "ismail2007",
@@ -1113,7 +1393,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "not stated",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values seen only in a secondary source"
   },
   {
    "id": "ismail2007",
@@ -1132,7 +1417,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "not stated",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values seen only in a secondary source"
   },
   {
    "id": "ismail2007",
@@ -1151,7 +1441,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "not stated",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values seen only in a secondary source"
   },
   {
    "id": "ismail2007",
@@ -1170,7 +1465,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "not stated",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values seen only in a secondary source"
   },
   {
    "id": "soliman1989",
@@ -1189,7 +1489,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "not stated",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values seen only in a secondary source"
   },
   {
    "id": "soliman1989",
@@ -1208,7 +1513,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "not stated",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values seen only in a secondary source"
   },
   {
    "id": "soliman1989",
@@ -1227,7 +1537,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "not stated",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values seen only in a secondary source"
   },
   {
    "id": "soliman1989",
@@ -1246,7 +1561,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "not stated",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values seen only in a secondary source"
   },
   {
    "id": "soliman1989",
@@ -1265,7 +1585,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "not stated",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values seen only in a secondary source"
   },
   {
    "id": "soliman1989",
@@ -1284,7 +1609,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "not stated",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values seen only in a secondary source"
   },
   {
    "id": "attanasio2013",
@@ -1303,7 +1633,12 @@
    "year_start": 1998,
    "year_end": 2003,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "rural programme areas",
+   "data_source": "Programme evaluation surveys, 1998–2003",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households in a programme evaluation"
   },
   {
    "id": "attanasio2013",
@@ -1322,7 +1657,12 @@
    "year_start": 1998,
    "year_end": 2003,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "rural programme areas",
+   "data_source": "Programme evaluation surveys, 1998–2003",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households in a programme evaluation"
   },
   {
    "id": "attanasio2013",
@@ -1341,7 +1681,12 @@
    "year_start": 1998,
    "year_end": 2003,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "rural programme areas",
+   "data_source": "Programme evaluation surveys, 1998–2003",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households in a programme evaluation"
   },
   {
    "id": "attanasio2013",
@@ -1360,7 +1705,12 @@
    "year_start": 1998,
    "year_end": 2003,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "rural programme areas",
+   "data_source": "Programme evaluation surveys, 1998–2003",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households in a programme evaluation"
   },
   {
    "id": "attanasio2013",
@@ -1379,7 +1729,12 @@
    "year_start": 1998,
    "year_end": 2003,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "rural programme areas",
+   "data_source": "Programme evaluation surveys, 1998–2003",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households in a programme evaluation"
   },
   {
    "id": "attanasio2013",
@@ -1398,7 +1753,12 @@
    "year_start": 1998,
    "year_end": 2003,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "rural programme areas",
+   "data_source": "Programme evaluation surveys, 1998–2003",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households in a programme evaluation"
   },
   {
    "id": "attanasio2013",
@@ -1417,7 +1777,12 @@
    "year_start": 1998,
    "year_end": 2003,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "rural programme areas",
+   "data_source": "Programme evaluation surveys, 1998–2003",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households in a programme evaluation"
   },
   {
    "id": "attanasio2013",
@@ -1436,7 +1801,12 @@
    "year_start": 1998,
    "year_end": 2003,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "rural programme areas",
+   "data_source": "Programme evaluation surveys, 1998–2003",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households in a programme evaluation"
   },
   {
    "id": "attanasio2013",
@@ -1455,7 +1825,12 @@
    "year_start": 1998,
    "year_end": 2003,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "rural programme areas",
+   "data_source": "Programme evaluation surveys, 1998–2003",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households in a programme evaluation"
   },
   {
    "id": "attanasio2013",
@@ -1474,7 +1849,12 @@
    "year_start": 1998,
    "year_end": 2003,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "rural programme areas",
+   "data_source": "Programme evaluation surveys, 1998–2003",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households in a programme evaluation"
   },
   {
    "id": "attanasio2013",
@@ -1493,7 +1873,12 @@
    "year_start": 1998,
    "year_end": 2003,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "rural programme areas",
+   "data_source": "Programme evaluation surveys, 1998–2003",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households in a programme evaluation"
   },
   {
    "id": "attanasio2013",
@@ -1512,7 +1897,12 @@
    "year_start": 1998,
    "year_end": 2003,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "rural programme areas",
+   "data_source": "Programme evaluation surveys, 1998–2003",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households in a programme evaluation"
   },
   {
    "id": "deaton1992",
@@ -1531,7 +1921,12 @@
    "year_start": 1984,
    "year_end": 1985,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "rural",
+   "data_source": "HIES 1984–85",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "deaton1992",
@@ -1550,7 +1945,12 @@
    "year_start": 1984,
    "year_end": 1985,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "rural",
+   "data_source": "HIES 1984–85",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "deaton1992",
@@ -1569,7 +1969,12 @@
    "year_start": 1984,
    "year_end": 1985,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "urban",
+   "data_source": "HIES 1984–85",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "deaton1992",
@@ -1588,7 +1993,12 @@
    "year_start": 1984,
    "year_end": 1985,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "urban",
+   "data_source": "HIES 1984–85",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "deaton1997",
@@ -1607,7 +2017,12 @@
    "year_start": 1983,
    "year_end": 1983,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "rural Maharashtra",
+   "data_source": "NSS 38th round, 1983",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households of one state"
   },
   {
    "id": "deaton1997",
@@ -1626,7 +2041,12 @@
    "year_start": 1983,
    "year_end": 1983,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "rural Maharashtra",
+   "data_source": "NSS 38th round, 1983",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households of one state"
   },
   {
    "id": "akram2020",
@@ -1645,7 +2065,12 @@
    "year_start": 2015,
    "year_end": 2016,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "HIICS 2015–16",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "akram2020",
@@ -1664,7 +2089,12 @@
    "year_start": 2015,
    "year_end": 2016,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "HIICS 2015–16",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "hameed2021",
@@ -1683,7 +2113,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "not recorded",
+   "population": "not recorded",
+   "data_source": "household survey",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values could not be re-checked (publisher site blocked)"
   },
   {
    "id": "hameed2021",
@@ -1702,7 +2137,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "not recorded",
+   "population": "not recorded",
+   "data_source": "household survey",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values could not be re-checked (publisher site blocked)"
   },
   {
    "id": "hameed2021",
@@ -1721,7 +2161,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "not recorded",
+   "population": "not recorded",
+   "data_source": "household survey",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values could not be re-checked (publisher site blocked)"
   },
   {
    "id": "hameed2021",
@@ -1740,7 +2185,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "not recorded",
+   "population": "not recorded",
+   "data_source": "household survey",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values could not be re-checked (publisher site blocked)"
   },
   {
    "id": "shahzad2018",
@@ -1761,7 +2211,12 @@
    "crisis_overlap": "during",
    "crisis_episodes": [
     "2010-11"
-   ]
+   ],
+   "scale": "sub-national",
+   "population": "rural Sindh",
+   "data_source": "HIES 2010–11",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national: rural households of one province"
   },
   {
    "id": "talukder1990",
@@ -1780,7 +2235,12 @@
    "year_start": 1981,
    "year_end": 1982,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Household Expenditure Survey 1981–82",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "talukder1990",
@@ -1799,7 +2259,12 @@
    "year_start": 1981,
    "year_end": 1982,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "Household Expenditure Survey 1981–82",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "dorosh1997",
@@ -1818,7 +2283,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "urban poor",
+   "data_source": "not stated",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values seen only in a secondary source"
   },
   {
    "id": "dorosh1997",
@@ -1837,7 +2307,12 @@
    "year_start": null,
    "year_end": null,
    "crisis_overlap": "unknown",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "urban non-poor",
+   "data_source": "not stated",
+   "agrimate": false,
+   "agrimate_reason": "Not verified: values seen only in a secondary source"
   },
   {
    "id": "islam2007",
@@ -1856,7 +2331,12 @@
    "year_start": 2000,
    "year_end": 2000,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "300 households",
+   "data_source": "Survey of 300 households, 2000",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national sample of 300 households; quality flag: positive wheat own-price elasticity"
   },
   {
    "id": "islam2007",
@@ -1875,7 +2355,12 @@
    "year_start": 2000,
    "year_end": 2000,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "300 households",
+   "data_source": "Survey of 300 households, 2000",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national sample of 300 households; quality flag: positive wheat own-price elasticity"
   },
   {
    "id": "islam2007",
@@ -1894,7 +2379,12 @@
    "year_start": 2000,
    "year_end": 2000,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "sub-national",
+   "population": "300 households",
+   "data_source": "Survey of 300 households, 2000",
+   "agrimate": false,
+   "agrimate_reason": "Sub-national sample of 300 households; quality flag: positive wheat own-price elasticity"
   },
   {
    "id": "rahman2021",
@@ -1916,7 +2406,12 @@
    "crisis_episodes": [
     "2007-08",
     "2010-11"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "HIES 2000, 2005, 2010 and 2016",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "rahman2021",
@@ -1938,7 +2433,12 @@
    "crisis_episodes": [
     "2007-08",
     "2010-11"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "HIES 2000, 2005, 2010 and 2016",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "rahman2021",
@@ -1960,7 +2460,12 @@
    "crisis_episodes": [
     "2007-08",
     "2010-11"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "HIES 2000, 2005, 2010 and 2016",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "rahman2021",
@@ -1982,7 +2487,12 @@
    "crisis_episodes": [
     "2007-08",
     "2010-11"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "HIES 2000, 2005, 2010 and 2016",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "prasad2011",
@@ -2001,7 +2511,12 @@
    "year_start": 2003,
    "year_end": 2004,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "NLSS II 2003/04",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "prasad2011",
@@ -2020,7 +2535,12 @@
    "year_start": 2003,
    "year_end": 2004,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "NLSS II 2003/04",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "prasad2011",
@@ -2039,7 +2559,12 @@
    "year_start": 2003,
    "year_end": 2004,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "NLSS II 2003/04",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "prasad2011",
@@ -2058,7 +2583,12 @@
    "year_start": 2003,
    "year_end": 2004,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "NLSS II 2003/04",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "prasad2011",
@@ -2077,7 +2607,12 @@
    "year_start": 2003,
    "year_end": 2004,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "NLSS II 2003/04",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "prasad2011",
@@ -2096,7 +2631,12 @@
    "year_start": 2003,
    "year_end": 2004,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "NLSS II 2003/04",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "fan1994",
@@ -2115,7 +2655,12 @@
    "year_start": 1982,
    "year_end": 1990,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "rural",
+   "data_source": "Rural Household Survey 1982–90 (provincial panel)",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "fan1994",
@@ -2134,7 +2679,12 @@
    "year_start": 1982,
    "year_end": 1990,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "rural",
+   "data_source": "Rural Household Survey 1982–90 (provincial panel)",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "han1997",
@@ -2153,7 +2703,12 @@
    "year_start": 1993,
    "year_end": 1993,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "rural",
+   "data_source": "National Rural Household Survey 1993",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "han1997",
@@ -2172,7 +2727,12 @@
    "year_start": 1993,
    "year_end": 1993,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national subgroup",
+   "population": "rural",
+   "data_source": "National Rural Household Survey 1993",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "zhuang2007",
@@ -2191,7 +2751,12 @@
    "year_start": 1978,
    "year_end": 2001,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country, all uses",
+   "data_source": "Annual supply–utilisation series, 1978–2001",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "zhuang2007",
@@ -2210,7 +2775,12 @@
    "year_start": 1978,
    "year_end": 2001,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country, all uses",
+   "data_source": "Annual supply–utilisation series, 1978–2001",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "zhuang2007",
@@ -2229,7 +2799,12 @@
    "year_start": 1978,
    "year_end": 2001,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country, all uses",
+   "data_source": "Annual supply–utilisation series, 1978–2001",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "zhuang2007",
@@ -2248,7 +2823,12 @@
    "year_start": 1978,
    "year_end": 2001,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country, all uses",
+   "data_source": "Annual supply–utilisation series, 1978–2001",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "zhuang2007",
@@ -2267,7 +2847,12 @@
    "year_start": 1978,
    "year_end": 2001,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country, all uses",
+   "data_source": "Annual supply–utilisation series, 1978–2001",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "zhuang2007",
@@ -2286,7 +2871,12 @@
    "year_start": 1978,
    "year_end": 2001,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country, all uses",
+   "data_source": "Annual supply–utilisation series, 1978–2001",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "chen2016",
@@ -2308,7 +2898,12 @@
    "crisis_episodes": [
     "2007-08",
     "2010-11"
-   ]
+   ],
+   "scale": "national subgroup",
+   "population": "urban",
+   "data_source": "Meta-regression of 85 studies, 1987–2012",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: the authors caution that the cross-price predictions are unreliable"
   },
   {
    "id": "chen2016",
@@ -2330,7 +2925,12 @@
    "crisis_episodes": [
     "2007-08",
     "2010-11"
-   ]
+   ],
+   "scale": "national subgroup",
+   "population": "rural",
+   "data_source": "Meta-regression of 85 studies, 1987–2012",
+   "agrimate": false,
+   "agrimate_reason": "Quality flag: the authors caution that the cross-price predictions are unreliable"
   },
   {
    "id": "chern2002",
@@ -2349,7 +2949,12 @@
    "year_start": 1997,
    "year_end": 1997,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country (bread as wheat)",
+   "data_source": "FIES 1997",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "chern2002",
@@ -2368,7 +2973,12 @@
    "year_start": 1997,
    "year_end": 1997,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country (bread as wheat)",
+   "data_source": "FIES 1997",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "chern2002",
@@ -2387,7 +2997,12 @@
    "year_start": 1997,
    "year_end": 1997,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country (bread as wheat)",
+   "data_source": "FIES 1997",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "chern2002",
@@ -2406,7 +3021,12 @@
    "year_start": 1997,
    "year_end": 1997,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "whole country (bread as wheat)",
+   "data_source": "FIES 1997",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "sombilla2011",
@@ -2427,7 +3047,12 @@
    "crisis_overlap": "during",
    "crisis_episodes": [
     "2007-08"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "BAS Survey of Food Demand, 2008–09",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "sombilla2011",
@@ -2448,7 +3073,12 @@
    "crisis_overlap": "during",
    "crisis_episodes": [
     "2007-08"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "BAS Survey of Food Demand, 2008–09",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "sombilla2011",
@@ -2469,7 +3099,12 @@
    "crisis_overlap": "during",
    "crisis_episodes": [
     "2007-08"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "BAS Survey of Food Demand, 2008–09",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "sombilla2011",
@@ -2490,7 +3125,12 @@
    "crisis_overlap": "during",
    "crisis_episodes": [
     "2007-08"
-   ]
+   ],
+   "scale": "national",
+   "population": "whole country",
+   "data_source": "BAS Survey of Food Demand, 2008–09",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "fapri1993",
@@ -2509,7 +3149,12 @@
    "year_start": 1985,
    "year_end": 1989,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "national feed use",
+   "data_source": "FAPRI model, 1985–89 base",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "fapri1993",
@@ -2528,7 +3173,12 @@
    "year_start": 1985,
    "year_end": 1989,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "national feed use",
+   "data_source": "FAPRI model, 1985–89 base",
+   "agrimate": true,
+   "agrimate_reason": ""
   },
   {
    "id": "fapri1993",
@@ -2547,7 +3197,12 @@
    "year_start": 1985,
    "year_end": 1989,
    "crisis_overlap": "none",
-   "crisis_episodes": []
+   "crisis_episodes": [],
+   "scale": "national",
+   "population": "national feed use",
+   "data_source": "FAPRI model, 1985–89 base",
+   "agrimate": true,
+   "agrimate_reason": ""
   }
  ],
  "episodes": [

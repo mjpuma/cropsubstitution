@@ -208,7 +208,7 @@ terms:
     group: Demand systems and estimation methods
     match: [meta-analysis, meta-analyses, meta-regression]
     definition: A study that pools results from many published studies. A meta-regression goes further and explains differences between the estimates by study characteristics such as country, data or method.
-    see: evidence.md#c-meta-analyses-and-systematic-reviews
+    see: evidence-appendix.md#c-meta-analyses-and-systematic-reviews
 
   - key: market-clearing
     term: Market clearing
@@ -234,21 +234,21 @@ terms:
     group: Markets and models
     match: [GTAP]
     definition: The Global Trade Analysis Project, a widely used global CGE model and database maintained at Purdue University.
-    see: evidence.md#e-global-and-multi-market-models
+    see: evidence-appendix.md#e-global-and-multi-market-models
 
   - key: impact
     term: IMPACT
     group: Markets and models
     match: [IMPACT]
     definition: IFPRI's partial-equilibrium model of global agricultural markets, used for long-term projections of food supply, demand and prices.
-    see: evidence.md#e-global-and-multi-market-models
+    see: evidence-appendix.md#e-global-and-multi-market-models
 
   - key: aglink-cosimo
     term: AGLINK-COSIMO
     group: Markets and models
     match: [AGLINK-COSIMO, AGLINK]
     definition: The OECD–FAO partial-equilibrium model of world agricultural markets behind the annual OECD-FAO Agricultural Outlook.
-    see: evidence.md#e-global-and-multi-market-models
+    see: evidence-appendix.md#e-global-and-multi-market-models
 
   - key: agent-based
     term: Agent-based model
@@ -261,7 +261,7 @@ terms:
     group: Markets and models
     match: [feed demand, feed-demand, feed use]
     definition: Grain bought to feed livestock rather than eaten directly. Feed buyers switch between grains on price more readily than households do.
-    see: evidence.md#d-feed-demand
+    see: evidence-appendix.md#d-feed-demand
 
   - key: derived-demand
     term: Derived demand

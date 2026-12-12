@@ -16,12 +16,13 @@
   var OVERLAP = { during: "collected during", spans: "series includes", none: "no overlap", unknown: "period not stated" };
 
   var data = null, sortKey = "pair", sortDir = 1, showAll = false, PAGE = 25;
-  var state = { pair: "all", concept: "all", crisis: "all", episode: "any", dtype: "all", verified: false, q: "", xiLo: 0.3, xiHi: 0.6 };
+  var state = { pair: "all", concept: "all", crisis: "all", episode: "any", dtype: "all", verified: false, agrimate: true, q: "", xiLo: 0.3, xiHi: 0.6 };
 
   function readHash() {
     var h = new URLSearchParams(location.hash.slice(1));
     ["pair", "concept", "crisis", "episode", "dtype"].forEach(function (k) { if (h.has(k)) state[k] = h.get(k); });
     if (h.has("verified")) state.verified = h.get("verified") === "1";
+    state.agrimate = h.get("all") !== "1";
   }
   function writeHash() {
     var h = new URLSearchParams();
@@ -29,6 +30,7 @@
       if (state[k] !== "all" && state[k] !== "any") h.set(k, state[k]);
     });
     if (state.verified) h.set("verified", "1");
+    if (!state.agrimate) h.set("all", "1");
     var s = h.toString();
     history.replaceState(null, "", location.pathname + location.search + (s ? "#" + s : ""));
   }
@@ -51,6 +53,7 @@
       if (s.concept === "other" ? (e.concept === "M" || e.concept === "H") : e.concept !== s.concept) return false;
     }
     if (s.dtype !== "all" && e.data_type !== s.dtype) return false;
+    if (s.agrimate && !e.agrimate) return false;
     if (s.verified && e.verification !== "primary" && e.verification !== "working-paper") return false;
     if (s.crisis === "any" && e.crisis_overlap !== "during" && e.crisis_overlap !== "spans") return false;
     if (s.crisis !== "all" && s.crisis !== "any" && e.crisis_overlap !== s.crisis) return false;
@@ -81,6 +84,7 @@
       '<label>Concept<select data-k="concept">' + opt("all", "All") + opt("H", "Hicksian (compensated)") + opt("M", "Marshallian (gross)") + opt("other", "Other or not stated") + "</select></label>" +
       '<label>Data<select data-k="dtype">' + opt("all", "All") + dtypes.map(function (d) { return opt(d, d); }).join("") + "</select></label>" +
       '<label>Search<input type="search" data-k="q" placeholder="Study, country, method"></label>' +
+      '<label class="cs-check"><input type="checkbox" data-k="agrimate"> Relevant to Agrimate only</label>' +
       '<label class="cs-check"><input type="checkbox" data-k="verified"> Verified values only</label>' +
       '<label class="cs-xi">Toy band: ξ from <output data-o="xiLo"></output> to <output data-o="xiHi"></output>' +
         '<span class="cs-xi-pair"><input type="range" data-k="xiLo" min="0" max="1" step="0.05" aria-label="Lower ξ"><input type="range" data-k="xiHi" min="0" max="1" step="0.05" aria-label="Upper ξ"></span></label>' +
@@ -98,7 +102,7 @@
       });
     });
     ctl.querySelector('[data-act="clear"]').addEventListener("click", function () {
-      state = { pair: "all", concept: "all", crisis: "all", episode: "any", dtype: "all", verified: false, q: "", xiLo: state.xiLo, xiHi: state.xiHi };
+      state = { pair: "all", concept: "all", crisis: "all", episode: "any", dtype: "all", verified: false, agrimate: state.agrimate, q: "", xiLo: state.xiLo, xiHi: state.xiHi };
       syncInputs(); update();
     });
   }
@@ -117,7 +121,7 @@
     var vals = rows.map(function (e) { return e.value; });
     var sum = root.querySelector(".cs-summary");
     if (!rows.length) sum.innerHTML = "<b>No estimates match these filters.</b>";
-    else sum.innerHTML = "<b>" + rows.length + "</b> estimate" + (rows.length > 1 ? "s" : "") + " from <b>" + studies.size + "</b> stud" + (studies.size > 1 ? "ies" : "y") +
+    else sum.innerHTML = (state.agrimate ? "Showing estimates relevant to Agrimate. " : "Showing all estimates. ") + "<b>" + rows.length + "</b> estimate" + (rows.length > 1 ? "s" : "") + " from <b>" + studies.size + "</b> stud" + (studies.size > 1 ? "ies" : "y") +
       ". Median " + fmt(median(vals), 2) + "; " + Math.round(100 * vals.filter(function (v) { return v > 0; }).length / vals.length) + "% positive (" + T("substitutes", "substitutes") + ")." +
       (state.pair === "all" && studies.size > 1 ? ' <span class="cs-muted">The median pools all six directions; pick one for a meaningful figure.</span>' : "");
 
@@ -158,7 +162,10 @@
         '</td><td class="cs-num">' + fmt(e.value, 3) + "</td><td>" + (e.concept === "M" ? T("marshallian", "M") : e.concept === "H" ? T("hicksian", "H") : e.concept) + "</td><td>" + esc(e.data_type) + "<br><span class=\"cs-muted\">" + esc(e.method) + "</span></td><td>" + esc(e.period) +
         '</td><td><span class="cs-tag cs-tag-' + e.crisis_overlap + '">' + OVERLAP[e.crisis_overlap] + "</span>" +
         (e.crisis_episodes.length ? "<br>" + e.crisis_episodes.map(episodeName).join(", ") : "") +
-        '</td><td title="' + VERIF_LONG[e.verification] + '">' + VERIF[e.verification] + '</td><td><a href="' + esc(e.source) + '" target="_blank" rel="noopener">source</a></td></tr>';
+        '</td><td title="' + VERIF_LONG[e.verification] + '">' + VERIF[e.verification] + "</td><td>" +
+        (e.agrimate ? "Yes" + (e.population !== "whole country" ? '<br><span class="cs-muted">' + esc(e.population) + "</span>" : "")
+                    : 'No<br><span class="cs-muted">' + esc(e.agrimate_reason) + "</span>") +
+        '</td><td><a href="' + esc(e.source) + '" target="_blank" rel="noopener">source</a></td></tr>';
     }).join("");
   }
 
@@ -180,7 +187,7 @@
       var a = ev.target.closest("a[data-jump]"); if (!a) return;
       ev.preventDefault();
       var h = new URLSearchParams(a.getAttribute("href").slice(1));
-      state.crisis = h.get("crisis"); state.episode = h.get("episode"); state.pair = "all";
+      state.crisis = h.get("crisis"); state.episode = h.get("episode"); state.pair = "all"; state.agrimate = false;
       syncInputs(); update();
       root.querySelector(".cs-filters").scrollIntoView({ behavior: "smooth", block: "start" });
     });

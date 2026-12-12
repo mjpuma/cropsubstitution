@@ -38,6 +38,7 @@ nav:
   - Back-of-the-envelope calculations: calculations.md
   - Open design choices: design-choices.md
   - Empirical evidence: evidence.md
+  - Evidence appendix: evidence-appendix.md
   - Interactive model: explorer.md
   - Literature explorer: literature.md
   - Glossary: glossary.md
@@ -45,6 +46,7 @@ nav:
   - Reproducing the results: reproduce.md
 
 hooks:
+  - hooks/evidence_tables.py
   - hooks/glossary.py
 
 markdown_extensions:

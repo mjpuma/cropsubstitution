@@ -84,7 +84,7 @@
   fetch(root.getAttribute("data-evidence")).then(function (r) { return r.json(); }).then(function (d) {
     lit = {};
     d.estimates.forEach(function (e) {
-      if (e.verification === "secondary" || e.verification === "not-reverified" || e.data_type === "feed-model") return;
+      if (!e.agrimate || e.data_type === "feed-model") return;
       if (e.concept !== "M" && e.concept !== "H") return;
       var k = e.demand_for + "|" + e.price_of + "|" + e.concept;
       (lit[k] = lit[k] || []).push(e.value);
