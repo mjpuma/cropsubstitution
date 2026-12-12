@@ -1,0 +1,266 @@
+{
+ "reference_max_abs_M_minus_1_xi0.3": 0.0,
+ "xi0_max_abs_M_minus_1": 0.0,
+ "xi0_max_abs_price_dev": 0.0,
+ "xi_band_peaks": {
+  "0.0": {
+   "rice": {
+    "peak_M": 1.0,
+    "peak_purchase_share_change": 0.0,
+    "peak_price_change": 0.0,
+    "peak_consumption_change": 0.0
+   },
+   "maize": {
+    "peak_M": 1.0,
+    "peak_purchase_share_change": 0.0,
+    "peak_price_change": 0.0,
+    "peak_consumption_change": 0.0
+   },
+   "peak_rice_plus_maize_spending_change": 0.0
+  },
+  "0.3": {
+   "rice": {
+    "peak_M": 1.01802680658463,
+    "peak_purchase_share_change": 0.018026806584630073,
+    "peak_price_change": 0.033790625641083594,
+    "peak_consumption_change": 0.010532656594552936
+   },
+   "maize": {
+    "peak_M": 1.034343058683186,
+    "peak_purchase_share_change": 0.0343430586831861,
+    "peak_price_change": 0.04801530006001031,
+    "peak_consumption_change": 0.023401145856519312
+   },
+   "peak_rice_plus_maize_spending_change": 0.040944992363519006
+  },
+  "0.6": {
+   "rice": {
+    "peak_M": 1.0392545805955624,
+    "peak_purchase_share_change": 0.039254580595562416,
+    "peak_price_change": 0.0738920930704372,
+    "peak_consumption_change": 0.022577617761590174
+   },
+   "maize": {
+    "peak_M": 1.0731278181916797,
+    "peak_purchase_share_change": 0.07312781819167968,
+    "peak_price_change": 0.10263594630054529,
+    "peak_consumption_change": 0.0488300665595196
+   },
+   "peak_rice_plus_maize_spending_change": 0.08834894888081823
+  }
+ },
+ "lag": {
+  "rice": {
+   "A_d_change_at_t0": 0.03924972504752877,
+   "A_c_change_at_t0": 0.0,
+   "A_c_change_at_t0_plus_1": 0.03924972504752877
+  },
+  "maize": {
+   "A_d_change_at_t0": 0.07311715356269333,
+   "A_c_change_at_t0": 0.0,
+   "A_c_change_at_t0_plus_1": 0.07311715356269333
+  }
+ },
+ "reference_spike": {
+  "alpha 3 (both)": {
+   "rice": {
+    "M_at_spike": 0.9513735602332574,
+    "price_change_at_spike": -0.1097923580574025
+   },
+   "maize": {
+    "M_at_spike": 0.9372999592657214,
+    "price_change_at_spike": -0.14054143627663118
+   }
+  },
+  "realistic alphas": {
+   "rice": {
+    "M_at_spike": 0.933486886696148,
+    "price_change_at_spike": -0.12151162402932403
+   },
+   "maize": {
+    "M_at_spike": 0.8780656429287195,
+    "price_change_at_spike": -0.16701116597061416
+   }
+  }
+ },
+ "bote": {
+  "elasticities": [
+   {
+    "crop": "wheat",
+    "wrt": "rice",
+    "rho": 0.3,
+    "alpha": 3.0,
+    "xi=0.0": 0.0,
+    "xi=0.3": 0.03,
+    "xi=0.6": 0.06
+   },
+   {
+    "crop": "wheat",
+    "wrt": "maize",
+    "rho": 0.4,
+    "alpha": 3.0,
+    "xi=0.0": 0.0,
+    "xi=0.3": 0.04,
+    "xi=0.6": 0.08
+   },
+   {
+    "crop": "rice",
+    "wrt": "wheat",
+    "rho": 0.3,
+    "alpha": 2.2,
+    "xi=0.0": 0.0,
+    "xi=0.3": 0.0409090909090909,
+    "xi=0.6": 0.0818181818181818
+   },
+   {
+    "crop": "rice",
+    "wrt": "maize",
+    "rho": 0.2,
+    "alpha": 2.2,
+    "xi=0.0": 0.0,
+    "xi=0.3": 0.027272727272727268,
+    "xi=0.6": 0.054545454545454536
+   },
+   {
+    "crop": "maize",
+    "wrt": "wheat",
+    "rho": 0.4,
+    "alpha": 1.5,
+    "xi=0.0": 0.0,
+    "xi=0.3": 0.08,
+    "xi=0.6": 0.16
+   },
+   {
+    "crop": "maize",
+    "wrt": "rice",
+    "rho": 0.2,
+    "alpha": 1.5,
+    "xi=0.0": 0.0,
+    "xi=0.3": 0.04,
+    "xi=0.6": 0.08
+   }
+  ],
+  "wheat_rise": [
+   {
+    "rise": 0.5,
+    "crop": "rice",
+    "xi": 0.0,
+    "eta": 0.0,
+    "M": 1.0,
+    "demand_change_at_fixed_price": 0.0,
+    "price_change_fixed_supply": 0.0,
+    "consumption_change_after_price": 0.0
+   },
+   {
+    "rise": 0.5,
+    "crop": "rice",
+    "xi": 0.3,
+    "eta": 0.0409090909090909,
+    "M": 1.0167255405050526,
+    "demand_change_at_fixed_price": 0.016725540505052594,
+    "price_change_fixed_supply": 0.03129214380802203,
+    "consumption_change_after_price": 0.009269371519624814
+   },
+   {
+    "rise": 0.5,
+    "crop": "rice",
+    "xi": 0.6,
+    "eta": 0.0818181818181818,
+    "M": 1.0337308247152914,
+    "demand_change_at_fixed_price": 0.03373082471529143,
+    "price_change_fixed_supply": 0.06332061545495993,
+    "consumption_change_after_price": 0.018431858814663915
+   },
+   {
+    "rise": 0.5,
+    "crop": "maize",
+    "xi": 0.0,
+    "eta": 0.0,
+    "M": 1.0,
+    "demand_change_at_fixed_price": 0.0,
+    "price_change_fixed_supply": 0.0,
+    "consumption_change_after_price": 0.0
+   },
+   {
+    "rise": 0.5,
+    "crop": "maize",
+    "xi": 0.3,
+    "eta": 0.08,
+    "M": 1.0329690295862914,
+    "demand_change_at_fixed_price": 0.03296902958629144,
+    "price_change_fixed_supply": 0.04617080818214525,
+    "consumption_change_after_price": 0.021753378737436435
+   },
+   {
+    "rise": 0.5,
+    "crop": "maize",
+    "xi": 0.6,
+    "eta": 0.16,
+    "M": 1.0670250160844448,
+    "demand_change_at_fixed_price": 0.06702501608444478,
+    "price_change_fixed_supply": 0.09419232771075015,
+    "consumption_change_after_price": 0.04337089078019041
+   },
+   {
+    "rise": 1.0,
+    "crop": "rice",
+    "xi": 0.0,
+    "eta": 0.0,
+    "M": 1.0,
+    "demand_change_at_fixed_price": 0.0,
+    "price_change_fixed_supply": 0.0,
+    "consumption_change_after_price": 0.0
+   },
+   {
+    "rise": 1.0,
+    "crop": "rice",
+    "xi": 0.3,
+    "eta": 0.0409090909090909,
+    "M": 1.0287618800877556,
+    "demand_change_at_fixed_price": 0.028761880087755598,
+    "price_change_fixed_supply": 0.05394060975556503,
+    "consumption_change_after_price": 0.015781813152810242
+   },
+   {
+    "rise": 1.0,
+    "crop": "rice",
+    "xi": 0.6,
+    "eta": 0.0818181818181818,
+    "M": 1.0583510059216936,
+    "demand_change_at_fixed_price": 0.05835100592169362,
+    "price_change_fixed_supply": 0.11004011112626322,
+    "consumption_change_after_price": 0.031232218213541607
+   },
+   {
+    "rise": 1.0,
+    "crop": "maize",
+    "xi": 0.0,
+    "eta": 0.0,
+    "M": 1.0,
+    "demand_change_at_fixed_price": 0.0,
+    "price_change_fixed_supply": 0.0,
+    "consumption_change_after_price": 0.0
+   },
+   {
+    "rise": 1.0,
+    "crop": "maize",
+    "xi": 0.3,
+    "eta": 0.08,
+    "M": 1.0570180405613803,
+    "demand_change_at_fixed_price": 0.05701804056138027,
+    "price_change_fixed_supply": 0.08004914925369411,
+    "consumption_change_after_price": 0.0371089529278259
+   },
+   {
+    "rise": 1.0,
+    "crop": "maize",
+    "xi": 0.6,
+    "eta": 0.16,
+    "M": 1.11728713807222,
+    "demand_change_at_fixed_price": 0.11728713807222002,
+    "price_change_fixed_supply": 0.16560281212452632,
+    "consumption_change_after_price": 0.07368708124654022
+   }
+  ]
+ }
+}

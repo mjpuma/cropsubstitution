@@ -1,0 +1,65 @@
+site_name: Cross-crop substitution among wheat, rice and maize
+site_description: A toy model of a cross-crop substitution term for grain demand, with a review of the empirical evidence on cereal cross-price elasticities.
+site_author: Michael J. Puma
+site_url: https://mjpuma.github.io/cropsubstitution/
+repo_url: https://github.com/mjpuma/cropsubstitution
+repo_name: mjpuma/cropsubstitution
+edit_uri: edit/main/docs/
+copyright: Text and figures CC BY 4.0; code MIT. See <a href="https://github.com/mjpuma/cropsubstitution#licence">licence</a>.
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - content.code.copy
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Overview: index.md
+  - The mechanism: mechanism.md
+  - Economic rationale: rationale.md
+  - Toy setting and results: results.md
+  - Back-of-the-envelope calculations: calculations.md
+  - Open design choices: design-choices.md
+  - Empirical evidence: evidence.md
+  - References: references.md
+  - Reproducing the results: reproduce.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.superfences
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+validation:
+  links:
+    anchors: warn
+
+extra_css:
+  - stylesheets/extra.css

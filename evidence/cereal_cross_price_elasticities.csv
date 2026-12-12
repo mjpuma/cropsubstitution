@@ -1,0 +1,132 @@
+id,study,country,demand_for,price_of,value,concept,data_type,method,period,verification,note,source
+nzuma2010,Nzuma & Sarker (2010),Kenya,maize,wheat,-0.432,M,time-series,AIDS error-correction (short run),1963-2005,working-paper,AAEA 2008 version Table 6,https://doi.org/10.1111/j.1574-0862.2009.00424.x
+nzuma2010,Nzuma & Sarker (2010),Kenya,maize,rice,-0.226,M,time-series,AIDS error-correction (short run),1963-2005,working-paper,AAEA 2008 version Table 6,https://doi.org/10.1111/j.1574-0862.2009.00424.x
+nzuma2010,Nzuma & Sarker (2010),Kenya,wheat,maize,-0.290,M,time-series,AIDS error-correction (short run),1963-2005,working-paper,AAEA 2008 version Table 6,https://doi.org/10.1111/j.1574-0862.2009.00424.x
+nzuma2010,Nzuma & Sarker (2010),Kenya,wheat,rice,-0.045,M,time-series,AIDS error-correction (short run),1963-2005,working-paper,AAEA 2008 version Table 6,https://doi.org/10.1111/j.1574-0862.2009.00424.x
+nzuma2010,Nzuma & Sarker (2010),Kenya,rice,maize,-0.081,M,time-series,AIDS error-correction (short run),1963-2005,working-paper,AAEA 2008 version Table 6,https://doi.org/10.1111/j.1574-0862.2009.00424.x
+nzuma2010,Nzuma & Sarker (2010),Kenya,rice,wheat,-0.096,M,time-series,AIDS error-correction (short run),1963-2005,working-paper,AAEA 2008 version Table 6,https://doi.org/10.1111/j.1574-0862.2009.00424.x
+onyango2025,Onyango et al. (2025),Kenya,rice,wheat,-0.608,M,household,zero-adjusted QUAIDS,2015/16,primary,Table 8; orientation not labelled; low reliability,https://doi.org/10.5897/JDAE2022.1371
+onyango2025,Onyango et al. (2025),Kenya,wheat,rice,-0.199,M,household,zero-adjusted QUAIDS,2015/16,primary,Table 8; orientation not labelled; low reliability,https://doi.org/10.5897/JDAE2022.1371
+onyango2025,Onyango et al. (2025),Kenya,maize,rice,0.029,M,household,zero-adjusted QUAIDS,2015/16,primary,Table 8; orientation not labelled; low reliability,https://doi.org/10.5897/JDAE2022.1371
+onyango2025,Onyango et al. (2025),Kenya,rice,maize,0.021,M,household,zero-adjusted QUAIDS,2015/16,primary,Table 8; orientation not labelled; low reliability,https://doi.org/10.5897/JDAE2022.1371
+onyango2025,Onyango et al. (2025),Kenya,maize,wheat,0.034,M,household,zero-adjusted QUAIDS,2015/16,primary,Table 8; orientation not labelled; low reliability,https://doi.org/10.5897/JDAE2022.1371
+onyango2025,Onyango et al. (2025),Kenya,wheat,maize,0.001,M,household,zero-adjusted QUAIDS,2015/16,primary,Table 8; orientation not labelled; low reliability,https://doi.org/10.5897/JDAE2022.1371
+onyango2025,Onyango et al. (2025),Kenya,rice,wheat,-0.587,H,household,zero-adjusted QUAIDS,2015/16,primary,Table 11; orientation not labelled; low reliability,https://doi.org/10.5897/JDAE2022.1371
+onyango2025,Onyango et al. (2025),Kenya,wheat,rice,-0.135,H,household,zero-adjusted QUAIDS,2015/16,primary,Table 11; orientation not labelled; low reliability,https://doi.org/10.5897/JDAE2022.1371
+onyango2025,Onyango et al. (2025),Kenya,maize,rice,0.093,H,household,zero-adjusted QUAIDS,2015/16,primary,Table 11; orientation not labelled; low reliability,https://doi.org/10.5897/JDAE2022.1371
+onyango2025,Onyango et al. (2025),Kenya,rice,maize,0.124,H,household,zero-adjusted QUAIDS,2015/16,primary,Table 11; orientation not labelled; low reliability,https://doi.org/10.5897/JDAE2022.1371
+onyango2025,Onyango et al. (2025),Kenya,maize,wheat,0.054,H,household,zero-adjusted QUAIDS,2015/16,primary,Table 11; orientation not labelled; low reliability,https://doi.org/10.5897/JDAE2022.1371
+onyango2025,Onyango et al. (2025),Kenya,wheat,maize,0.104,H,household,zero-adjusted QUAIDS,2015/16,primary,Table 11; orientation not labelled; low reliability,https://doi.org/10.5897/JDAE2022.1371
+tafere2010,Tafere et al. (2010),Ethiopia,wheat,maize,0.04,H,household,censored QUAIDS,2004/05,primary,Table 1b (row = demand assumed),https://essp.ifpri.info/2010/04/30/food-demand-elasticities-in-ethiopia-estimates-using-household-income-consumption-expenditure-hice-survey-data/
+tafere2010,Tafere et al. (2010),Ethiopia,maize,wheat,0.05,H,household,censored QUAIDS,2004/05,primary,Table 1b (row = demand assumed),https://essp.ifpri.info/2010/04/30/food-demand-elasticities-in-ethiopia-estimates-using-household-income-consumption-expenditure-hice-survey-data/
+ecker2011,Ecker & Qaim (2011),Malawi,maize,rice,0.152,M,household,multi-stage budgeting (AIDS-type),2004/05,working-paper,AAEA 2008 version Table 3,https://doi.org/10.1016/j.worlddev.2010.08.002
+ecker2011,Ecker & Qaim (2011),Malawi,rice,maize,0.981,M,household,multi-stage budgeting (AIDS-type),2004/05,working-paper,AAEA 2008 version Table 3,https://doi.org/10.1016/j.worlddev.2010.08.002
+weliwita2003,"Weliwita, Nyange & Tsujii (2003)",Tanzania,maize,rice,0.006,M,household,censored LA/AIDS,1991/92,primary,Table 4 (not significant),https://doi.org/10.4038/sjae.v5i0.3474
+weliwita2003,"Weliwita, Nyange & Tsujii (2003)",Tanzania,rice,maize,0.019,M,household,censored LA/AIDS,1991/92,primary,Table 4 (not significant),https://doi.org/10.4038/sjae.v5i0.3474
+weliwita2003,"Weliwita, Nyange & Tsujii (2003)",Tanzania,maize,rice,0.103,H,household,censored LA/AIDS,1991/92,primary,Table 4,https://doi.org/10.4038/sjae.v5i0.3474
+weliwita2003,"Weliwita, Nyange & Tsujii (2003)",Tanzania,rice,maize,0.198,H,household,censored LA/AIDS,1991/92,primary,Table 4,https://doi.org/10.4038/sjae.v5i0.3474
+mensope2016,Me-Nsope & Staatz (2016),Mali (urban low income),maize,rice,0.567,H,household,QUAIDS,2006,primary,Table 4,https://doi.org/10.22004/ag.econ.246397
+mensope2016,Me-Nsope & Staatz (2016),Mali (urban middle income),maize,rice,0.580,H,household,QUAIDS,2006,primary,Table 4,https://doi.org/10.22004/ag.econ.246397
+mensope2016,Me-Nsope & Staatz (2016),Mali (urban high income),maize,rice,1.299,H,household,QUAIDS,2006,primary,Table 4,https://doi.org/10.22004/ag.econ.246397
+mensope2016,Me-Nsope & Staatz (2016),Mali (rural low income),maize,rice,0.326,H,household,QUAIDS,2006,primary,Table 5,https://doi.org/10.22004/ag.econ.246397
+mensope2016,Me-Nsope & Staatz (2016),Mali (rural middle income),maize,rice,0.338,H,household,QUAIDS,2006,primary,Table 5,https://doi.org/10.22004/ag.econ.246397
+mensope2016,Me-Nsope & Staatz (2016),Mali (rural high income),maize,rice,0.451,H,household,QUAIDS,2006,primary,Table 5,https://doi.org/10.22004/ag.econ.246397
+mensope2016,Me-Nsope & Staatz (2016),Mali (urban low income),rice,maize,0.098,H,household,QUAIDS,2006,primary,Table 4,https://doi.org/10.22004/ag.econ.246397
+mensope2016,Me-Nsope & Staatz (2016),Mali (urban middle income),rice,maize,0.096,H,household,QUAIDS,2006,primary,Table 4,https://doi.org/10.22004/ag.econ.246397
+mensope2016,Me-Nsope & Staatz (2016),Mali (urban high income),rice,maize,-0.097,H,household,QUAIDS,2006,primary,Table 4,https://doi.org/10.22004/ag.econ.246397
+mensope2016,Me-Nsope & Staatz (2016),Mali (rural low income),rice,maize,0.058,H,household,QUAIDS,2006,primary,Table 5,https://doi.org/10.22004/ag.econ.246397
+mensope2016,Me-Nsope & Staatz (2016),Mali (rural middle income),rice,maize,0.119,H,household,QUAIDS,2006,primary,Table 5,https://doi.org/10.22004/ag.econ.246397
+mensope2016,Me-Nsope & Staatz (2016),Mali (rural high income),rice,maize,0.096,H,household,QUAIDS,2006,primary,Table 5,https://doi.org/10.22004/ag.econ.246397
+traore2017,Traoré & Fields (2017),Burkina Faso,maize,rice,-0.012,M,household,AIDS with demographics,2009-10,primary,Table 3,https://doi.org/10.22004/ag.econ.266473
+traore2017,Traoré & Fields (2017),Burkina Faso,rice,maize,-0.069,M,household,AIDS with demographics,2009-10,primary,Table 3,https://doi.org/10.22004/ag.econ.266473
+traore2017,Traoré & Fields (2017),Burkina Faso,maize,rice,-0.012,H,household,AIDS with demographics,2009-10,primary,Table 3; Hicksian values inconsistent with Slutsky,https://doi.org/10.22004/ag.econ.266473
+traore2017,Traoré & Fields (2017),Burkina Faso,rice,maize,-0.612,H,household,AIDS with demographics,2009-10,primary,Table 3; Hicksian values inconsistent with Slutsky,https://doi.org/10.22004/ag.econ.266473
+onyeneke2020,Onyeneke et al. (2020),Nigeria (imported rice),maize,rice,0.350,H,household,QUAIDS (conditional on cereal spending),2012/13,primary,Table 2,https://doi.org/10.18488/journal.1005/2020.10.1/1005.1.364.378
+onyeneke2020,Onyeneke et al. (2020),Nigeria (local rice),maize,rice,0.112,H,household,QUAIDS (conditional on cereal spending),2012/13,primary,Table 2,https://doi.org/10.18488/journal.1005/2020.10.1/1005.1.364.378
+onyeneke2020,Onyeneke et al. (2020),Nigeria (imported rice),rice,maize,0.055,H,household,QUAIDS (conditional on cereal spending),2012/13,primary,Table 2,https://doi.org/10.18488/journal.1005/2020.10.1/1005.1.364.378
+onyeneke2020,Onyeneke et al. (2020),Nigeria (local rice),rice,maize,0.023,H,household,QUAIDS (conditional on cereal spending),2012/13,primary,Table 2,https://doi.org/10.18488/journal.1005/2020.10.1/1005.1.364.378
+onyeneke2020,Onyeneke et al. (2020),Nigeria (imported rice),maize,rice,-0.092,M,household,QUAIDS (conditional on cereal spending),2012/13,primary,Table 2,https://doi.org/10.18488/journal.1005/2020.10.1/1005.1.364.378
+onyeneke2020,Onyeneke et al. (2020),Nigeria (imported rice),rice,maize,-0.027,M,household,QUAIDS (conditional on cereal spending),2012/13,primary,Table 2,https://doi.org/10.18488/journal.1005/2020.10.1/1005.1.364.378
+ewis1984,"Ewis, Fisher & Ghazal (1984)",Egypt,wheat,maize,0.202,H,time-series,translog cost function (output-constant),1964-79 (evaluated 1976),working-paper,Table 4,https://doi.org/10.21608/esju.1984.316602
+ewis1984,"Ewis, Fisher & Ghazal (1984)",Egypt,maize,wheat,0.284,H,time-series,translog cost function (output-constant),1964-79 (evaluated 1976),working-paper,Table 4,https://doi.org/10.21608/esju.1984.316602
+ewis1984,"Ewis, Fisher & Ghazal (1984)",Egypt,wheat,rice,0.103,H,time-series,translog cost function (output-constant),1964-79 (evaluated 1976),working-paper,Table 4,https://doi.org/10.21608/esju.1984.316602
+ewis1984,"Ewis, Fisher & Ghazal (1984)",Egypt,rice,wheat,0.331,H,time-series,translog cost function (output-constant),1964-79 (evaluated 1976),working-paper,Table 4,https://doi.org/10.21608/esju.1984.316602
+ewis1984,"Ewis, Fisher & Ghazal (1984)",Egypt,maize,rice,-0.011,H,time-series,translog cost function (output-constant),1964-79 (evaluated 1976),working-paper,Table 4 (not significant),https://doi.org/10.21608/esju.1984.316602
+ewis1984,"Ewis, Fisher & Ghazal (1984)",Egypt,rice,maize,-0.025,H,time-series,translog cost function (output-constant),1964-79 (evaluated 1976),working-paper,Table 4 (not significant),https://doi.org/10.21608/esju.1984.316602
+ismail2007,Ismail & Lotfi (2007) via Soliman et al. (2010),Egypt,wheat,rice,0.49,unstated,time-series,AIDS,not stated,secondary,Soliman et al. (2010) Table 14,https://doi.org/10.22004/ag.econ.59510
+ismail2007,Ismail & Lotfi (2007) via Soliman et al. (2010),Egypt,wheat,maize,-0.38,unstated,time-series,AIDS,not stated,secondary,Soliman et al. (2010) Table 14,https://doi.org/10.22004/ag.econ.59510
+ismail2007,Ismail & Lotfi (2007) via Soliman et al. (2010),Egypt,rice,wheat,0.43,unstated,time-series,AIDS,not stated,secondary,Soliman et al. (2010) Table 14,https://doi.org/10.22004/ag.econ.59510
+ismail2007,Ismail & Lotfi (2007) via Soliman et al. (2010),Egypt,rice,maize,0.40,unstated,time-series,AIDS,not stated,secondary,Soliman et al. (2010) Table 14,https://doi.org/10.22004/ag.econ.59510
+ismail2007,Ismail & Lotfi (2007) via Soliman et al. (2010),Egypt,maize,wheat,0.34,unstated,time-series,AIDS,not stated,secondary,Soliman et al. (2010) Table 14,https://doi.org/10.22004/ag.econ.59510
+ismail2007,Ismail & Lotfi (2007) via Soliman et al. (2010),Egypt,maize,rice,0.49,unstated,time-series,AIDS,not stated,secondary,Soliman et al. (2010) Table 14,https://doi.org/10.22004/ag.econ.59510
+soliman1989,Soliman & Mouselhi (1989); Soliman & Eid (1992) via Soliman et al. (2010),Egypt,wheat,rice,0.270,unstated,time-series,elasticity matrix for subsidy analysis,not stated,secondary,Soliman et al. (2010) Table 16,https://doi.org/10.22004/ag.econ.59510
+soliman1989,Soliman & Mouselhi (1989); Soliman & Eid (1992) via Soliman et al. (2010),Egypt,wheat,maize,0.290,unstated,time-series,elasticity matrix for subsidy analysis,not stated,secondary,Soliman et al. (2010) Table 16,https://doi.org/10.22004/ag.econ.59510
+soliman1989,Soliman & Mouselhi (1989); Soliman & Eid (1992) via Soliman et al. (2010),Egypt,rice,wheat,0.340,unstated,time-series,elasticity matrix for subsidy analysis,not stated,secondary,Soliman et al. (2010) Table 16,https://doi.org/10.22004/ag.econ.59510
+soliman1989,Soliman & Mouselhi (1989); Soliman & Eid (1992) via Soliman et al. (2010),Egypt,rice,maize,0.210,unstated,time-series,elasticity matrix for subsidy analysis,not stated,secondary,Soliman et al. (2010) Table 16,https://doi.org/10.22004/ag.econ.59510
+soliman1989,Soliman & Mouselhi (1989); Soliman & Eid (1992) via Soliman et al. (2010),Egypt,maize,wheat,0.170,unstated,time-series,elasticity matrix for subsidy analysis,not stated,secondary,Soliman et al. (2010) Table 16,https://doi.org/10.22004/ag.econ.59510
+soliman1989,Soliman & Mouselhi (1989); Soliman & Eid (1992) via Soliman et al. (2010),Egypt,maize,rice,0.140,unstated,time-series,elasticity matrix for subsidy analysis,not stated,secondary,Soliman et al. (2010) Table 16,https://doi.org/10.22004/ag.econ.59510
+attanasio2013,Attanasio et al. (2013),Mexico (rural),maize,rice,-0.001,M,household,QUAIDS,1998-2003,primary,Table A4,https://doi.org/10.1016/j.jdeveco.2013.03.009
+attanasio2013,Attanasio et al. (2013),Mexico (rural),maize,wheat,0.021,M,household,QUAIDS,1998-2003,primary,Table A4,https://doi.org/10.1016/j.jdeveco.2013.03.009
+attanasio2013,Attanasio et al. (2013),Mexico (rural),rice,maize,-0.124,M,household,QUAIDS,1998-2003,primary,Table A4,https://doi.org/10.1016/j.jdeveco.2013.03.009
+attanasio2013,Attanasio et al. (2013),Mexico (rural),rice,wheat,-0.198,M,household,QUAIDS,1998-2003,primary,Table A4,https://doi.org/10.1016/j.jdeveco.2013.03.009
+attanasio2013,Attanasio et al. (2013),Mexico (rural),wheat,maize,-0.268,M,household,QUAIDS,1998-2003,primary,Table A4,https://doi.org/10.1016/j.jdeveco.2013.03.009
+attanasio2013,Attanasio et al. (2013),Mexico (rural),wheat,rice,-0.127,M,household,QUAIDS,1998-2003,primary,Table A4,https://doi.org/10.1016/j.jdeveco.2013.03.009
+attanasio2013,Attanasio et al. (2013),Mexico (rural),maize,rice,0.013,H,household,QUAIDS,1998-2003,primary,Table A5,https://doi.org/10.1016/j.jdeveco.2013.03.009
+attanasio2013,Attanasio et al. (2013),Mexico (rural),maize,wheat,0.049,H,household,QUAIDS,1998-2003,primary,Table A5,https://doi.org/10.1016/j.jdeveco.2013.03.009
+attanasio2013,Attanasio et al. (2013),Mexico (rural),rice,maize,0.155,H,household,QUAIDS,1998-2003,primary,Table A5,https://doi.org/10.1016/j.jdeveco.2013.03.009
+attanasio2013,Attanasio et al. (2013),Mexico (rural),rice,wheat,-0.154,H,household,QUAIDS,1998-2003,primary,Table A5,https://doi.org/10.1016/j.jdeveco.2013.03.009
+attanasio2013,Attanasio et al. (2013),Mexico (rural),wheat,maize,0.306,H,household,QUAIDS,1998-2003,primary,Table A5,https://doi.org/10.1016/j.jdeveco.2013.03.009
+attanasio2013,Attanasio et al. (2013),Mexico (rural),wheat,rice,-0.080,H,household,QUAIDS,1998-2003,primary,Table A5,https://doi.org/10.1016/j.jdeveco.2013.03.009
+deaton1992,Deaton & Grimard (1992),Pakistan (rural),wheat,rice,0.07,M,household,unit-value (symmetry-constrained),1984-85,primary,Table 6,https://documents.worldbank.org/curated/en/174701468774945732/Demand-analysis-and-tax-reform-in-Pakistan
+deaton1992,Deaton & Grimard (1992),Pakistan (rural),rice,wheat,0.30,M,household,unit-value (symmetry-constrained),1984-85,primary,Table 6,https://documents.worldbank.org/curated/en/174701468774945732/Demand-analysis-and-tax-reform-in-Pakistan
+deaton1992,Deaton & Grimard (1992),Pakistan (urban),wheat,rice,0.22,M,household,unit-value (symmetry-constrained),1984-85,primary,Table 6,https://documents.worldbank.org/curated/en/174701468774945732/Demand-analysis-and-tax-reform-in-Pakistan
+deaton1992,Deaton & Grimard (1992),Pakistan (urban),rice,wheat,0.97,M,household,unit-value (symmetry-constrained),1984-85,primary,Table 6,https://documents.worldbank.org/curated/en/174701468774945732/Demand-analysis-and-tax-reform-in-Pakistan
+deaton1997,Deaton (1997) reporting Deaton et al. (1994),India (rural Maharashtra),rice,wheat,0.28,M,household,unit-value (symmetry-constrained),1983,primary,Table 5.9 (scanned; read by OCR),https://doi.org/10.1596/0-8018-5254-4
+deaton1997,Deaton (1997) reporting Deaton et al. (1994),India (rural Maharashtra),wheat,rice,0.63,M,household,unit-value (symmetry-constrained),1983,primary,Table 5.9 (scanned; read by OCR),https://doi.org/10.1596/0-8018-5254-4
+akram2020,Akram (2020),Pakistan,wheat,rice,0.023,M,household,QUAIDS,2015-16,primary,Table 3; orientation not labelled (row = demand assumed),https://doi.org/10.4067/s0718-52862020000100127
+akram2020,Akram (2020),Pakistan,rice,wheat,0.096,M,household,QUAIDS,2015-16,primary,Table 3; orientation not labelled (row = demand assumed),https://doi.org/10.4067/s0718-52862020000100127
+hameed2021,"Hameed, Padda & Salam (2021)",Pakistan,rice,wheat,0.095,M,household,AIDS,household survey,not-reverified,values from original write-up; publisher site blocked re-check,https://doi.org/10.17582/journal.sja/2021/37.1.92.103
+hameed2021,"Hameed, Padda & Salam (2021)",Pakistan,rice,wheat,0.138,H,household,AIDS,household survey,not-reverified,values from original write-up; publisher site blocked re-check,https://doi.org/10.17582/journal.sja/2021/37.1.92.103
+hameed2021,"Hameed, Padda & Salam (2021)",Pakistan,wheat,rice,0.051,M,household,AIDS,household survey,not-reverified,values from original write-up; publisher site blocked re-check,https://doi.org/10.17582/journal.sja/2021/37.1.92.103
+hameed2021,"Hameed, Padda & Salam (2021)",Pakistan,wheat,rice,0.062,H,household,AIDS,household survey,not-reverified,values from original write-up; publisher site blocked re-check,https://doi.org/10.17582/journal.sja/2021/37.1.92.103
+shahzad2018,Shahzad & Sarwar (2018),Pakistan (rural Sindh),rice,wheat,0.028,M,household,linear expenditure system,2010-11,primary,text p.156,https://www.aerc.edu.pk/wp-content/uploads/2018/04/Paper-673-KHURRAM-IX-1.pdf
+talukder1990,Talukder (1990),Bangladesh,wheat,rice,3.22,M,household,double-log single equations,1981-82,primary,Appendix Table A-3 (scanned; read by OCR),https://doi.org/10.22004/ag.econ.207871
+talukder1990,Talukder (1990),Bangladesh,rice,wheat,0.012,M,household,double-log single equations,1981-82,primary,Appendix Table A-3 (not significant),https://doi.org/10.22004/ag.econ.207871
+dorosh1997,Dorosh & Haggblade (1997) via WFP,Bangladesh (urban poor),wheat,rice,3.67,unstated,household,not stated in secondary source,not stated,secondary,WFP PDPE market analysis tool Table 2,https://doi.org/10.1016/S0305-750X(97)00093-4
+dorosh1997,Dorosh & Haggblade (1997) via WFP,Bangladesh (urban non-poor),wheat,rice,1.19,unstated,household,not stated in secondary source,not stated,secondary,WFP PDPE market analysis tool Table 2,https://doi.org/10.1016/S0305-750X(97)00093-4
+islam2007,"Islam, Hossain & Jaim (2007)",Bangladesh (coarse rice),rice,wheat,-1.35,M,household,LA/AIDS,2000,primary,Table 12; wheat own-price elasticity positive,https://doi.org/10.22004/ag.econ.200310
+islam2007,"Islam, Hossain & Jaim (2007)",Bangladesh (coarse rice),wheat,rice,0.01,M,household,LA/AIDS,2000,primary,Table 12; wheat own-price elasticity positive,https://doi.org/10.22004/ag.econ.200310
+islam2007,"Islam, Hossain & Jaim (2007)",Bangladesh (coarse rice),wheat,rice,0.11,H,household,LA/AIDS,2000,primary,Table 13; wheat own-price elasticity positive,https://doi.org/10.22004/ag.econ.200310
+rahman2021,"Rahman, Shanoyan & Hovhannisyan (2021)",Bangladesh,rice,wheat,-0.0003,M,household,EASI,2000-2016,working-paper,Table 4; orientation not labelled (row = demand assumed),https://doi.org/10.22004/ag.econ.314076
+rahman2021,"Rahman, Shanoyan & Hovhannisyan (2021)",Bangladesh,wheat,rice,-0.0071,M,household,EASI,2000-2016,working-paper,Table 4; orientation not labelled (row = demand assumed),https://doi.org/10.22004/ag.econ.314076
+rahman2021,"Rahman, Shanoyan & Hovhannisyan (2021)",Bangladesh,rice,wheat,0.0101,H,household,EASI,2000-2016,working-paper,Table 5; orientation not labelled (row = demand assumed),https://doi.org/10.22004/ag.econ.314076
+rahman2021,"Rahman, Shanoyan & Hovhannisyan (2021)",Bangladesh,wheat,rice,0.3894,H,household,EASI,2000-2016,working-paper,Table 5; orientation not labelled (row = demand assumed),https://doi.org/10.22004/ag.econ.314076
+prasad2011,"Prasad, Pullabhotla & Ganesh-Kumar (2011)",Nepal,rice,wheat,0.04,M,household,LA/AIDS,2003/04,primary,Table 3.1,https://hdl.handle.net/10568/154949
+prasad2011,"Prasad, Pullabhotla & Ganesh-Kumar (2011)",Nepal,rice,maize,-0.02,M,household,LA/AIDS,2003/04,primary,Table 3.1,https://hdl.handle.net/10568/154949
+prasad2011,"Prasad, Pullabhotla & Ganesh-Kumar (2011)",Nepal,wheat,rice,0.31,M,household,LA/AIDS,2003/04,primary,Table 3.1,https://hdl.handle.net/10568/154949
+prasad2011,"Prasad, Pullabhotla & Ganesh-Kumar (2011)",Nepal,wheat,maize,-0.48,M,household,LA/AIDS,2003/04,primary,Table 3.1,https://hdl.handle.net/10568/154949
+prasad2011,"Prasad, Pullabhotla & Ganesh-Kumar (2011)",Nepal,maize,rice,-0.02,M,household,LA/AIDS,2003/04,primary,Table 3.1,https://hdl.handle.net/10568/154949
+prasad2011,"Prasad, Pullabhotla & Ganesh-Kumar (2011)",Nepal,maize,wheat,-0.43,M,household,LA/AIDS,2003/04,primary,Table 3.1,https://hdl.handle.net/10568/154949
+fan1994,"Fan, Cramer & Wailes (1994)",China (rural),rice,wheat,0.135,M,household,dynamic AIDS (provincial panel),1982-90,primary,Table 6; orientation not labelled,https://doi.org/10.1111/j.1574-0862.1994.tb00319.x
+fan1994,"Fan, Cramer & Wailes (1994)",China (rural),wheat,rice,0.155,M,household,dynamic AIDS (provincial panel),1982-90,primary,Table 6; orientation not labelled,https://doi.org/10.1111/j.1574-0862.1994.tb00319.x
+han1997,"Han, Cramer & Wahl (1997)",China (rural),wheat,rice,-0.06,M,household,LES-LA/AIDS (conditional on food),1993,working-paper,Table 2; orientation not labelled,https://doi.org/10.22004/ag.econ.35797
+han1997,"Han, Cramer & Wahl (1997)",China (rural),rice,wheat,0.02,M,household,LES-LA/AIDS (conditional on food),1993,working-paper,Table 2; orientation not labelled,https://doi.org/10.22004/ag.econ.35797
+zhuang2007,Zhuang & Abbott (2007),China,wheat,rice,-0.185,M,time-series,LA/AIDS in supply-utilisation model,1978-2001,working-paper,AAEA 2005 version Table 1,https://doi.org/10.1016/j.chieco.2006.02.006
+zhuang2007,Zhuang & Abbott (2007),China,wheat,maize,-0.029,M,time-series,LA/AIDS in supply-utilisation model,1978-2001,working-paper,AAEA 2005 version Table 1,https://doi.org/10.1016/j.chieco.2006.02.006
+zhuang2007,Zhuang & Abbott (2007),China,rice,wheat,-0.144,M,time-series,LA/AIDS in supply-utilisation model,1978-2001,working-paper,AAEA 2005 version Table 1,https://doi.org/10.1016/j.chieco.2006.02.006
+zhuang2007,Zhuang & Abbott (2007),China,rice,maize,-0.010,M,time-series,LA/AIDS in supply-utilisation model,1978-2001,working-paper,AAEA 2005 version Table 1,https://doi.org/10.1016/j.chieco.2006.02.006
+zhuang2007,Zhuang & Abbott (2007),China,maize,wheat,-0.147,M,time-series,LA/AIDS in supply-utilisation model,1978-2001,working-paper,AAEA 2005 version Table 1,https://doi.org/10.1016/j.chieco.2006.02.006
+zhuang2007,Zhuang & Abbott (2007),China,maize,rice,-0.067,M,time-series,LA/AIDS in supply-utilisation model,1978-2001,working-paper,AAEA 2005 version Table 1,https://doi.org/10.1016/j.chieco.2006.02.006
+chen2016,Chen et al. (2016) meta-regression prediction,China (urban),wheat,rice,1.332,M,meta-analysis,meta-regression prediction for 2011,85 studies 1987-2012,working-paper,dissertation version Tables 2.9-2.10,https://doi.org/10.1093/aepp/ppv006
+chen2016,Chen et al. (2016) meta-regression prediction,China (rural),wheat,rice,1.520,M,meta-analysis,meta-regression prediction for 2011,85 studies 1987-2012,working-paper,dissertation version Tables 2.9-2.10,https://doi.org/10.1093/aepp/ppv006
+chern2002,Chern et al. (2002),Japan (bread as wheat),rice,wheat,-0.050,M,household,AIDS with inverse Mills ratios,1997,primary,Table 4.6; wheat proxied by bread,https://doi.org/10.22004/ag.econ.289108
+chern2002,Chern et al. (2002),Japan (bread as wheat),wheat,rice,-0.106,M,household,AIDS with inverse Mills ratios,1997,primary,Table 4.6; wheat proxied by bread,https://doi.org/10.22004/ag.econ.289108
+chern2002,Chern et al. (2002),Japan (bread as wheat),rice,wheat,0.009,H,household,AIDS with inverse Mills ratios,1997,primary,Table 4.7; wheat proxied by bread,https://doi.org/10.22004/ag.econ.289108
+chern2002,Chern et al. (2002),Japan (bread as wheat),wheat,rice,-0.066,H,household,AIDS with inverse Mills ratios,1997,primary,Table 4.7; wheat proxied by bread,https://doi.org/10.22004/ag.econ.289108
+sombilla2011,"Sombilla, Lantican & Quilloy (2011)",Philippines,rice,maize,0.395,M,household,LA/AIDS,2008-09,primary,Table 8,https://doi.org/10.22004/ag.econ.290407
+sombilla2011,"Sombilla, Lantican & Quilloy (2011)",Philippines,maize,rice,0.003,M,household,LA/AIDS,2008-09,primary,Table 8,https://doi.org/10.22004/ag.econ.290407
+sombilla2011,"Sombilla, Lantican & Quilloy (2011)",Philippines,rice,maize,0.544,H,household,LA/AIDS,2008-09,primary,Table 9,https://doi.org/10.22004/ag.econ.290407
+sombilla2011,"Sombilla, Lantican & Quilloy (2011)",Philippines,maize,rice,0.006,H,household,LA/AIDS,2008-09,primary,Table 9,https://doi.org/10.22004/ag.econ.290407
+fapri1993,FAPRI / Meyers et al. (1993),USA (feed use),wheat,maize,0.339,feed,feed-model,model-simulated feed demand (year 1),1985-89 base,primary,Table 47 (0.677 from year 2),https://www.card.iastate.edu/publications/93-tr-25
+fapri1993,FAPRI / Meyers et al. (1993),USA (feed use),wheat,maize,0.677,feed,feed-model,model-simulated feed demand (years 2-10),1985-89 base,primary,Table 47,https://www.card.iastate.edu/publications/93-tr-25
+fapri1993,FAPRI / Meyers et al. (1993),USA (feed use),maize,wheat,0.003,feed,feed-model,model-simulated feed demand,1985-89 base,primary,Table 43 (0.003-0.004),https://www.card.iastate.edu/publications/93-tr-25

@@ -1,0 +1,9 @@
+.md-typeset table:not([class]) {
+  font-size: 0.68rem;
+}
+.md-typeset table:not([class]) td {
+  vertical-align: top;
+}
+.md-typeset figure img {
+  max-width: 100%;
+}
