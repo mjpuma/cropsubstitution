@@ -7,3 +7,102 @@
 .md-typeset figure img {
   max-width: 100%;
 }
+
+/* ---- Interactive pages (explorer.md, literature.md) ---- */
+/* Declared on the element that carries the colour scheme, so the Material
+   text colours resolve in the active (light or dark) scheme. */
+:root, [data-md-color-scheme] {
+  --cs-wheat: #b8860b;
+  --cs-rice: #2b6cb0;
+  --cs-maize: #c62828;
+  --cs-crisis: #6a4ce2;
+  --cs-neutral: #8a8a8a;
+  --cs-band: rgba(242, 166, 0, 0.28);
+  --cs-shade: rgba(0, 0, 0, 0.05);
+  --cs-grid: #e6e6e6;
+  --cs-text: var(--md-default-fg-color);
+  --cs-text-2: var(--md-default-fg-color--light);
+  --cs-surface: var(--md-default-bg-color);
+}
+[data-md-color-scheme="slate"] {
+  --cs-wheat: #c79422;
+  --cs-rice: #5b9be0;
+  --cs-maize: #e5534b;
+  --cs-crisis: #9887ef;
+  --cs-neutral: #8f8f8f;
+  --cs-band: rgba(242, 166, 0, 0.34);
+  --cs-shade: rgba(255, 255, 255, 0.05);
+  --cs-grid: #3a3d47;
+}
+.cs-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.6rem 1.2rem; margin: 1rem 0; }
+.cs-controls fieldset { border: 1px solid var(--cs-grid); border-radius: 0.3rem; padding: 0.4rem 0.8rem 0.6rem; margin: 0; }
+.cs-controls legend { font-weight: 700; font-size: 0.7rem; padding: 0 0.3rem; }
+.cs-slider { display: grid; grid-template-columns: 1fr auto; align-items: baseline; margin: 0.35rem 0; font-size: 0.68rem; }
+.cs-slider output { font-variant-numeric: tabular-nums; font-weight: 600; }
+.cs-slider input[type="range"] { grid-column: 1 / -1; width: 100%; margin: 0.15rem 0 0; accent-color: var(--md-accent-fg-color); min-height: 1.4rem; }
+.cs-buttons { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.md-typeset .cs-buttons .md-button, .md-typeset .cs-filters .md-button { font-size: 0.64rem; padding: 0.3em 1em; margin: 0; }
+.cs-grid4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.4rem 1.2rem; }
+.md-typeset figure.cs-fig { margin: 0.4rem 0; display: block; width: 100%; max-width: 100%; min-width: 0; }
+.md-typeset .cs-fig figcaption { font-size: 0.66rem; text-align: left; margin: 0 0 0.2rem; max-width: none; font-style: normal; }
+.cs-chart { position: relative; width: 100%; }
+.cs-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.cs-chart text { font-family: var(--md-text-font-family); }
+.cs-axis { font-size: 10px; fill: var(--cs-text-2); }
+.cs-label { font-size: 11px; fill: var(--cs-text); }
+.cs-sub { font-size: 10px; fill: var(--cs-text-2); }
+.cs-grid { stroke: var(--cs-grid); stroke-width: 1; }
+.cs-ref { stroke: var(--cs-text-2); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.cs-ref-solid { stroke: var(--cs-text-2); stroke-width: 1; }
+.cs-shade { fill: var(--cs-shade); }
+.cs-line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.cs-key { stroke-width: 2; stroke-linecap: round; }
+.cs-dash { stroke-dasharray: 5 4; }
+.cs-cross { stroke: var(--cs-text-2); stroke-width: 1; }
+.cs-dot { stroke: var(--cs-surface); stroke-width: 2; }
+.cs-hit { fill: transparent; cursor: crosshair; touch-action: pan-y; }
+.cs-band { fill: var(--cs-band); }
+.cs-pt { stroke: var(--cs-surface); stroke-width: 1.5; cursor: pointer; }
+.cs-pt.cs-during { fill: var(--cs-crisis); }
+.cs-pt.cs-spans { fill: var(--cs-surface); stroke: var(--cs-crisis); stroke-width: 2; }
+.cs-pt.cs-none { fill: var(--cs-neutral); }
+.cs-pt.cs-unknown { fill: var(--cs-surface); stroke: var(--cs-neutral); stroke-width: 1.5; }
+.cs-pt:hover, .cs-pt:focus { stroke: var(--cs-text); stroke-width: 2; outline: none; }
+.cs-tip { position: absolute; display: none; z-index: 3; pointer-events: none; max-width: 17rem; padding: 0.35rem 0.5rem;
+  font-size: 0.62rem; line-height: 1.4; background: var(--md-default-bg-color); color: var(--md-default-fg-color);
+  border: 1px solid var(--cs-grid); border-radius: 0.2rem; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15); }
+.cs-tip-h { font-weight: 700; margin-bottom: 0.1rem; }
+.cs-sw { display: inline-block; width: 0.9em; height: 0; border-top: 2px solid var(--c); vertical-align: middle; margin-right: 0.35em; }
+.cs-sw-dash { border-top-style: dashed; }
+.cs-muted { color: var(--cs-text-2); }
+.cs-table-wrap { overflow-x: auto; }
+.md-typeset table.cs-peaks, .md-typeset table.cs-eta, .md-typeset table.cs-lit-table, .md-typeset table.cs-episodes { font-size: 0.66rem; }
+.md-typeset table.cs-peaks td:not(:first-child), .md-typeset .cs-num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.md-typeset table.cs-eta td { font-variant-numeric: tabular-nums; }
+.cs-lit-table th[data-sort] { cursor: pointer; white-space: nowrap; }
+.cs-lit-table th[data-sort]::after { content: " \2195"; color: var(--cs-text-2); }
+.cs-lit-table th[aria-sort="ascending"]::after { content: " \2191"; }
+.cs-lit-table th[aria-sort="descending"]::after { content: " \2193"; }
+.cs-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0.5rem 1rem; align-items: end; margin: 1rem 0 0.5rem; font-size: 0.66rem; }
+.cs-filters label { display: flex; flex-direction: column; gap: 0.15rem; font-weight: 600; }
+.cs-filters select, .cs-filters input[type="search"] { font: inherit; font-weight: 400; padding: 0.3rem; min-height: 2rem; border: 1px solid var(--cs-grid);
+  border-radius: 0.2rem; background: var(--md-default-bg-color); color: var(--md-default-fg-color); }
+.cs-filters .cs-check { flex-direction: row; align-items: center; gap: 0.4rem; font-weight: 400; min-height: 2rem; }
+.cs-xi-pair { display: flex; gap: 0.4rem; }
+.cs-xi-pair input { flex: 1; min-width: 0; accent-color: var(--md-accent-fg-color); }
+.cs-xi output { font-variant-numeric: tabular-nums; }
+.cs-summary { font-size: 0.72rem; margin: 0.4rem 0; }
+.cs-legend { display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; font-size: 0.62rem; color: var(--cs-text-2); margin: 0.3rem 0 0.4rem; }
+.cs-legend span { display: inline-flex; align-items: center; gap: 0.3rem; }
+.cs-legend svg { overflow: visible; }
+.cs-legend-gap { flex-basis: 100%; height: 0; }
+.cs-tag { display: inline-block; white-space: nowrap; padding: 0 0.35em; border-radius: 0.2rem; font-size: 0.6rem; border: 1px solid var(--cs-grid); }
+.cs-tag-during { border-color: var(--cs-crisis); }
+.cs-tag-spans { border-style: dashed; border-color: var(--cs-crisis); }
+.md-typeset .cs-table-wrap table { display: table; border-collapse: collapse; border: 0; border-radius: 0; box-shadow: none; }
+.md-typeset .cs-table-wrap th, .md-typeset .cs-table-wrap td { padding: 0.45em 0.8em; border-top: 1px solid var(--cs-grid); vertical-align: top; text-align: left; }
+.md-typeset .cs-table-wrap th { font-weight: 700; border-top: 0; border-bottom: 2px solid var(--cs-grid); }
+.md-typeset table.cs-eta td:first-child, .md-typeset table.cs-eta td:last-child { white-space: nowrap; }
+.cs-filters label.cs-xi { display: block; }
+.cs-xi .cs-xi-pair { margin-top: 0.35rem; }
+.cs-legend .cs-pt { cursor: default; pointer-events: none; }

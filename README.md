@@ -8,7 +8,7 @@ When one grain becomes expensive, buyers may shift part of their demand to the o
 
     M^g(t) = prod_{h != g} ( P^h(t) / Pbar^h(t) ) ** (xi * rho_gh * eps_d^g)
 
-The toy model has one region and three grains. It imposes a wheat price shock and clears rice and maize markets against fixed supply, to show the term's sign, timing, size and open design choices. The implied cross-price elasticities range from 0.03 to 0.16. The website compares that range with the published evidence and highlights where the evidence is thin or conflicting.
+The toy model has one region and three grains. It imposes a wheat price shock and clears rice and maize markets against fixed supply, to show the term's sign, timing, size and open design choices. The implied cross-price elasticities range from 0.03 to 0.16. The website compares that range with the published evidence and highlights where the evidence is thin or conflicting. It also has an [interactive version of the model](https://mjpuma.github.io/cropsubstitution/explorer/) and a [literature explorer](https://mjpuma.github.io/cropsubstitution/literature/) that filters the estimates by crop pair, concept and crisis episode.
 
 ## Contents
 
@@ -16,7 +16,9 @@ The toy model has one region and three grains. It imposes a wheat price shock an
 |---|---|
 | `substitution_toy.py` | The toy model; writes `figures/` and `toy_results.json` and prints the tables |
 | `evidence/cereal_cross_price_elasticities.csv` | 131 published cross-price elasticity estimates from 29 studies, each with its source and verification status |
-| `evidence/evidence_plot.py` | Plots the evidence against the toy's implied range and prints a summary table |
+| `evidence/crisis_episodes.csv` | Global grain price crises (1972–74, 2007/08, 2010/11, 2022) used to tag estimates in the literature explorer |
+| `evidence/evidence_plot.py` | Plots the evidence against the toy's implied range, writes `data/evidence.json` for the literature explorer and prints a summary table |
+| `docs/javascripts/toy-model.js` | JavaScript port of the toy model for the interactive page; matches the Python results to rounding error |
 | `docs/` | Website source (MkDocs Material, MathJax) |
 | `.github/workflows/pages.yml` | Rebuilds figures and publishes the website on every push to `main` |
 

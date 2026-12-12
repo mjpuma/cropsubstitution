@@ -26,7 +26,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install -r requirements.txt mkdocs-material
+        run: pip install -r requirements.txt "mkdocs<2" "mkdocs-material<10"
 
       - name: Run the toy model and regenerate figures
         run: |

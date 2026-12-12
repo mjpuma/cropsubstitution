@@ -3,14 +3,17 @@ Compare the toy model's implied cross-price elasticities with published
 estimates for wheat, rice and maize.
 
 Reads cereal_cross_price_elasticities.csv (one row per published estimate),
-writes a figure and prints a summary table in Markdown.
+writes a figure, writes the table with crisis-episode tags to DIR/data/evidence.json
+for the literature explorer, and prints a summary table in Markdown.
 
 Run:  python evidence/evidence_plot.py [--outdir DIR]
 """
 
 import argparse
 import csv
+import json
 import os
+import re
 from collections import defaultdict
 
 import matplotlib
@@ -21,6 +24,7 @@ import numpy as np  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CSV = os.path.join(HERE, "cereal_cross_price_elasticities.csv")
+EPISODES = os.path.join(HERE, "crisis_episodes.csv")
 
 # Toy model parameters (see substitution_toy.py).
 RHO = {frozenset(("wheat", "rice")): 0.30,
@@ -125,14 +129,66 @@ def summary(rows):
     return "\n".join(lines)
 
 
+def parse_period(period):
+    """First and last calendar year of a data period such as '1963-2005',
+    '1991/92', '1964-79 (evaluated 1976)' or '85 studies 1987-2012'.
+    Returns (None, None) when no year is given."""
+    m = re.search(r"(1[89]\d\d|20\d\d)(?:\s*[-/–]\s*(\d{2,4}))?", period)
+    if not m:
+        return None, None
+    y0 = int(m.group(1))
+    if not m.group(2):
+        return y0, y0
+    tail = m.group(2)
+    y1 = int(tail) if len(tail) == 4 else int(str(y0)[: 4 - len(tail)] + tail)
+    return y0, y1
+
+
+def crisis_tags(y0, y1, episodes):
+    """Which crisis windows a data period overlaps, by calendar year.
+
+    'during': a short sample (three years or fewer) that overlaps a window,
+              for example a household survey fielded in a crisis year.
+    'spans':  a longer series that includes a window among normal years.
+    'none':   no overlap.  'unknown': period not stated.
+    """
+    if y0 is None:
+        return "unknown", []
+    hits = [e["id"] for e in episodes
+            if y0 <= int(e["end_year"]) and y1 >= int(e["start_year"])]
+    if not hits:
+        return "none", []
+    return ("during" if y1 - y0 + 1 <= 3 else "spans"), hits
+
+
+def export_json(rows, path):
+    """Write the evidence table, with crisis tags, for the literature explorer."""
+    with open(EPISODES, newline="", encoding="utf-8") as f:
+        episodes = list(csv.DictReader(f))
+    est = []
+    for r in rows:
+        y0, y1 = parse_period(r["period"])
+        overlap, hits = crisis_tags(y0, y1, episodes)
+        est.append({**r, "value": float(r["value"]), "year_start": y0, "year_end": y1,
+                    "crisis_overlap": overlap, "crisis_episodes": hits})
+    toy = {"rho": {f"{g}|{h}": RHO[frozenset((g, h))] for g, h in PAIRS}, "alpha": ALPHA,
+           "xi_band": list(XI_BAND)}
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump({"estimates": est, "episodes": episodes, "toy": toy}, f, indent=1,
+                  ensure_ascii=False)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__.splitlines()[1])
     p.add_argument("--outdir", default=os.path.join(HERE, ".."),
-                   help="folder whose figures/ subfolder receives the PNG")
-    out = os.path.join(p.parse_args().outdir, "figures")
+                   help="folder whose figures/ subfolder receives the PNG and data/ the JSON")
+    outdir = p.parse_args().outdir
+    out = os.path.join(outdir, "figures")
     os.makedirs(out, exist_ok=True)
     rows = load()
     figure(rows, os.path.join(out, "fig7_evidence_vs_toy.png"))
+    os.makedirs(os.path.join(outdir, "data"), exist_ok=True)
+    export_json(rows, os.path.join(outdir, "data", "evidence.json"))
     print(summary(rows))
 
 

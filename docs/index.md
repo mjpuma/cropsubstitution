@@ -39,6 +39,8 @@ The material is public so that the assumptions, the code and the evidence can be
 | [Back-of-the-envelope calculations](calculations.md) | Implied elasticities, worked examples, a linear approximation for price effects |
 | [Open design choices](design-choices.md) | Choices that the toy illuminates but cannot settle |
 | [Empirical evidence](evidence.md) | Tabulated studies, meta-analyses, models and databases; comparison with the toy; gaps |
+| [Interactive model](explorer.md) | The toy model running in your browser, with sliders for every parameter |
+| [Literature explorer](literature.md) | The 131 published estimates, filterable by crop pair, concept, data and crisis episode |
 | [References](references.md) | All sources, with DOIs or URLs |
 | [Reproducing the results](reproduce.md) | Running the script, data files and licences |
 

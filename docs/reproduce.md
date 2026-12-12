@@ -33,7 +33,9 @@ All parameters are module-level constants at the top of `substitution_toy.py`: `
 python evidence/evidence_plot.py
 ```
 
-This reads `evidence/cereal_cross_price_elasticities.csv`, writes `figures/fig7_evidence_vs_toy.png` and prints Table 3 of the [evidence page](evidence.md).
+This reads `evidence/cereal_cross_price_elasticities.csv` and `evidence/crisis_episodes.csv`, writes `figures/fig7_evidence_vs_toy.png` and `data/evidence.json` (the data behind the [literature explorer](literature.md), with each estimate tagged by crisis episode), and prints Table 3 of the [evidence page](evidence.md).
+
+The [interactive model](explorer.md) runs `docs/javascripts/toy-model.js`, a JavaScript port of `substitution_toy.py`. At the default parameters it reproduces the Python time series to within about 10<sup>−15</sup>.
 
 The CSV has one row per published estimate, with the following columns:
 
