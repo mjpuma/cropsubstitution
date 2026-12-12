@@ -119,6 +119,6 @@ abbr.cs-term:focus-visible { outline: 2px solid var(--md-accent-fg-color); outli
   border: 1px solid var(--md-default-fg-color--lightest); border-radius: 0.3rem;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
 }
-.cs-bubble[hidden] { display: none; }
 .cs-bubble-h { font-weight: 700; margin-bottom: 0.15rem; }
 .cs-bubble-more { display: inline-block; margin-top: 0.3rem; font-size: 0.62rem; color: var(--md-typeset-a-color); }
+@media (hover: none) { abbr.cs-term { cursor: pointer; } }
