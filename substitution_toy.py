@@ -22,6 +22,12 @@ Mechanism (see https://mjpuma.github.io/cropsubstitution/mechanism/):
 
 with eps_d^g = 1 / alpha^g. Pbar is the price index of an undisturbed run.
 
+Optional feed channel (off by default; see design choice 7 at
+https://mjpuma.github.io/cropsubstitution/design-choices/): the smooth factor
+then applies only to each crop's food share, and wheat and maize feed use
+switches between the two grains once their price ratio passes a threshold.
+FEED_REGIONS holds feed shares for four regions from USDA PSD.
+
 Run:  python substitution_toy.py [--outdir DIR]
 Needs numpy and matplotlib. Writes PNG figures to DIR/figures and the numbers
 to DIR/toy_results.json (DIR defaults to this script's folder), and prints the
@@ -663,6 +669,12 @@ def main():
     for c, v in results["lag"].items():
         print(f"  {c}: A_d at t0 {v['A_d_change_at_t0']:+.2%}, A_c at t0 {v['A_c_change_at_t0']:+.2%}, "
               f"A_c at t0+1 {v['A_c_change_at_t0_plus_1']:+.2%}")
+    print("\nFeed channel (xi = 0.3): largest maize price rise by size of wheat shock")
+    fc = results["feed_channel"]
+    cols = list(next(iter(fc.values())).keys())
+    print(f"{'':20s} " + " ".join(f"{c:>6s}" for c in cols))
+    for name, row in fc.items():
+        print(f"{name:20s} " + " ".join(f"{row[c]:6.1%}" for c in cols))
     print("\nFigures written to", FIG_DIR)
 
 

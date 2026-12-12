@@ -36,7 +36,7 @@ The material is public so that the assumptions, the code and the evidence can be
 |---|---|
 | [The mechanism](mechanism.md) | Every equation, with each symbol defined |
 | [Economic rationale](rationale.md) | Why scale budget shares, how the term relates to demand theory and to existing models |
-| [Toy setting and results](results.md) | Model set-up and the six figures |
+| [Toy setting and results](results.md) | Model set-up and the six figures (the optional feed channel is under [design choice 7](design-choices.md#7-food-and-feed-one-smooth-term-or-two-channels)) |
 | [Back-of-the-envelope calculations](calculations.md) | Implied elasticities, worked examples, a linear approximation for price effects |
 | [Open design choices](design-choices.md) | Choices that the toy illuminates but cannot settle |
 | [Empirical evidence](evidence.md) | Whether the evidence can inform Agrimate; the relevant estimates; comparison with the toy; gaps |
