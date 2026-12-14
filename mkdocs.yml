@@ -11,13 +11,14 @@ extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/mjpuma/cropsubstitution
-  tags:
-    og:image: assets/logo.jpg
+  metadata:
+    og:image: https://mjpuma.github.io/cropsubstitution/assets/logo.png
+    twitter:image: https://mjpuma.github.io/cropsubstitution/assets/logo.png
 
 theme:
   name: material
-  logo: assets/logo.jpg
-  favicon: assets/logo.jpg
+  logo: assets/logo.png
+  favicon: assets/logo.png
   features:
     - navigation.sections
     - navigation.top
