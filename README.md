@@ -1,5 +1,9 @@
 # Cross-crop substitution among wheat, rice and maize
 
+<p align="center">
+  <img src="docs/assets/logo.png" alt="Cross-crop substitution logo" width="160">
+</p>
+
 A toy model of a proposed demand-side substitution term for crop-by-crop grain market models, and a review of the empirical evidence on cross-price elasticities among wheat, rice and maize.
 
 **Website:** https://mjpuma.github.io/cropsubstitution/

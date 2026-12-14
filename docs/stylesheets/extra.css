@@ -77,6 +77,13 @@
 .cs-sw { display: inline-block; width: 0.9em; height: 0; border-top: 2px solid var(--c); vertical-align: middle; margin-right: 0.35em; }
 .cs-sw-dash { border-top-style: dashed; }
 .cs-muted { color: var(--cs-text-2); }
+
+/* Header and drawer logos (Material default is 2.4rem). */
+.md-header__button.md-logo img,
+.md-nav__button.md-logo img {
+  height: 3.25rem;
+  width: auto;
+}
 .cs-table-wrap { overflow-x: auto; }
 .md-typeset table.cs-peaks, .md-typeset table.cs-eta, .md-typeset table.cs-lit-table, .md-typeset table.cs-episodes { font-size: 0.66rem; }
 .md-typeset table.cs-peaks td:not(:first-child), .md-typeset .cs-num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
