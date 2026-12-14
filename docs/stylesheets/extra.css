@@ -9,8 +9,8 @@
 }
 
 /* ---- Interactive pages (explorer.md, literature.md) ---- */
-/* Declared on the element that carries the colour scheme, so the Material
-   text colours resolve in the active (light or dark) scheme. */
+/* Declared on the element that carries the color scheme, so the Material
+   text colors resolve in the active (light or dark) scheme. */
 :root, [data-md-color-scheme] {
   --cs-wheat: #b8860b;
   --cs-rice: #2b6cb0;
