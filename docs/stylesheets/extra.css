@@ -79,10 +79,15 @@
 .cs-muted { color: var(--cs-text-2); }
 
 /* Header and drawer logos (Material default is 2.4rem). */
+.md-header__button.md-logo {
+  margin: 0 0.25rem;
+  padding: 0;
+}
 .md-header__button.md-logo img,
 .md-nav__button.md-logo img {
-  height: 5rem;
+  height: 5.5rem;
   width: auto;
+  max-height: none;
 }
 .cs-table-wrap { overflow-x: auto; }
 .md-typeset table.cs-peaks, .md-typeset table.cs-eta, .md-typeset table.cs-lit-table, .md-typeset table.cs-episodes { font-size: 0.66rem; }
